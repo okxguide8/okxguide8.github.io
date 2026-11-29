@@ -1,126 +1,126 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T14:53:13.428244+08:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:17:45.154640+08:00",
   "items": [
     {
-      "title": "Fluid：DEX Smart Collateral池已恢复兑换功能",
-      "url": "https://www.panewslab.com/zh/articles/01a2260d-cf77-77ce-afa3-1b0af3038ef8",
+      "title": "WLFI过去一周跌超63%",
+      "url": "https://www.panewslab.com/zh/articles/01a22852-cb6e-734a-bb97-6457a120560d",
       "source": "PANews",
-      "published": "2026-11-29T14:46:09+08:00",
-      "summary": "PANews 11月29日消息，DeFi 协议 luid 发文表示，Fluid DEX 中所有 Smart Collat​​eral 资金池的 Swap 功能现已恢复。Smart Debt 资金池目前仍处于暂停状态，后续将重新开放。Flui…",
+      "published": "2026-11-30T01:20:36+08:00",
+      "summary": "PANews 11月30日消息，据Watcher.Guru监测，特朗普家族加密项目World Liberty Financial的代币WLFI持续下跌，过去一周跌幅已超过63%。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，DeFi 协议 luid 发文表示，Fluid DEX 中所有 Smart Collat​​eral 资金池的 Swap 功能现已恢复。Smart Debt 资金池目前仍处于暂停状态，后续将重新开放。Fluid 协议的其他各项功能，包括存入、借出、提款、还款及清算均可正常使用。</p> <p><a href=\"https://www.panewslab.com/zh/articles/01a21a55-3be0-7191-a459-da394911206d\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">此前消息</a>，Fluid在最新安全审查后暂停DEX代币兑换功能，以进行安全维护。</p>"
+      "content": "<p>PANews 11月30日消息，据Watcher.Guru监测，特朗普家族加密项目World Liberty Financial的代币WLFI持续下跌，过去一周跌幅已超过63%。</p>"
     },
     {
-      "title": "谷歌DeepMind：AI自我改进推动近期模型能力跃升",
-      "url": "https://www.panewslab.com/zh/articles/01a225f6-7710-750e-8dae-738a705ebd43",
+      "title": "币安研究院：加密原生AI服务商推理需求年内增长7.5倍",
+      "url": "https://www.panewslab.com/zh/articles/01a22818-8708-74dd-996b-a5fd5db5a15a",
       "source": "PANews",
-      "published": "2026-11-29T14:20:39+08:00",
-      "summary": "PANews 11月29日消息，据智通财经报道，DeepMind新任负责人科雷·卡武克丘奥卢表示，DeepMind近期模型能力跃升、发布节奏加快，得益于递归式自我改进技术的进展。这项技术让AI系统能够改进自身，但他强调，为防止能力远超人类的…",
+      "published": "2026-11-30T00:17:05+08:00",
+      "summary": "PANews 11月30日消息，据Crypto Briefing报道，币安研究院发布数据称，7家加密原生AI服务商的推理需求在2026年1月至10月间增长7.5倍，10月日处理量达2260亿token，代表项目包括Venice、Phala…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据智通财经报道，DeepMind新任负责人科雷·卡武克丘奥卢表示，DeepMind近期模型能力跃升、发布节奏加快，得益于递归式自我改进技术的进展。这项技术让AI系统能够改进自身，但他强调，为防止能力远超人类的AI失控，谷歌不会完全放弃人工监督。他说，保持在AI技术前沿是谷歌的首要任务，率先实现通用人工智能仍是长期目标，尽管AGI尚无明确统一的定义。</p>"
+      "content": "<p>PANews 11月30日消息，据Crypto Briefing报道，币安研究院发布数据称，7家加密原生AI服务商的推理需求在2026年1月至10月间增长7.5倍，10月日处理量达2260亿token，代表项目包括Venice、Phala。Blockworks此前数据显示，截至10月中旬，该群体在OpenRouter上日均处理约2110亿token，约占OpenRouter日均总量（约21.9万亿token）的1%。其中Venice 10月日处理量约870亿token，11月中旬在OpenRouter上的日处理量升至约1200亿token。</p>"
     },
     {
-      "title": "SK海力士员工人均全年奖金或近400万元",
-      "url": "https://www.panewslab.com/zh/articles/01a225e0-2677-732f-b0fd-8d0b3f63722e",
+      "title": "数据：Wintermute在Hyperliquid持有约1.32亿美元空仓",
+      "url": "https://www.panewslab.com/zh/articles/01a227fa-7f01-75b8-b0e7-f539864279d3",
       "source": "PANews",
-      "published": "2026-11-29T13:56:16+08:00",
-      "summary": "PANews 11月29日消息，据金十报道，据估算，仅今年第三季度，SK海力士员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。 若全年营业利润…",
+      "published": "2026-11-29T23:44:17+08:00",
+      "summary": "PANews 11月29日消息，据Onchain Lens监测，做市商Wintermute在Hyperliquid的未平仓头寸约为1.4255亿美元，其中空头仓位约1.3189亿美元。主要空头包括价值5025万美元的BTC、2435万美元的…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据金十报道，据估算，仅今年第三季度，SK海力士员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。 若全年营业利润达到券商预测值，人均奖金将增至约7.85亿韩元（约合391.7万元人民币）。</p>"
+      "content": "<p>PANews 11月29日消息，据Onchain Lens监测，做市商Wintermute在Hyperliquid的未平仓头寸约为1.4255亿美元，其中空头仓位约1.3189亿美元。主要空头包括价值5025万美元的BTC、2435万美元的ETH及1354万美元的SOL。</p>"
     },
     {
-      "title": "本周Upbit市场份额回升至60.38%，Bithumb市场份额降至27.26%",
-      "url": "https://www.panewslab.com/zh/articles/01a225d4-7484-7780-ad08-c7a58a69b36f",
+      "title": "MIT密码学家呼吁AI实验室用AI攻击测试现有加密体系",
+      "url": "https://www.panewslab.com/zh/articles/01a227ef-c6d2-755c-8d2d-45619cd4f2c6",
       "source": "PANews",
-      "published": "2026-11-29T13:43:30+08:00",
-      "summary": "PANews 11月29日消息，据 Digital Asset 报道，韩国四大加密交易所最新周数据（11 月 20 日至 27 日）显示，Upbit 市场份额回升至 60.38%，较前周上升 9.92 个百分点，为 4 周来首次重回 60%…",
+      "published": "2026-11-29T23:32:35+08:00",
+      "summary": "PANews 11月29日消息，MIT密码学家Vinod Vaikuntanathan在X发文表示，全球头部AI实验室应投入数千个AI智能体及数百万美元，测试现有密码系统能否抵御AI驱动的攻击。他提出四项重点：用最强AI模型抢在攻击者之前寻…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据 Digital Asset 报道，韩国四大加密交易所最新周数据（11 月 20 日至 27 日）显示，Upbit 市场份额回升至 60.38%，较前周上升 9.92 个百分点，为 4 周来首次重回 60% 以上。Bithumb 市场份额降至 27.26%，一周内下跌约 8.7 个百分点。Coinone 为 9.19%（下降 1.25 个百分点），位列第三。DigitalX 为 3.17%。</p>"
+      "content": "<p>PANews 11月29日消息，MIT密码学家Vinod Vaikuntanathan在X发文表示，全球头部AI实验室应投入数千个AI智能体及数百万美元，测试现有密码系统能否抵御AI驱动的攻击。他提出四项重点：用最强AI模型抢在攻击者之前寻找漏洞；由政府资助密码学研究并要求公开问责；用AI开发更强的密码系统；为现有加密失效制定备份与迁移方案。他还警告，强大的密码分析能力最终可能扩散至开放权重模型。他强调这是呼吁提前测试和准备，并非称AI已破解现代加密。</p>"
     },
     {
-      "title": "币安计划于12月1日提供在香港上市的股票及ETF的交易服务",
-      "url": "https://www.panewslab.com/zh/articles/01a225c7-66c1-762f-92e9-d95f773d41e0",
+      "title": "过去24小时全网合约爆仓2.46亿美元，多空双爆",
+      "url": "https://www.panewslab.com/zh/articles/01a227ed-6a0d-7433-a9fc-4f4b5037106b",
       "source": "PANews",
-      "published": "2026-11-29T13:29:14+08:00",
-      "summary": "PANews 11月29日消息，据彭博社报道，币安联合创始人何一在曼谷举行的一场会议上宣布，币安将于 12 月 1 日上线超过 1000 只香港上市股票及 ETF，用户可直接使用 USDC 购买。何一称此举是将加密交易所转型为“全金融”平台…",
+      "published": "2026-11-29T23:30:00+08:00",
+      "summary": "PANews 11月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.46亿美元，其中多单爆仓1.41亿美元，空单爆仓1.05亿美元。BTC爆仓总金额1.00亿美元，ETH爆仓总金额6554.65万美元。最大单…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据彭博社报道，币安联合创始人何一在曼谷举行的一场会议上宣布，币安将于 12 月 1 日上线超过 1000 只香港上市股票及 ETF，用户可直接使用 USDC 购买。何一称此举是将加密交易所转型为“全金融”平台的第一步。</p>"
+      "content": "<p>PANews 11月29日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.46亿美元，其中多单爆仓1.41亿美元，空单爆仓1.05亿美元。BTC爆仓总金额1.00亿美元，ETH爆仓总金额6554.65万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值899.67万美元。</p>"
     },
     {
-      "title": "Coinbase：目前未见AI对现行密码学构成实际威胁",
-      "url": "https://www.panewslab.com/zh/articles/01a225ba-548a-734c-967f-f75d4ab25f14",
+      "title": "胡翌霖：后量子密码学被破解或发现漏洞的可能性最高",
+      "url": "https://www.panewslab.com/zh/articles/01a227e8-be8d-77cf-a6b6-09c3715b55ee",
       "source": "PANews",
-      "published": "2026-11-29T13:14:57+08:00",
-      "summary": "PANews 11月29日消息，Coinbase 发布博客澄清近期关于 AI 突破可能破解密码学的传闻。Coinbase 表示，公司持续评估所用密码学技术，由密码学专家 Yehuda Lindell 领导的团队认为，目前没有 AI 突破对现…",
+      "published": "2026-11-29T23:24:54+08:00",
+      "summary": "PANews 11月29日消息，前清华科学史系副教授胡翌霖发帖称，他对密码学领域可能出现的情况，按可能性从高到低排序如下： 格密码学或其他后量子密码学被破解或发现漏洞，可能性最高。他表示自己一向主张不要急于进行抗量子升级。 RSA破解难度下…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，Coinbase 发布博客澄清近期关于 AI 突破可能破解密码学的传闻。Coinbase 表示，公司持续评估所用密码学技术，由密码学专家 Yehuda Lindell 领导的团队认为，目前没有 AI 突破对现代系统依赖的密码学构成即时、实际威胁。近期传闻（如 AI 找到大数分解多项式时间算法）缺乏公开确认，不应被视为密码学被攻破的证据。</p> <p>目前无人公开演示对主流区块链签名方案的实际破解。AI 辅助研究仅对 RSA（区块链不使用）有轻微改进，并帮助发现部分后量子候选方案的弱点。Coinbase 强调已提前布局后量子迁移与密码灵活性，包括设立量子计算顾问委员会、构建支持后量子签名的 PQ-CoreKMS 系统，并发布比特币过渡提案。公司称将继续跟踪进展，如发现可信威胁会及时公开告知。</p>"
+      "content": "<p>PANews 11月29日消息，前清华科学史系副教授胡翌霖发帖称，他对密码学领域可能出现的情况，按可能性从高到低排序如下：</p> <ol> <li>格密码学或其他后量子密码学被破解或发现漏洞，可能性最高。他表示自己一向主张不要急于进行抗量子升级。</li> <li>RSA破解难度下降，RSA2048不再被视为安全，但RSA4096仍可用，有一定可能。</li> <li>RSA被整体破解，椭圆曲线加密不受影响，不太可能。</li> <li>RSA、椭圆曲线及后量子算法同时出现危机，或P=NP得到非构造性证明，几乎不可能。</li> <li>P=NP且出现实用算法，导致非对称加密失效，绝不可能。</li> </ol>"
     },
     {
-      "title": "安全机构：IBS遭攻击，IBS/USDT流动性池已被抽走约571万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a225b2-74ea-7669-9ea6-d9aef7a1d024",
+      "title": "1700枚ETH从Tornado Cash提出后转入多签钱包",
+      "url": "https://www.panewslab.com/zh/articles/01a227dd-9be8-77a4-a2d1-b3d1f36ffdf0",
       "source": "PANews",
-      "published": "2026-11-29T13:06:22+08:00",
-      "summary": "PANews 11月29日消息，据安全机构Blockaid监测，BNB Chain上基于算法稳定币构建的模块化去中心化金融协议IBS（POTS Money）正在遭受攻击。攻击者利用拥有特权的治理账户铸造10亿枚IBS代币，并将其兑换为USD…",
+      "published": "2026-11-29T23:12:44+08:00",
+      "summary": "PANews 11月29日消息，据Onchain Lens发帖称，一钱包从Tornado Cash提出1700枚ETH（约282万美元），随后将这笔资金转入一个多签钱包。目前尚不清楚该钱包的所有者。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据安全机构Blockaid监测，BNB Chain上基于算法稳定币构建的模块化去中心化金融协议IBS（POTS Money）正在遭受攻击。攻击者利用拥有特权的治理账户铸造10亿枚IBS代币，并将其兑换为USDT，导致IBS/USDT流动性池资金被抽走。截至目前，攻击者已通过约两轮“增发抛售”操作转移约571万美元USDT，攻击仍在持续。</p>"
+      "content": "<p>PANews 11月29日消息，据Onchain Lens发帖称，一钱包从Tornado Cash提出1700枚ETH（约282万美元），随后将这笔资金转入一个多签钱包。目前尚不清楚该钱包的所有者。</p>"
     },
     {
-      "title": "币安将上线港股代币化交易",
-      "url": "https://www.panewslab.com/zh/articles/01a22597-9dcf-7390-9a34-b2768a0d1cd6",
+      "title": "Sui比特币借贷协议Hashi上线首周存入超1000枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a227d4-e972-761b-a640-8b2d5a535846",
       "source": "PANews",
-      "published": "2026-11-29T12:37:02+08:00",
-      "summary": "PANews 11月29日消息，币安交易主管 Shunyet Jan 在 2026 币安区块链周活动上宣布，币安将上线港股代币化交易。 此前消息 ，币安联席CEO何一在泰国曼谷举行的BNB Demo Night上表示，币安未来计划推出更多新…",
+      "published": "2026-11-29T23:03:14+08:00",
+      "summary": "PANews 11月29日消息，Sui官方发帖称，其比特币借贷协议Hashi主网上线一周以来，已有超过1000枚BTC存入，并按1:1铸造为hBTC，其中超90%的hBTC已存入Sui上的借贷市场。 Hashi主网于11月19日上线 ，BT…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，币安交易主管 Shunyet Jan 在 2026 币安区块链周活动上宣布，币安将上线港股代币化交易。</p> <p><a href=\"https://www.panewslab.com/zh/articles/01a21cda-2e60-76ce-9999-5e1af4727ac6\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">此前消息</a>，币安联席CEO何一在泰国曼谷举行的BNB Demo Night上表示，币安未来计划推出更多新类型资产，包括RWA及协助企业从传统IPO向代币化IPO过渡的打新项目，目前正等待监管批准。</p>"
+      "content": "<p>PANews 11月29日消息，Sui官方发帖称，其比特币借贷协议Hashi主网上线一周以来，已有超过1000枚BTC存入，并按1:1铸造为hBTC，其中超90%的hBTC已存入Sui上的借贷市场。<a href=\"https://www.panewslab.com/zh/articles/01a1f433-4ef8-75ae-9bf2-5f3eddf76385\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Hashi主网于11月19日上线</a>，BTC持有者可将BTC作为抵押品借入稳定币，也可使用托管型金库，目前有20余家合作方接入，覆盖托管、交易及DeFi领域。Sui将于12月2日05:30（UTC+8）举办Hashi主题X Space。</p>"
     },
     {
-      "title": "谷歌被勒令停止在比利时建设数据中心",
-      "url": "https://www.panewslab.com/zh/articles/01a22577-1d5c-7175-a05a-b6d2e27801e3",
+      "title": "某巨鲸从BitGo买入79.83枚BTC，价值约474万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a227b0-c911-763d-a782-f82054472f9c",
       "source": "PANews",
-      "published": "2026-11-29T12:01:33+08:00",
-      "summary": "PANews 11月29日消息，据中新经纬报道，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合并…",
+      "published": "2026-11-29T22:23:46+08:00",
+      "summary": "PANews 11月29日消息，据Onchain Lens称，比特币价格回调期间，一巨鲸地址（bc1qcaur…开头）从BitGo买入79.83枚BTC，价值约474万美元。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据中新经纬报道，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合并成大型设施。由于当地居民持续抗议、担心缺水、环境污染、能源过度消耗等，这个庞大的项目已经陷入法律诉讼。谷歌已就此提起诉讼，听证会定于2027年1月份举行。</p>"
+      "content": "<p>PANews 11月29日消息，据Onchain Lens称，比特币价格回调期间，一巨鲸地址（bc1qcaur…开头）从BitGo买入79.83枚BTC，价值约474万美元。</p>"
     },
     {
-      "title": "彭博ETF分析师：在美国持有比特币的人数是持有比特币ETF人数的2.5倍",
-      "url": "https://www.panewslab.com/zh/articles/01a22566-503c-7111-8964-104ebd0495fc",
+      "title": "VeChain回应钱包应用报错：用户资产安全，不要重置或重新安装应用",
+      "url": "https://www.panewslab.com/zh/articles/01a227a2-2d64-7498-8949-de1051286ae3",
       "source": "PANews",
-      "published": "2026-11-29T11:43:11+08:00",
-      "summary": "PANews 11月29日消息，彭博 ETF 分析师 Eric Balchunas 表示，在美国，持有比特币的人数是持有比特币 ETF 人数的 2.5 倍，前者为 5000 万人，后者为 2000 万人。",
+      "published": "2026-11-29T22:07:49+08:00",
+      "summary": "PANews 11月29日消息，VeChain官方发文回应钱包应用报错，其表示部分iPhone和安卓用户在打开VeWorld钱包的应用页面时可能会遇到“Something went wrong”报错，目前团队正在修复，后续将在更新上线后发布…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，彭博 ETF 分析师 Eric Balchunas 表示，在美国，持有比特币的人数是持有比特币 ETF 人数的 2.5 倍，前者为 5000 万人，后者为 2000 万人。</p>"
+      "content": "<p>PANews 11月29日消息，VeChain官方发文回应钱包应用报错，其表示部分iPhone和安卓用户在打开VeWorld钱包的应用页面时可能会遇到“Something went wrong”报错，目前团队正在修复，后续将在更新上线后发布通知。VeChain提醒用户，不要重置或重新安装应用，因为此举无法解决该问题，且重新登录需要使用钱包助记词，用户钱包及资金安全，除Apps页面外，其他功能均正常运行。</p>"
     },
     {
-      "title": "Arbitrum：USDG供应量两月内增超5倍，达7600万美元新高",
-      "url": "https://www.panewslab.com/zh/articles/01a22396-9662-72a4-bee6-9eaaf9b1af56",
-      "source": "PANews",
-      "published": "2026-11-29T03:16:32+08:00",
-      "summary": "PANews 11月29日消息，据Arbitrum在X平台发文称，Arbitrum One上的USDG供应量在不到两个月内增长超5倍，达到7600万美元以上的新高。Arbitrum表示，增长由GMX、Morpho、Fluid、Uniswap…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月29日消息，据Arbitrum在X平台发文称，Arbitrum One上的USDG供应量在不到两个月内增长超5倍，达到7600万美元以上的新高。Arbitrum表示，增长由GMX、Morpho、Fluid、Uniswap和Aerodrome推动，Paxos、ArbitrumDAO等也参与其中。</p>"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-29T21:22:00+08:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
+      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
     },
     {
-      "title": "马斯克单日财富增加397亿美元，达到8590亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a222dd-f6de-75ce-aff0-dde16ca41bee",
-      "source": "PANews",
-      "published": "2026-11-28T23:55:01+08:00",
-      "summary": "PANews 11月28日消息，据智通财经报道，受特斯拉和SpaceX股价周五上涨影响，马斯克的净资产单日增长397亿美元，达到8590亿美元，稳居榜单首位。美股周五缩短交易日中，特斯拉收盘报400美元，涨幅5.22%。纳斯达克大盘反弹，S…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 11月28日消息，据智通财经报道，受特斯拉和SpaceX股价周五上涨影响，马斯克的净资产单日增长397亿美元，达到8590亿美元，稳居榜单首位。美股周五缩短交易日中，特斯拉收盘报400美元，涨幅5.22%。纳斯达克大盘反弹，SpaceX收盘报133.59美元，涨幅4.83%。马斯克持有的SpaceX股份估值6367亿美元，特斯拉股份估值1653亿美元。马斯克财富单日增幅4.8%，这是自11月23日以来他最大的单日账面财富涨幅。在周五行情之前，他就已经位居该榜单榜首。过去一年，他的估算财富增加4120亿美元，涨幅92.1%。</p>"
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-11-29T21:18:00+08:00",
+      "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being co…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8KQ5K66T2B82JT01V6NF7SC/atm-cash.jpg",
+      "image_local": "assets/newsbot/img/1bc61b8138fb85be.jpg",
+      "content": "<p></p><p>States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.</p>"
     }
   ]
 }
