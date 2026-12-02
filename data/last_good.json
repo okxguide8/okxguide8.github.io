@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:39:36.439803+08:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T18:35:59.057541+08:00",
   "items": [
     {
-      "title": "美国 ZEC 现货 ETF 单日总净流入 165.34 万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a22f41-c5fc-7279-b944-a492a2ea5d53",
-      "source": "PANews",
-      "published": "2026-12-01T09:39:29+08:00",
-      "summary": "PANews 12月1日消息，根据 SoSoValue 数据，昨日（美东时间 11 月 30 日）ZEC 现货 ETF 单日总净流入 165.34 万美元。 昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 165.34 万美元…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，根据 SoSoValue 数据，昨日（美东时间 11 月 30 日）ZEC 现货 ETF 单日总净流入 165.34 万美元。<br>\n昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 165.34 万美元，目前历史总净流入达 1.64 亿美元。<br>\n截至发稿前，ZEC 现货 ETF 总资产净值为 4.14 亿美元，ZEC 净资产比率 3.11%，历史累计净流入已达 1.64 亿美元。</p>"
-    },
-    {
-      "title": "AguilaTrades 12小时完成11笔交易，胜率仅27.27%，亏损超205万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a22f41-8b51-70df-890f-7a9f5e57c620",
-      "source": "PANews",
-      "published": "2026-12-01T09:39:14+08:00",
-      "summary": "PANews 12月1日消息，据Lookonchain监测，交易员AguilaTrades（@AguilaTrades）进入高频交易模式，12小时内完成11笔交易，胜率仅27.27%，累计亏损超205万美元。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据Lookonchain监测，交易员AguilaTrades（@AguilaTrades）进入高频交易模式，12小时内完成11笔交易，胜率仅27.27%，累计亏损超205万美元。</p>"
-    },
-    {
-      "title": "现货黄金跌破3600美元关口",
-      "url": "https://www.panewslab.com/zh/articles/01a22f38-2d63-71c3-ae61-1c5c85e22388",
-      "source": "PANews",
-      "published": "2026-12-01T09:29:00+08:00",
-      "summary": "PANews 12月1日消息，现货黄金跌破3600美元/盎司整数关口，现报3595.22美元，日内跌幅0.86%。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，现货黄金跌破3600美元/盎司整数关口，现报3595.22美元，日内跌幅0.86%。</p>"
-    },
-    {
-      "title": "Liquid Network白帽黑客近2日转移近600枚BTC，另有3562枚BTC已撤出网络",
-      "url": "https://www.panewslab.com/zh/articles/01a22f34-cafc-732a-b1a0-fb2c844d3de9",
-      "source": "PANews",
-      "published": "2026-12-01T09:25:18+08:00",
-      "summary": "PANews 12月1日消息，据链上分析师余烬监测，2天前Liquid Network白帽黑客将20枚BTC（119万美元）通过Wasabi CoinJoin测试洗钱，7小时前又将另外578.5枚BTC（3410万美元）全部通过Wasabi…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据链上分析师余烬监测，2天前Liquid Network白帽黑客将20枚BTC（119万美元）通过Wasabi CoinJoin测试洗钱，7小时前又将另外578.5枚BTC（3410万美元）全部通过Wasabi CoinJoin洗走。最近一天多内，3562枚BTC（2.11亿美元）从Liquid Network撤出后转入Bitfinex交易所，该机构撤走后Liquid Network TVL仅剩1149枚BTC（6818万美元）。</p>"
-    },
-    {
-      "title": "Adam Back：比特币不受格密码学研究影响，因抗量子提案基于更保守的哈希方案",
-      "url": "https://www.panewslab.com/zh/articles/01a22f2e-a175-7472-8a47-0b7bd324fd12",
-      "source": "PANews",
-      "published": "2026-12-01T09:18:34+08:00",
-      "summary": "PANews 12月1日消息，Blockstream联合创始人兼CEO Adam Back发文称，比特币持有者不会受到近期格密码学研究的影响。他指出，比特币不使用基于NIST格密码的ML-DSA算法，且量子计算机目前仍处于实验阶段。此外，比…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，Blockstream联合创始人兼CEO Adam Back发文称，比特币持有者不会受到近期格密码学研究的影响。他指出，比特币不使用基于NIST格密码的ML-DSA算法，且量子计算机目前仍处于实验阶段。此外，比特币的抗量子签名提案采用的是更为保守的、基于哈希的SLH-DSA（针对比特币优化为SHRINCS）。</p>"
-    },
-    {
-      "title": "数据：特朗普家族加密项目投资者损失超56亿美元，而特朗普家族获得超20亿美元收入",
-      "url": "https://www.panewslab.com/zh/articles/01a22f25-ed48-76c9-8542-75a8a799ad9d",
-      "source": "PANews",
-      "published": "2026-12-01T09:09:04+08:00",
-      "summary": "PANews 12月1日消息，据路透社报道，随着World Liberty Financial（WLFI）代币在周末三天内暴跌超过60%，该该加密项目的投资者累计损失已达18.4亿美元。WLFI目前价格略高于1美分，较2025年9月约46美…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据路透社报道，随着World Liberty Financial（WLFI）代币在周末三天内暴跌超过60%，该该加密项目的投资者累计损失已达18.4亿美元。WLFI目前价格略高于1美分，较2025年9月约46美分的发行价下跌约97%。</p> <p>路透社估计，特朗普家族五大加密及加密相关项目的外部投资者累计损失已超过56亿美元；与此同时，这些项目已为特朗普及其家族创造了超过20亿美元收入，其中仅World Liberty一项就贡献超过16亿美元。报道指出，WLFI价格暴跌发生在World Liberty转移加密资产、偿还一笔以代币为抵押、原值7600万美元的在线平台贷款数小时后。此外，World Liberty的稳定币USD1上周六曾在二级市场短暂脱锚，但随后回升。</p>"
-    },
-    {
-      "title": "美FDIC主席呼吁国会明确稳定币发行银行倒闭处置规则，反对动用存款保险基金",
-      "url": "https://www.panewslab.com/zh/articles/01a22f1f-e9b4-733f-a06f-144fbca9f7f0",
-      "source": "PANews",
-      "published": "2026-12-01T09:02:30+08:00",
-      "summary": "PANews 12月1日消息，据加密记者Eleanor Terrett报道，美国联邦存款保险公司（FDIC）主席Travis Hill呼吁国会明确，当一家发行稳定币的无保险国民银行倒闭时，FDIC应扮演什么角色。他认为，存款保险基金不应被用…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据加密记者Eleanor Terrett报道，美国联邦存款保险公司（FDIC）主席Travis Hill呼吁国会明确，当一家发行稳定币的无保险国民银行倒闭时，FDIC应扮演什么角色。他认为，存款保险基金不应被用于此类情况，因为只有参保机构才会向其缴款。</p> <p>Hill指出，由无保险国民信托银行发行的稳定币包括World Liberty Financial的USD1（由BitGo Bank &amp; Trust发行）和USDtb（由Anchorage Digital Bank与Ethena Labs合作发行）。在明天众议院金融服务委员会听证会前的书面证词中，Hill表示，《GENIUS法案》第11(g)条暗示FDIC将处理此类倒闭事件，但法律未明确具体运作方式及成本由谁承担。Hill称，FDIC正考虑制定规则，明确其将如何清算此类银行，并请求国会对《GENIUS法案》进行技术性修改，以澄清其意图并降低法律挑战的风险。</p>"
-    },
-    {
-      "title": "WLFI战略储备钱包今日卖出5725枚ETH，偿还在Dolomite上2093万枚USD1借款",
-      "url": "https://www.panewslab.com/zh/articles/01a22f1d-28ad-7747-ab12-355936eacc2d",
-      "source": "PANews",
-      "published": "2026-12-01T08:59:29+08:00",
-      "summary": "PANews 12月1日消息，据链上分析师余烬监测，WLFI战略储备钱包今日卖出5725枚ETH（936万美元），偿还了在Dolomite上的2093万枚USD1借款，战略储备钱包借款基本还清。接下来其还需偿还0x44a6地址的借款：该地址…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据链上分析师余烬监测，WLFI战略储备钱包今日卖出5725枚ETH（936万美元），偿还了在Dolomite上的2093万枚USD1借款，战略储备钱包借款基本还清。接下来其还需偿还0x44a6地址的借款：该地址抵押49.9亿枚WLFI（6330万美元）借出1000万枚USD1。战略储备钱包目前有1950万美元稳定币可用于还款，被清算可能性不大。</p>"
-    },
-    {
-      "title": "莫斯科交易所与圣彼得堡交易所12月1日将启动现货加密货币交易",
-      "url": "https://www.panewslab.com/zh/articles/01a22f1b-1e47-76a0-a325-1aa376f4bcc1",
-      "source": "PANews",
-      "published": "2026-12-01T08:57:16+08:00",
-      "summary": "PANews 12月1日消息，据The Defiant报道，莫斯科交易所（Moscow Exchange）和SPB交易所（圣彼得堡交易所）计划于莫斯科时间12月1日启动现货加密货币交易，首批上线比特币、以太坊和Tether的USDT。两家交…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据The Defiant报道，莫斯科交易所（Moscow Exchange）和SPB交易所（圣彼得堡交易所）计划于莫斯科时间12月1日启动现货加密货币交易，首批上线比特币、以太坊和Tether的USDT。两家交易所均表示将通过经纪商分阶段推出，而非立即向所有客户开放。莫斯科交易所预计将先进行试点交易，市场交易时间为莫斯科时间6:50至23:50。SPB则计划于莫斯科时间9:00至16:00进行首次经纪商试交易。</p> <p>新市场允许投资者通过经纪账户直接购买资产，而非交易与加密价格挂钩的合约。俄罗斯居民在购买加密货币前须通过测试，非合格居民每年通过每家经纪商购买加密货币的上限为30万卢布，合格投资者则无此限制。同日，俄罗斯央行另一项措施生效，将禁止来自“不友好”国家的非居民通过俄罗斯中介购买加密货币，为期六个月。</p>"
-    },
-    {
-      "title": "XRP Cafe披露在近日攻击事件中损失1.94万枚XRP",
-      "url": "https://www.panewslab.com/zh/articles/01a22f17-c4b3-7190-a859-4a9318c0d578",
-      "source": "PANews",
-      "published": "2026-12-01T08:53:36+08:00",
-      "summary": "PANews 12月1日消息，据CryptoSlate报道，XRP Ledger生态NFT项目XRP Cafe披露，其平台钱包在11月27日至28日期间遭攻击，约19,400枚XRP流出。由于支付钱包资金不足，向创作者发放铸币收益的33次尝…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月1日消息，据CryptoSlate报道，XRP Ledger生态NFT项目XRP Cafe披露，其平台钱包在11月27日至28日期间遭攻击，约19,400枚XRP流出。由于支付钱包资金不足，向创作者发放铸币收益的33次尝试均告失败。XRP Cafe表示，用户钱包、私钥及用户自行托管的资产未受影响，目前已恢复市场交易，NFT发行平台将在审计完成后重新开放。</p> <p>Ledger记录显示，在XRP Cafe钱包遭入侵后，在11个组合中，后续成功转账的金额和目的地与失败尝试完全匹配，但另有2个组合在截至11月30日的记录中未找到完全匹配的后续转账。</p>"
-    },
-    {
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-01T08:37:27+08:00",
-      "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8QGFHRFEW7C7Q44PEZJ0TNY/hi-training-vs-testing-data-in-machine-learning.jpg",
-      "image_local": "assets/newsbot/img/ce6e79f071353890.jpg",
-      "content": "<p></p><p>Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security. </p>"
+      "published": "2026-12-02T18:32:23+08:00",
+      "summary": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stabl…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg",
+      "image_local": "assets/newsbot/img/3ad8ce781076c6aa.jpg",
+      "content": "<p></p><p>The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.</p>"
     },
     {
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "MEME近24小时上涨108.29%，Upbit将上线该代币",
+      "url": "https://www.panewslab.com/zh/articles/01a2364e-bee9-7609-982b-e6817594b89b",
+      "source": "PANews",
+      "published": "2026-12-02T18:31:00+08:00",
+      "summary": "PANews 12月2日消息，欧易行情显示，Memecoin（MEME）于北京时间18时30分左右报0.0006132 USDT，近24小时上涨108.29%。此前Upbit宣布将在韩元、USDT市场上线该代币，代码为MEME2。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，欧易行情显示，Memecoin（MEME）于北京时间18时30分左右报0.0006132 USDT，近24小时上涨108.29%。此前Upbit宣布将在韩元、USDT市场上线该代币，代码为MEME2。</p>"
+    },
+    {
+      "title": "数据：某巨鲸从币安提取约3047枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a2363f-8363-7135-9b27-077d20a536e8",
+      "source": "PANews",
+      "published": "2026-12-02T18:14:21+08:00",
+      "summary": "PANews 12月2日消息，据Lookonchain监测，地址0x14A6从币安提取约3047枚ETH，价值约509万美元。该地址此前于12月1日从币安提取3000枚ETH。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据Lookonchain监测，地址0x14A6从币安提取约3047枚ETH，价值约509万美元。该地址此前于12月1日从币安提取3000枚ETH。</p>"
+    },
+    {
+      "title": "Upbit将在韩元、USDT市场上线MEME2代币",
+      "url": "https://www.panewslab.com/zh/articles/01a2363d-a753-70e4-9870-43b220414874",
+      "source": "PANews",
+      "published": "2026-12-02T18:12:07+08:00",
+      "summary": "PANews 12月2日消息，据官方公告，韩国加密交易所Upbit将在韩元、USDT市场上线MEME2代币，交易将于当地时间12月2日20:00开始。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据官方公告，韩国加密交易所Upbit将在韩元、USDT市场上线MEME2代币，交易将于当地时间12月2日20:00开始。</p>"
+    },
+    {
+      "title": "OKX上线伯克希尔哈撒韦BRKBUSD股权X-Perp，xBRKB与xMSFT代币化股票将分别于18:00、18:30开盘",
+      "url": "https://www.panewslab.com/zh/articles/01a23635-7a0e-76da-8449-a1ed79ee7729",
+      "source": "PANews",
+      "published": "2026-12-02T18:03:24+08:00",
+      "summary": "PANews 12月2日消息，据欧易官方公告，OKX已于12月2日17:30（UTC+8）在网页端、App端及API上线BRKB（伯克希尔·哈撒韦B类股）USD本位股权X-合约（X-Perp）。同时，OKX将在现货市场新增代币化股票交易对：…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据欧易官方公告，OKX已于12月2日17:30（UTC+8）在网页端、App端及API上线BRKB（伯克希尔·哈撒韦B类股）USD本位股权X-合约（X-Perp）。同时，OKX将在现货市场新增代币化股票交易对：xBRKB/USDC于17:00至18:00开放提前挂单、18:00开盘；xMSFT/USDC于17:30至18:30开放提前挂单、18:30开盘。公告称，代币化股票不提供直接所有权或股东权利，非交易时段的价格和流动性可能有所不同。</p>"
+    },
+    {
+      "title": "小米发布具身领域首个通用具身多视角生成与编辑模型：Xiaomi-Robotics-U1",
+      "url": "https://www.panewslab.com/zh/articles/01a23631-f3c8-72ba-b68c-7d6ebb399b52",
+      "source": "PANews",
+      "published": "2026-12-02T17:59:33+08:00",
+      "summary": "PANews 12月2日消息，据智通财经报道，小米发布具身领域首个通用具身多视角生成与编辑模型：Xiaomi-Robotics-U1 。一句自然语言指令，同时改变机器人头部与双腕相机看到的世界——迁移、替换、添加、移除、移动，五类操作，一次…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据智通财经报道，小米发布具身领域首个通用具身多视角生成与编辑模型：Xiaomi-Robotics-U1 。一句自然语言指令，同时改变机器人头部与双腕相机看到的世界——迁移、替换、添加、移除、移动，五类操作，一次到位。 真机实测下，1—8 小时示范训练的机器人，未见环境成功率 11.1% → 82.2%。</p>"
+    },
+    {
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-01T07:54:05+08:00",
-      "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
-      "image_local": "assets/newsbot/img/685fe8a7d4a58a24.jpg",
-      "content": "<p></p><p>The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.</p>"
+      "published": "2026-12-02T17:51:47+08:00",
+      "summary": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions direct…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
+      "image_local": "assets/newsbot/img/96f1f6c6e75d300f.jpg",
+      "content": "<p></p><p>Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.</p>"
+    },
+    {
+      "title": "FATF评估美国虚拟资产监管：Travel Rule门槛偏高，VASP成执法重点",
+      "url": "https://www.panewslab.com/zh/articles/01a23628-587a-7222-a269-b7fa5a6cf5bb",
+      "source": "PANews",
+      "published": "2026-12-02T17:49:03+08:00",
+      "summary": "PANews 12月2日消息，据FATF官网公告，国际反洗钱标准制定机构FATF (金融行动特别工作组)联合APG与CFATF发布2026年美国反洗钱/反恐融资互评估报告。根据有效性和技术合规评级，美国被列入强化后续监测（enhanced…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据FATF官网公告，国际反洗钱标准制定机构FATF (金融行动特别工作组)联合APG与CFATF发布2026年美国反洗钱/反恐融资互评估报告。根据有效性和技术合规评级，美国被列入强化后续监测（enhanced follow-up）。报告给“预防措施”（IO.4）和“受益所有权透明度”（IO.5）两项评为低有效性。律师、会计师、信托及公司服务商、房地产经纪人仍未纳入全面反洗钱义务，相关3项建议被评为不合规。《企业透明度法》实施细则把美国国内公司排除在受益所有权申报之外。报告认可美国对金融机构及VASP的准入管控。美国需在三年内完成关键整改行动。</p> <p>据FATF发布的美国互评估报告，美国在R.15（新技术）一项获评“大致合规”（LC），这是美国首次接受虚拟资产标准评估。报告指出，美国Travel Rule仅适用于3,000美元以上的虚拟资产转账。偶发交易的客户尽调门槛也是3,000美元，高于FATF标准的1,000美元。2020年以来，FinCEN的MSB执法案件中有67%针对VASP，报告将Binance案列为执法案例。支付型稳定币法案GENIUS在评估时尚未生效，未纳入本次评估。</p>"
+    },
+    {
+      "title": "UXLINK 黑客在 Hyperliquid 用两个钱包同时开多、开空各 1 万枚 ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a23623-d437-7338-aafc-7c9e854acad6",
+      "source": "PANews",
+      "published": "2026-12-02T17:44:07+08:00",
+      "summary": "PANews 12月2日消息，据链上分析师余烬称，UXLINK 黑客通过两个钱包在 Hyperliquid 上分别开多 1 万枚 ETH、开空 1 万枚 ETH，余烬质疑此举是否为对敲洗钱。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，据链上分析师余烬称，UXLINK 黑客通过两个钱包在 Hyperliquid 上分别开多 1 万枚 ETH、开空 1 万枚 ETH，余烬质疑此举是否为对敲洗钱。</p>"
+    },
+    {
+      "title": "币安合约将上线联发科、鸿海、日月光投控TradFi永续合约",
+      "url": "https://www.panewslab.com/zh/articles/01a2361c-0d73-754d-9446-514312c3a30a",
+      "source": "PANews",
+      "published": "2026-12-02T17:35:37+08:00",
+      "summary": "PANews 12月2日消息，币安合约宣布将于12月3日10:35、10:40、10:45（UTC+8）分别上线MEDIATEKUSDT、FOXCONNUSDT、ASEUSDT U本位永续合约。三个合约的标的依次为联发科（TWSE: 245…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，币安合约宣布将于12月3日10:35、10:40、10:45（UTC+8）分别上线MEDIATEKUSDT、FOXCONNUSDT、ASEUSDT U本位永续合约。三个合约的标的依次为联发科（TWSE: 2454）、鸿海（TWSE: 2317）和日月光投控（TWSE: 3711），均以USDT结算。最高杠杆20倍，支持24/7交易和多资产模式。</p>"
+    },
+    {
+      "title": "币安钱包应用上线Meme模式",
+      "url": "https://www.panewslab.com/zh/articles/01a23616-6906-728a-85da-644adde848e7",
+      "source": "PANews",
+      "published": "2026-12-02T17:29:28+08:00",
+      "summary": "PANews 12月2日消息，Binance Wallet在X平台发帖称，币安钱包应用已上线Meme模式，用户可在设置中开启或关闭该模式。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，Binance Wallet在X平台发帖称，币安钱包应用已上线Meme模式，用户可在设置中开启或关闭该模式。</p>"
+    },
+    {
+      "title": "数据：某巨鲸近24小时向币安转入约2000枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a23615-4530-7710-8838-4098578e63dc",
+      "source": "PANews",
+      "published": "2026-12-02T17:28:13+08:00",
+      "summary": "PANews 12月2日消息，Lookonchain在X平台发帖称，某巨鲸在过去24小时向币安转入约2000枚BTC，价值约1.214亿美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月2日消息，Lookonchain在X平台发帖称，某巨鲸在过去24小时向币安转入约2000枚BTC，价值约1.214亿美元。</p>"
     }
   ]
 }
