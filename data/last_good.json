@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T22:54:20.801773+08:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:19:33.354203+08:00",
   "items": [
     {
-      "title": "CZ：无需恐慌，但需大量行动，加密行业升级速度有望快于传统金融",
-      "url": "https://www.panewslab.com/zh/articles/01a23c64-83c5-76d0-87e2-5f5144e68164",
+      "title": "某交易员亏损682万美元清仓301枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a24134-8469-761f-8c20-61b8491d56d6",
       "source": "PANews",
-      "published": "2026-12-03T22:52:30+08:00",
-      "summary": "PANews 12月3日消息，针对量子计算相关讨论，币安创始人 CZ 发文表示，无需恐慌，但需要大量的行动。CZ 指出，AI 将以指数级速度解决数学问题，但 AI、加密与互联网行业会共同应对问题并升级遗留系统。比特币/加密使用的加密强度远高…",
+      "published": "2026-12-04T21:18:10+08:00",
+      "summary": "PANews 12月4日消息，据 Lookonchain 称，一名交易员近期以 53,996 美元的均价卖出全部 301 枚 BTC，套现 1625 万美元，亏损 682 万美元。该交易员在 2023 年至 2025 年间以 76,650…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，针对量子计算相关讨论，币安创始人 CZ 发文表示，无需恐慌，但需要大量的行动。CZ 指出，AI 将以指数级速度解决数学问题，但 AI、加密与互联网行业会共同应对问题并升级遗留系统。比特币/加密使用的加密强度远高于互联网（银行、政府、医疗等），且多数加密系统更新、更开源，升级相对容易一些，但仍需大量工作。</p> <p>CZ 强调，加密货币领域具有去中心化的特点，过去常因缺乏协调而受困；但面对迫在眉睫的威胁，应放下争论，共同执行。CZ 透露，BNB Chain 已准备数月，计划在 4-8 周内推进后量子密码（PQC）迁移，多数生态项目也将以类似速度跟进。他本人将投入必要时间协助包括比特币在内的其他项目。CZ 补充称，十年后回看，人类 5000 年数学发展可能只是全部理解中的一小部分，这将使密码学更安全而非更弱，只是升级过程会很痛苦。CZ 相信，加密行业升级速度有望快于传统金融，最终成为赢家。</p>"
+      "content": "<p>PANews 12月4日消息，据 Lookonchain 称，一名交易员近期以 53,996 美元的均价卖出全部 301 枚 BTC，套现 1625 万美元，亏损 682 万美元。该交易员在 2023 年至 2025 年间以 76,650 美元的均价累计买入这批 BTC，成本 2307 万美元。持仓期间，其浮盈最高达到 1487 万美元。相关地址以 bc1qksndt 开头。</p>"
     },
     {
-      "title": "美股网络安全板块普涨，Cloudflare涨超13%",
-      "url": "https://www.panewslab.com/zh/articles/01a23c57-ed66-7129-a43e-adeae6a2e076",
+      "title": "九位比特币开发者联名将抗量子签名列为首要任务，澄清尚无已知攻击",
+      "url": "https://www.panewslab.com/zh/articles/01a2412f-4146-7634-8709-20b880894d7a",
       "source": "PANews",
-      "published": "2026-12-03T22:38:45+08:00",
-      "summary": "PANews 12月3日消息，据币安行情，美股网络安全板块普涨，Cloudflare (NET)开盘涨超13%、派拓网络 Palo Alto Networks (PANW)涨超13%、CrowdStrike (CRWD) 涨超12%，飞塔信…",
+      "published": "2026-12-04T21:12:25+08:00",
+      "summary": "PANews 12月4日消息，据FinanceFeeds报道，Pieter Wuille、Matt Corallo及Jonas Nick等九位比特币开发者在Delving Bitcoin论坛发布联合声明，宣布将抗量子数字签名列为当前首要任务…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据币安行情，美股网络安全板块普涨，Cloudflare (NET)开盘涨超13%、派拓网络 Palo Alto Networks (PANW)涨超13%、CrowdStrike (CRWD) 涨超12%，飞塔信息 Fortinet (FTNT)涨超11%。</p>"
+      "content": "<p>PANews 12月4日消息，据FinanceFeeds报道，Pieter Wuille、Matt Corallo及Jonas Nick等九位比特币开发者在Delving Bitcoin论坛发布联合声明，宣布将抗量子数字签名列为当前首要任务，并重申计划于2027年1月底前提交技术提案草案。声明指出，草案将涵盖签名方案、比特币脚本集成及至少一种新交易输出类型；开发者同时澄清，该时间表仅针对提案起草而非网络升级激活，目前亦未发现针对比特币密码学的具体攻击。</p>"
     },
     {
-      "title": "Michael Saylor：比特币可升级密码学，目前无实际AI或量子攻击被公开演示",
-      "url": "https://www.panewslab.com/zh/articles/01a23c52-c1f7-7629-b773-5f71d1e8a9ae",
+      "title": "据悉SK海力士放弃在纽约州投资450亿美元建厂计划",
+      "url": "https://www.panewslab.com/zh/articles/01a2412b-2c1e-7694-8c0a-6bd60f890f3d",
       "source": "PANews",
-      "published": "2026-12-03T22:33:06+08:00",
-      "summary": "PANews 12月3日消息，Michael Saylor 发文表示，“比特币能够升级其加密技术，开发人员也已在为后量子时代做准备。目前尚未有针对比特币加密技术的、切实可行的人工智能或量子攻击被公开展示过。相信比特币定能与数字世界的整体发展…",
+      "published": "2026-12-04T21:07:58+08:00",
+      "summary": "PANews 12月4日消息，据路透社报道，两名知情人士周五表示，芯片制造商SK海力士的美国子公司Solidigm已放弃在美国纽约州北部建设NAND闪存芯片工厂的计划。纽约州州长凯茜·霍楚尔的发言人证实了这一决定，并表示：“Solidigm…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，Michael Saylor 发文表示，“比特币能够升级其加密技术，开发人员也已在为后量子时代做准备。目前尚未有针对比特币加密技术的、切实可行的人工智能或量子攻击被公开展示过。相信比特币定能与数字世界的整体发展保持同步。此外，Strategy 参与创立了比特币安全联盟，旨在支持那些致力于让比特币做好应对后量子时代准备的独立开发者与研究人员。Strategy 正与该联盟携手合作，协助整个生态系统在需要进行升级时做好准备并开展协调工作。”</p>"
+      "content": "<p>PANews 12月4日消息，据路透社报道，两名知情人士周五表示，芯片制造商SK海力士的美国子公司Solidigm已放弃在美国纽约州北部建设NAND闪存芯片工厂的计划。纽约州州长凯茜·霍楚尔的发言人证实了这一决定，并表示：“Solidigm决定不再考虑在纽约州扩大业务，我们对此感到失望，但尊重公司的选择。”这名发言人在一份声明中表示：“令人遗憾的是，特朗普政府未能为这项投资扫清障碍，也未能促成随之而来的数千个高薪就业岗位。”</p>"
     },
     {
-      "title": "Coinbase（COIN）股票盘中跌幅达10.65%，现报96.53美元",
-      "url": "https://www.panewslab.com/zh/articles/01a23c50-2387-7583-8b62-8c3bf0fcc8c0",
+      "title": "数据：今日下午有29个沉寂约17年地址被激活，合计1450枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a24127-39e0-73d4-a8c6-d79b1869037f",
       "source": "PANews",
-      "published": "2026-12-03T22:30:10+08:00",
-      "summary": "PANews 12月3日消息，据币安行情，Coinbase（COIN）股票盘中跌幅达10.65%，现报96.53美元。",
+      "published": "2026-12-04T21:03:39+08:00",
+      "summary": "PANews 12月4日消息，据Whale Alert监测，北京时间12月4日13:23至20:45，又有29个沉寂约16.9至17.0年的地址被激活，每个地址内含50枚BTC，合计1450枚BTC，按当时报价合计约7484万美元。 PAN…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据币安行情，Coinbase（COIN）股票盘中跌幅达10.65%，现报96.53美元。</p>"
+      "content": "<p>PANews 12月4日消息，据Whale Alert监测，北京时间12月4日13:23至20:45，又有29个沉寂约16.9至17.0年的地址被激活，每个地址内含50枚BTC，合计1450枚BTC，按当时报价合计约7484万美元。</p> <p>PANews此前已报道，北京时间12月3日12:27至12月4日13:18，已有<a href=\"https://www.panewslab.com/zh/articles/01a24016-96df-77fe-974e-b9a5be160a7d\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">68笔各50枚BTC的早期挖矿奖励被转移，合计3400枚BTC</a>。</p>"
     },
     {
-      "title": "C3.ai（AI）股票盘中跌幅达19.11%，现报8.88美元",
-      "url": "https://www.panewslab.com/zh/articles/01a23c50-14a2-76a5-880e-49840d00c52f",
+      "title": "分析：比特币短期持有者成本近6.9万美元，目前仅长期持有者仍盈利",
+      "url": "https://www.panewslab.com/zh/articles/01a24125-2aba-71b6-b609-a02808ef9d0d",
       "source": "PANews",
-      "published": "2026-12-03T22:30:06+08:00",
-      "summary": "PANews 12月3日消息，据币安行情，C3.ai（AI）股票盘中跌幅达19.11%，现报8.88美元。",
+      "published": "2026-12-04T21:01:24+08:00",
+      "summary": "PANews 12月4日消息，Glassnode在X平台发帖称，比特币长期持有者是目前唯一仍处于盈利状态的群体，其成本基础接近4.8万美元；短期持有者已处于亏损状态，成本基础接近6.9万美元。比特币当前交易价格略高于长期持有者成本基础，而在…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据币安行情，C3.ai（AI）股票盘中跌幅达19.11%，现报8.88美元。</p>"
+      "content": "<p>PANews 12月4日消息，Glassnode在X平台发帖称，比特币长期持有者是目前唯一仍处于盈利状态的群体，其成本基础接近4.8万美元；短期持有者已处于亏损状态，成本基础接近6.9万美元。比特币当前交易价格略高于长期持有者成本基础，而在2015年、2018年和2022年熊市底部时期，价格曾跌破上述两项成本基础。</p>"
     },
     {
-      "title": "Strategy（MSTR）股票盘中跌幅达13.32%，现报72.76美元",
-      "url": "https://www.panewslab.com/zh/articles/01a23c50-0971-715d-9621-fca0a35b4430",
-      "source": "PANews",
-      "published": "2026-12-03T22:30:05+08:00",
-      "summary": "PANews 12月3日消息，据币安行情，Strategy（MSTR）股票盘中跌幅达13.32%，现报72.76美元。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据币安行情，Strategy（MSTR）股票盘中跌幅达13.32%，现报72.76美元。</p>"
-    },
-    {
-      "title": "美股开盘，道指跌0.70%",
-      "url": "https://www.panewslab.com/zh/articles/01a23c4f-ee09-7157-96a4-430c8b818597",
-      "source": "PANews",
-      "published": "2026-12-03T22:30:00+08:00",
-      "summary": "PANews 12月3日消息，据币安行情，美股开盘，道指跌0.70%，纳指跌0.22%，标普500指数跌0.64%。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据币安行情，美股开盘，道指跌0.70%，纳指跌0.22%，标普500指数跌0.64%。</p>"
-    },
-    {
-      "title": "BNB Chain发布后量子安全路线图，预计4至8周内在测试网上线首批功能",
-      "url": "https://www.panewslab.com/zh/articles/01a23c4c-f62c-72dc-82b9-74ee5c9f786c",
-      "source": "PANews",
-      "published": "2026-12-03T22:28:59+08:00",
-      "summary": "PANews 12月3日消息，据官方消息，BNB Chain 在后量子安全方面的筹备工作已持续数月，已提出 BEP-713 提案，旨在通过四个阶段的路线图，提升账户及网络层面的后量子安全防护能力。目前，BNB Chain 上的资产可抵御已知…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据官方消息，BNB Chain 在后量子安全方面的筹备工作已持续数月，已提出 BEP-713 提案，旨在通过四个阶段的路线图，提升账户及网络层面的后量子安全防护能力。目前，BNB Chain 上的资产可抵御已知的 AI 与量子攻击。下一步重点是通过 BEP-736 为开发者提供内置后量子签名验证工具，优先支持智能账户场景。BNB Chain 预计在 4 到 8 周内实现测试网部署，并在此期间对性能、成本及集成需求进行全面测试。</p>"
-    },
-    {
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-03T22:19:39+08:00",
-      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
-      "image_local": "assets/newsbot/img/8dbf3b7ee4eed383.jpg",
-      "content": "<p></p><p>Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.</p>"
+      "published": "2026-12-04T21:01:00+08:00",
+      "summary": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blo…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
+      "image_local": "assets/newsbot/img/7ffa2507eacdf8bf.jpg",
+      "content": "<p></p><p>BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.</p>"
     },
     {
-      "title": "加密市场基础设施平台Twilight完成530万美元Pre-Seed轮融资，红杉资本投资",
-      "url": "https://www.panewslab.com/zh/articles/01a23c3d-389a-764e-a93f-a7c71d485c74",
+      "title": "俄罗斯央行：俄罗斯居民在中心化加密交易所的资金流量下降35%",
+      "url": "https://www.panewslab.com/zh/articles/01a24120-482a-7524-853c-ceca90e29b67",
       "source": "PANews",
-      "published": "2026-12-03T22:09:34+08:00",
-      "summary": "PANews 12月3日消息，据 CoinDesk 报道，加密市场基础设施平台 Twilight 完成 530 万美元 Pre-Seed 轮融资，红杉资本投资。天使投资人包括 Coinbase CTO Rob Witoff 和 Figure…",
+      "published": "2026-12-04T20:56:04+08:00",
+      "summary": "PANews 12月4日消息，据塔斯社报道，俄罗斯央行在《金融稳定评论》中披露，2026年第二、三季度，俄罗斯居民在加密资产市场的活跃度明显下降。根据“透明区块链”（Прозрачный блокчейн）服务的数据，按卢布计，俄罗斯居民在…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据 CoinDesk 报道，加密市场基础设施平台 Twilight 完成 530 万美元 Pre-Seed 轮融资，红杉资本投资。天使投资人包括 Coinbase CTO Rob Witoff 和 Figure CFO Macrina Kgil 等。</p> <p>Twilight 由 Brevan Howard Digital 前 CTO  Lewis Tuff 和 Blockchain.com 前产品高级副总裁 Thianh Lu 共同创立。平台定位为连接银行、金融科技公司与机构的“连接组织”，旨在实现现金与代币化资产在区块链网络与传统系统之间的大规模无缝流转。</p>"
+      "content": "<p>PANews 12月4日消息，据塔斯社报道，俄罗斯央行在《金融稳定评论》中披露，2026年第二、三季度，俄罗斯居民在加密资产市场的活跃度明显下降。根据“透明区块链”（Прозрачный блокчейн）服务的数据，按卢布计，俄罗斯居民在中心化加密交易所的资金流量下降35%，估算余额下降25%。央行称，原因包括主要加密货币月均价格下跌，以及疑似属于俄罗斯居民的加密资产流量和余额减少。比特币和以太坊同期价格分别比前两个季度低19%和28%。俄罗斯居民访问中心化交易所网站的次数比前两个季度减少17%，降至4740万次。这项统计不包括去中心化平台。</p>"
     },
     {
-      "title": "某巨鲸向币安转入500枚BTC，目前BTC总持仓浮亏超1400万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a23c30-43ae-73a9-950c-4bdf6d28eb4d",
+      "title": "ZachXBT：涉嫌盗取逾400万美元的 Daytwo 已被美国执法部门逮捕并起诉",
+      "url": "https://www.panewslab.com/zh/articles/01a24114-95d5-729b-a85f-45ecd46f53bd",
       "source": "PANews",
-      "published": "2026-12-03T21:55:25+08:00",
-      "summary": "PANews 12月3日消息，据 Lookonchain 监测，此前以 70,776 美元的价格买入 736 枚 BTC（价值 5212 万美元）的一位巨鲸，将 500 枚 BTC（价值 2554 万美元）存入 Binance，以止损离场…",
+      "published": "2026-12-04T20:43:17+08:00",
+      "summary": "PANews 12月4日消息，链上侦探 ZachXBT 在 X 发帖称，Daytwo（又名 PawsOnHips，本名 Christian Nieves）已于近日被美国执法部门逮捕并起诉。ZachXBT 在 2025 年 6 月发布调查报告…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月3日消息，据 Lookonchain 监测，此前以 70,776 美元的价格买入 736 枚 BTC（价值 5212 万美元）的一位巨鲸，将 500 枚 BTC（价值 2554 万美元）存入 Binance，以止损离场。该鲸鱼目前已亏损超过 1400 万美元。</p>"
+      "content": "<p>PANews 12月4日消息，链上侦探 ZachXBT 在 X 发帖称，Daytwo（又名 PawsOnHips，本名 Christian Nieves）已于近日被美国执法部门逮捕并起诉。ZachXBT 在 2025 年 6 月发布调查报告，称 <a href=\"https://www.panewslab.com/zh/articles/tq6hy50g\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Daytwo 从 30 多名受害者处盗取至少 400 万美元</a>，并公开将这些资金用于购买豪车、名表，以及在纽约消费酒水服务和赌博。ZachXBT 还称，报告发布次日，Daytwo 曾在社交媒体上公开嘲讽他。</p>"
     },
     {
-      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "数据：约1973.52枚BTC从Coinbase标记地址转出",
+      "url": "https://www.panewslab.com/zh/articles/01a24114-45a3-74f2-b98c-0ed3c9c6fce7",
+      "source": "PANews",
+      "published": "2026-12-04T20:42:57+08:00",
+      "summary": "PANews 12月4日消息，据Whale Alert监测，两笔合计约1973.52枚BTC从其标记的Coinbase Institutional地址转至未知地址，按监测时价格合计约1.03亿美元。区块浏览器显示，两笔交易均已确认。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月4日消息，据Whale Alert监测，两笔合计约1973.52枚BTC从其标记的Coinbase Institutional地址转至未知地址，按监测时价格合计约1.03亿美元。区块浏览器显示，两笔交易均已确认。</p>"
+    },
+    {
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-03T21:46:01+08:00",
-      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, la…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg",
-      "image_local": "assets/newsbot/img/f78b7c2970a693c0.jpg",
-      "content": "<p></p><p>Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.</p>"
+      "published": "2026-12-04T20:38:40+08:00",
+      "summary": "Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to s…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
+      "image_local": "assets/newsbot/img/be3e9b90ba681fd3.jpg",
+      "content": "<p></p><p>Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions.</p>"
+    },
+    {
+      "title": "Solana主网激活SIMD-0599升级，降低验证者内存占用",
+      "url": "https://www.panewslab.com/zh/articles/01a24107-22b2-7295-a293-9f473615e26f",
+      "source": "PANews",
+      "published": "2026-12-04T20:28:36+08:00",
+      "summary": "PANews 12月4日消息，Solana生态开发公司Anza在X平台发帖称，SIMD-0599升级已随Epoch 1105在Solana主网激活，将非活跃质押账户移出奖励计算范围。升级后，当期无有效或正在激活质押的账户将不再参与计算，从而…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月4日消息，Solana生态开发公司Anza在X平台发帖称，SIMD-0599升级已随Epoch 1105在Solana主网激活，将非活跃质押账户移出奖励计算范围。升级后，当期无有效或正在激活质押的账户将不再参与计算，从而减少Epoch切换时的账户扫描数量并降低验证者内存占用，对质押者奖励无影响。</p>"
+    },
+    {
+      "title": "数据：2.469亿枚USDT转入Bitfinex标记地址",
+      "url": "https://www.panewslab.com/zh/articles/01a24105-5aac-7047-9553-b8ddd6020531",
+      "source": "PANews",
+      "published": "2026-12-04T20:26:39+08:00",
+      "summary": "PANews 12月4日消息，据Whale Alert监测，2.469亿枚USDT于今日20:06从未知地址转入其标记的Bitfinex地址。区块浏览器显示，该笔交易已成功。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月4日消息，据Whale Alert监测，2.469亿枚USDT于今日20:06从未知地址转入其标记的Bitfinex地址。区块浏览器显示，该笔交易已成功。</p>"
     }
   ]
 }
