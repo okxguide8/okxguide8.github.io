@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T14:57:46.772366+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:14:58.069957+08:00",
   "items": [
     {
-      "title": "Bitfinex：过去一天BTC短期持有者向交易所转入109,300枚BTC，其中近99%处于亏损状态",
-      "url": "https://www.panewslab.com/zh/articles/01a24a0e-15fd-714d-86db-8ec52ac615f3",
+      "title": "数据：23016枚BTC从币安转至未知钱包，价值10.73亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a24c69-d2b8-7424-9259-e0ea322786e3",
       "source": "PANews",
-      "published": "2026-12-06T14:32:46+08:00",
-      "summary": "PANews 12月6日消息，Bitfinex 发文指出，在过去 24 小时内，BTC 短期持有者向交易所转入了 109,300 枚 BTC，其中近 99% 处于亏损状态。这种激增可被解读为“投降式抛售”；但若要确立底部，则需看到此类资金流…",
+      "published": "2026-12-07T01:32:08+08:00",
+      "summary": "PANews 12月7日消息，据Whale Alert监测，23016枚BTC（价值1072961402美元）从Binance转至一个未知钱包。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，Bitfinex 发文指出，在过去 24 小时内，BTC 短期持有者向交易所转入了 109,300 枚 BTC，其中近 99% 处于亏损状态。这种激增可被解读为“投降式抛售”；但若要确立底部，则需看到此类资金流入放缓，同时价格趋于企稳。在此之前，抛压可能会持续累积。</p> <p><img src=\"../assets/newsbot/img/0ac953b46352b56a.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></p>"
+      "content": "<p>PANews 12月7日消息，据Whale Alert监测，23016枚BTC（价值1072961402美元）从Binance转至一个未知钱包。</p>"
     },
     {
-      "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
-      "url": "https://www.panewslab.com/zh/articles/01a24a00-8ee5-735b-b40d-559ff1bf259a",
+      "title": "Galaxy：2009年早期矿工再转移200个区块奖励，价值约4.5亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a24c50-81fa-731b-84ca-069a943da4db",
       "source": "PANews",
-      "published": "2026-12-06T14:18:00+08:00",
-      "summary": "PANews 12月6日消息，据财联社报道，美国量子计算公司Quantinuum当地时间12月5日宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统…",
+      "published": "2026-12-07T01:04:27+08:00",
+      "summary": "PANews 12月6日消息，据Bitcoin News援引Galaxy Research分析，一名于2009年早期挖矿的矿工已转移200个区块奖励，价值约4.5亿美元。Galaxy Research称，这些区块奖励来自2009年12月和2…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据财联社报道，美国量子计算公司Quantinuum当地时间12月5日宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子计算机Helios。Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。</p>"
+      "content": "<p>PANews 12月6日消息，据Bitcoin News援引Galaxy Research分析，一名于2009年早期挖矿的矿工已转移200个区块奖励，价值约4.5亿美元。Galaxy Research称，这些区块奖励来自2009年12月和2010年1月，共200个。Galaxy Research认为该矿工并非中本聪。2020年5月，145个早期地址曾签署消息称“Craig Steven Wright是骗子和欺诈者，他不拥有用于签署此消息的密钥”。Galaxy表示，本次转移已涉及上述145个区块奖励中的73个，每次转移都需要同一密钥的签名。Galaxy称，这些币正被转至较新的地址类型，而非交易所，该矿工可能持有最多22000枚BTC。Galaxy表示：“虽然我们不能100%确定是同一矿工，但密钥是相同的。”</p>"
     },
     {
-      "title": "CryptoQuant CEO：本周有11,485枚远古BTC发生转移，仅8%流入交易所",
-      "url": "https://www.panewslab.com/zh/articles/01a249da-06ae-7703-96f3-ecf75764f0a5",
+      "title": "数据：12月6日午后至少1850枚中本聪时代BTC发生转移",
+      "url": "https://www.panewslab.com/zh/articles/01a24c0c-2ed5-71b5-abdd-8bc8a6bf54a3",
       "source": "PANews",
-      "published": "2026-12-06T13:35:55+08:00",
-      "summary": "PANews 12月6日消息，CryptoQuant CEO Ki Young Ju 发文表示，其构建了一个仪表盘，用于追踪 AI 驱动的量子威胁对比特币构成的风险。数据显示，本周有 11,485 枚远古比特币（持有时间超过 15 年）发生…",
+      "published": "2026-12-06T23:49:56+08:00",
+      "summary": "PANews 12月6日消息，据比特币链上数据，北京时间12:00至23:22，至少有37笔来自2009年12月至2010年1月的比特币挖矿奖励被首次花费，每笔对应50枚BTC，合计1850枚。链上记录显示，这些奖励原先存放在公钥直接公开的…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，CryptoQuant CEO Ki Young Ju 发文表示，其构建了一个仪表盘，用于追踪 AI 驱动的量子威胁对比特币构成的风险。数据显示，本周有 11,485 枚远古比特币（持有时间超过 15 年）发生了转移，其中仅有 8% 流入了交易所。</p> <p><img src=\"../assets/newsbot/img/a2ae38fecb3eb39a.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></p>"
+      "content": "<p>PANews 12月6日消息，据比特币链上数据，北京时间12:00至23:22，至少有37笔来自2009年12月至2010年1月的比特币挖矿奖励被首次花费，每笔对应50枚BTC，合计1850枚。链上记录显示，这些奖励原先存放在公钥直接公开的P2PK输出中，转账后分别进入37个不同的P2WSH地址。仅凭这些交易无法确认持有人身份，也不能认定为出售。</p>"
     },
     {
-      "title": "《富爸爸穷爸爸》作者：清仓并非否定加密货币，一些漏洞、缺陷和技术难题目前需要克服",
-      "url": "https://www.panewslab.com/zh/articles/01a249d6-0596-74a8-998d-aaf0606b6571",
+      "title": "过去24小时全网合约爆仓6.41亿美元，主爆空单",
+      "url": "https://www.panewslab.com/zh/articles/01a24bf9-edcc-743e-9bf3-a1e4259a891b",
       "source": "PANews",
-      "published": "2026-12-06T13:31:32+08:00",
-      "summary": "PANews 12月6日消息，《富爸爸穷爸爸》作者 Robert Kiyosaki 发文表示，其所持有的全部币种，都是在低位买入，卖出时是获利的。买入比特币的原因，是受到导师的启发，他曾预言金钱将变成电子化，类似电子游戏中的货币。 Robe…",
+      "published": "2026-12-06T23:30:00+08:00",
+      "summary": "PANews 12月6日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.41亿美元，其中多单爆仓2.28亿美元，空单爆仓4.12亿美元。BTC爆仓总金额4.02亿美元，ETH爆仓总金额1.30亿美元。最大单笔爆仓单…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，《富爸爸穷爸爸》作者 Robert Kiyosaki 发文表示，其所持有的全部币种，都是在低位买入，卖出时是获利的。买入比特币的原因，是受到导师的启发，他曾预言金钱将变成电子化，类似电子游戏中的货币。</p> <p>Robert Kiyosaki 强调，依然看好加密货币的未来。但相比加密货币，更关注 AI，所以选择卖出。这只是出于谨慎考虑，并非是对加密货币的否定。从长远来看，加密货币就是货币的未来。当然，它目前确实存在一些漏洞、缺陷和技术难题需要克服。对于任何开创性的新生事物而言，这都在意料之中。</p> <p><a href=\"https://www.panewslab.com/zh/articles/01a2491a-20dc-7514-b963-648532e77cf8\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">此前消息</a>，《富爸爸穷爸爸》作者已清仓所有加密货币。</p>"
+      "content": "<p>PANews 12月6日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.41亿美元，其中多单爆仓2.28亿美元，空单爆仓4.12亿美元。BTC爆仓总金额4.02亿美元，ETH爆仓总金额1.30亿美元。最大单笔爆仓单发生在Binance-BTCUSDC，价值635.59万美元。</p>"
     },
     {
-      "title": "耶鲁与纽约大学教授演示抗量子比特币交易：普通笔记本约20秒完成签名，无需改动区块链",
-      "url": "https://www.panewslab.com/zh/articles/01a249cf-15e2-722d-8ab4-3594ea74f26c",
+      "title": "数据：币安再转约6.6万枚BTC至已公布的新冷钱包",
+      "url": "https://www.panewslab.com/zh/articles/01a24bf6-dc4e-77aa-bcb7-f33768496b39",
       "source": "PANews",
-      "published": "2026-12-06T13:23:58+08:00",
-      "summary": "PANews 12月6日消息，据社区消息，耶鲁大学计算机科学教授与纽约大学的密码学家利用一项新技术，完成了一笔抗量子攻击的比特币交易。该交易在一台普通笔记本电脑上进行签名，耗时约 20 秒，且无需对区块链做任何改动。 该方案由耶鲁大学计算机…",
+      "published": "2026-12-06T23:26:39+08:00",
+      "summary": "PANews 12月6日消息，据区块链浏览器 Mempool及Whale Alert数据，北京时间22:32，币安冷钱包向一个新地址转入约6.6万枚BTC，按转账时价格约合30.57亿美元。收款地址是币安预先公布的10个新冷钱包地址之一。这…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据社区消息，耶鲁大学计算机科学教授与纽约大学的密码学家利用一项新技术，完成了一笔抗量子攻击的比特币交易。该交易在一台普通笔记本电脑上进行签名，耗时约 20 秒，且无需对区块链做任何改动。</p> <p>该方案由耶鲁大学计算机科学教授、Espresso Systems CEO Ben Fisch 与纽约大学相关研究人员主导，被称为 Practical Quantum Safe Bitcoin（PQSB）。它允许用户在现有比特币规则下，将资产迁移到抗量子保护结构中，并正常花费，无需等待全网协议升级。</p>"
+      "content": "<p>PANews 12月6日消息，据区块链浏览器 Mempool及Whale Alert数据，北京时间22:32，币安冷钱包向一个新地址转入约6.6万枚BTC，按转账时价格约合30.57亿美元。收款地址是币安预先公布的10个新冷钱包地址之一。这是继北京时间22:19三笔转账后新增的一笔。币安此前表示，这是计划内的内部迁移，完成后将更新储备金证明。</p>"
     },
     {
-      "title": "UXLINK 黑客过去三日因做多 ETH 亏损超 1760 万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a249c2-336e-7785-85d2-e62a9ddefb75",
+      "title": "彭博社：苹果内部曾讨论打造AI智能体版App Store",
+      "url": "https://www.panewslab.com/zh/articles/01a24bf4-ed25-7244-b980-bea616a6dbde",
       "source": "PANews",
-      "published": "2026-12-06T13:09:53+08:00",
-      "summary": "PANews 12月6日消息，据 Lookonchain 监测，UXLINK 黑客过去三日因做多 ETH 亏损超 1760 万美元。四个资金来源相同的钱包地址（其中一个与 UXLINK 黑客有关联）于 2 至 3 日前在 Hyperliqu…",
+      "published": "2026-12-06T23:24:32+08:00",
+      "summary": "PANews 12月6日消息，彭博社记者Mark Gurman在X平台发帖称，苹果内部曾讨论打造AI智能体版App Store，设想用户下载iPhone应用时可自动安装关联智能体，类似目前的iMessage扩展。不过，用AI智能体取代应用或…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据 Lookonchain 监测，UXLINK 黑客过去三日因做多 ETH 亏损超 1760 万美元。四个资金来源相同的钱包地址（其中一个与 UXLINK 黑客有关联）于 2 至 3 日前在 Hyperliquid 建立了合计 8.6 万枚 ETH（价值 1.2 亿美元）的多头仓位，随后平仓 1.8 万枚 ETH（价值 2526 万美元），亏损 343 万美元，剩余 6.8 万枚 ETH（价值 9478 万美元）的多头仓位，浮亏 1421 万美元。</p>"
+      "content": "<p>PANews 12月6日消息，彭博社记者Mark Gurman在X平台发帖称，苹果内部曾讨论打造AI智能体版App Store，设想用户下载iPhone应用时可自动安装关联智能体，类似目前的iMessage扩展。不过，用AI智能体取代应用或危及苹果每年超200亿美元的App Store业务及约200亿美元谷歌搜索协议收入，使其在财务上存在顾虑。Gurman称，苹果无需淘汰iPhone，但需围绕AI重塑iOS。</p>"
     },
     {
-      "title": "币安计划在未来几天内分批将BTC转移至新的冷钱包地址",
-      "url": "https://www.panewslab.com/zh/articles/01a24975-b2af-71a6-8ff0-dc2d3b1f1b17",
+      "title": "特朗普：利率过高美联储难辞其咎，我们需要大幅降息",
+      "url": "https://www.panewslab.com/zh/articles/01a24bf0-4764-7592-abc7-0cd2d89db4f7",
       "source": "PANews",
-      "published": "2026-12-06T11:46:19+08:00",
-      "summary": "PANews 12月6日消息，据官方公告，币安计划在未来几天内分批将 BTC 转移至新的冷钱包地址。此举属于内部转账安排，用户无需进行任何操作。待调整完成后，将更新“储备金证明”，以便用户核实其资产的储备支撑情况。 昨日消息 ，币安发布抗量…",
+      "published": "2026-12-06T23:19:27+08:00",
+      "summary": "PANews 12月6日消息，特朗普在社交平台上发文称，美国利率太高了！美联储难辞其咎！我们支付的利率比那些没有我们的贸易支持就会破产的国家还要高。没有真正的通胀，有的是通缩。房地产市场因为美联储而‘死寂’，其他行业也将随之而来。我们不需要…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据官方公告，币安计划在未来几天内分批将 BTC 转移至新的冷钱包地址。此举属于内部转账安排，用户无需进行任何操作。待调整完成后，将更新“储备金证明”，以便用户核实其资产的储备支撑情况。</p> <p><a href=\"https://www.panewslab.com/zh/articles/01a2455e-2fdb-7005-8a85-780ff8edf1ee\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">昨日消息</a>，币安发布抗量子首批行动与行业支持计划，首期资金不低于1000万美元。</p>"
+      "content": "<p>PANews 12月6日消息，特朗普在社交平台上发文称，美国利率太高了！美联储难辞其咎！我们支付的利率比那些没有我们的贸易支持就会破产的国家还要高。没有真正的通胀，有的是通缩。房地产市场因为美联储而‘死寂’，其他行业也将随之而来。我们不需要小幅降息，我们需要大幅降息，以便把赚到的钱用于偿还债务，而不是让利息越积越多。美联储必须迅速行动。时间至关重要！</p>"
     },
     {
-      "title": "ViaBTC矿池创始人：本轮BTC底部或在2万至3万美元之间，预计2027年下半年出现",
-      "url": "https://www.panewslab.com/zh/articles/01a24969-15a8-718a-9fa2-0bbfd4978ffb",
+      "title": "多家美国科技巨头被曝成立“作战室”，演练应对国会质询",
+      "url": "https://www.panewslab.com/zh/articles/01a24bec-e2b4-71c8-abbb-2929e40ffece",
       "source": "PANews",
-      "published": "2026-12-06T11:32:33+08:00",
-      "summary": "PANews 12月6日消息，ViaBTC 矿池创始人 Haipo Yang 发文预测，本轮比特币的底部大概在 2 万至 3 万美元之间，至于时间点，最有可能出现在 2027 年下半年。Haipo Yang 认为理由有两点：一是从 12 万…",
+      "published": "2026-12-06T23:15:45+08:00",
+      "summary": "PANews 12月6日消息，据BBC及环球网报道，多位知情人士透露，继英伟达CEO黄仁勋本周在国会接受质询后，多家美国大型科技公司内部已成立所谓“作战室”，推演并排练高管如何应对明年国会听证会的质询。据悉，随着民主党将于明年1月掌控美国国…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，ViaBTC 矿池创始人 Haipo Yang 发文预测，本轮比特币的底部大概在 2 万至 3 万美元之间，至于时间点，最有可能出现在 2027 年下半年。Haipo Yang 认为理由有两点：一是从 12 万美元上方跌落的 A 浪耗时 9 个月，当前刚开始的 C 浪没有理由更短；二是减半叙事，下一次减半在 2028 年 4 月左右，市场通常会提前 6 至 9 个月炒作，恰好指向 2027 年三季度。</p> <p>Haipo Yang 建议，当前属于“垃圾时间”应继续等待；到 2027 年三季度，需横盘至少一个月后再开始买入，这是最稳妥的方式；在减半前应卖出，不要指望减半后创下新高，因为 6 万美元将构成难以突破的强阻力。除非是技术高超的短线交易者，否则目前最好的选择就是暂时忘掉这个市场。</p>"
+      "content": "<p>PANews 12月6日消息，据BBC及环球网报道，多位知情人士透露，继英伟达CEO黄仁勋本周在国会接受质询后，多家美国大型科技公司内部已成立所谓“作战室”，推演并排练高管如何应对明年国会听证会的质询。据悉，随着民主党将于明年1月掌控美国国会两院，科技企业与特朗普政府的往来及捐款将面临严格审查。知情人士称，埃隆·马斯克预计将出席至少一场国会公开听证会，焦点或涵盖“政府效率部”削减联邦机构及“星链”在乌故障等问题。</p>"
     },
     {
-      "title": "ETH突破1400美元，日内涨幅 8.78%",
-      "url": "https://www.panewslab.com/zh/articles/01a24962-956e-742e-99cc-40c253a6fbe7",
+      "title": "数据：3.5亿枚USDC从Aave转至Poloniex",
+      "url": "https://www.panewslab.com/zh/articles/01a24bd7-bb25-7499-b417-2d0a5cb05725",
       "source": "PANews",
-      "published": "2026-12-06T11:25:27+08:00",
-      "summary": "PANews 12月6日消息，欧易OKX行情显示，ETH刚刚突破1400美元，现报1401.04美元/枚，日内涨幅 8.78%。",
+      "published": "2026-12-06T22:52:39+08:00",
+      "summary": "PANews 12月6日消息，据The Defiant报道，Whale Alert监测显示，一笔3.5亿枚USDC（约3.504亿美元）从Aave以太坊V3主市场转入Poloniex地址。受此次大额提现影响，Aave V3以太坊市场USDC…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，欧易OKX行情显示，ETH刚刚突破1400美元，现报1401.04美元/枚，日内涨幅 8.78%。</p>"
+      "content": "<p>PANews 12月6日消息，据The Defiant报道，Whale Alert监测显示，一笔3.5亿枚USDC（约3.504亿美元）从Aave以太坊V3主市场转入Poloniex地址。受此次大额提现影响，Aave V3以太坊市场USDC可用流动性从7.721亿美元降至4.221亿美元，资金池利用率由77.30%升至86.20%，年化浮动借款利率由4.18%升至4.54%，存款年化利率由2.91%升至3.52%。</p>"
     },
     {
-      "title": "某巨鲸向Binance存入65万枚UNI，此前买入的132万枚UNI目前浮亏超600万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a24957-dbab-73df-8c67-ef162194750d",
+      "title": "纳斯达克明日10:00起启动23小时交易，与A股交易时段重合3.5小时",
+      "url": "https://www.panewslab.com/zh/articles/01a24bd7-7efc-74e9-81d2-1355ec64efcd",
       "source": "PANews",
-      "published": "2026-12-06T11:13:44+08:00",
-      "summary": "PANews 12月6日消息，据 Lookonchain 监测，11小时前，巨鲸 0xC374 向 Binance 存入 65 万枚 UNI（价值 235 万美元），旨在止损。该巨鲸在 9 月 24 日至 11 月 6 日期间累计买入了 1…",
+      "published": "2026-12-06T22:52:23+08:00",
+      "summary": "PANews 12月6日消息，据央视财经报道，纳斯达克交易所将于明日10:00（UTC+8）起实行每周五个交易日、每天近23小时的交易模式。按冬令时计算，盘后交易于9:00（UTC+8）结束，隔夜交易于10:00开启，持续至16:55（UT…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据 Lookonchain 监测，11小时前，巨鲸 0xC374 向 Binance 存入 65 万枚 UNI（价值 235 万美元），旨在止损。该巨鲸在 9 月 24 日至 11 月 6 日期间累计买入了 132 万枚 UNI（价值 1105 万美元），平均成本价为 8.35 美元；目前已亏损超过 600 万美元。</p>"
+      "content": "<p>PANews 12月6日消息，据央视财经报道，纳斯达克交易所将于明日10:00（UTC+8）起实行每周五个交易日、每天近23小时的交易模式。按冬令时计算，盘后交易于9:00（UTC+8）结束，隔夜交易于10:00开启，持续至16:55（UTC+8）。此前，纳斯达克常规交易时段为22:30至次日5:00（UTC+8），加上盘前和盘后交易，每天可交易16小时。新增的隔夜时段与A股10:00至11:30、13:00至15:00的交易时间重合，合计3.5小时。</p>"
     },
     {
-      "title": "数据：早期矿工转移189笔50 BTC区块奖励，价值约4.14亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a247b3-43bb-7517-b087-056d1f201099",
-      "source": "PANews",
-      "published": "2026-12-06T03:34:14+08:00",
-      "summary": "PANews 12月6日消息，据The Block报道，价值约4.14亿美元的早期比特币已开始移动。2009年和2010年间挖出的189笔50 BTC挖矿奖励在周三至周六之间发生转移，多为完全相同的转账模式。专家将这些转账与同一名早期矿工关…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据The Block报道，价值约4.14亿美元的早期比特币已开始移动。2009年和2010年间挖出的189笔50 BTC挖矿奖励在周三至周六之间发生转移，多为完全相同的转账模式。专家将这些转账与同一名早期矿工关联，而非Satoshi Nakamoto。</p> <p>不过，在12月3日至12月5日期间，该早期矿工将超过130笔50 BTC区块奖励转入现代SegWit（bc1q）地址。12月5日，另一笔来自30178号区块的50 BTC奖励被转移；调查人员确认该交易与此前两天的同一早期矿工迁移模式一致。相关监测显示，该2009年底至2010年初挖矿的矿工已累计激活并转移8850枚BTC，总价值约3.78亿美元。</p>"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T22:20:00+08:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
+      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
     },
     {
-      "title": "数据：加密借贷协议单日清算超6.3亿美元，创纪录",
-      "url": "https://www.panewslab.com/zh/articles/01a247a4-7d82-7767-9cd1-da27a1dd48ba",
-      "source": "PANews",
-      "published": "2026-12-06T03:18:06+08:00",
-      "summary": "PANews 12月6日消息，据Solid Intel监测并援引Blockworks数据，加密借贷协议单日清算额超过6.3亿美元，创纪录。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月6日消息，据Solid Intel监测并援引Blockworks数据，加密借贷协议单日清算额超过6.3亿美元，创纪录。</p>"
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-06T22:08:00+08:00",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
+      "image_local": "assets/newsbot/img/ce50fd76742c5ab9.jpg",
+      "content": "<p></p><p>The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.</p>"
     }
   ]
 }
