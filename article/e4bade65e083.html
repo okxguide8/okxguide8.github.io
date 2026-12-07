@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitalik：Aztec以密码学与TEE的2-of-2机制抵御BN254风险，可作短期过渡方案 - Web3 导航</title>
+<meta name="description" content="PANews 12月7日消息，以太坊联合创始人Vitalik Buterin发文称，Aztec因在使用正确跨链桥的前提下，采用密码学与可信执行环境（TEE）的2-of-2机制，对BN254曲线风险具备一层防护。他表示，自己认同将TEE作为额…">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Exchange Guide">
+<meta property="og:title" content="Vitalik：Aztec以密码学与TEE的2-of-2机制抵御BN254风险，可作短期过渡方案">
+<meta property="og:description" content="PANews 12月7日消息，以太坊联合创始人Vitalik Buterin发文称，Aztec因在使用正确跨链桥的前提下，采用密码学与可信执行环境（TEE）的2-of-2机制，对BN254曲线风险具备一层防护。他表示，自己认同将TEE作为额…">
+<meta property="article:published_time" content="2026-12-07T06:46:46+00:00">
+<meta property="article:author" content="PANews">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vitalik：Aztec以密码学与TEE的2-of-2机制抵御BN254风险，可作短期过渡方案">
+<meta name="twitter:description" content="PANews 12月7日消息，以太坊联合创始人Vitalik Buterin发文称，Aztec因在使用正确跨链桥的前提下，采用密码学与可信执行环境（TEE）的2-of-2机制，对BN254曲线风险具备一层防护。他表示，自己认同将TEE作为额…">
+<link rel="icon" href="../assets/newsbot/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/newsbot/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Vitalik\uff1aAztec\u4ee5\u5bc6\u7801\u5b66\u4e0eTEE\u76842-of-2\u673a\u5236\u62b5\u5fa1BN254\u98ce\u9669\uff0c\u53ef\u4f5c\u77ed\u671f\u8fc7\u6e21\u65b9\u6848",
+  "datePublished": "2026-12-07T06:46:46+00:00",
+  "dateModified": "2026-12-07T06:46:46+00:00",
+  "description": "PANews 12\u67087\u65e5\u6d88\u606f\uff0c\u4ee5\u592a\u574a\u8054\u5408\u521b\u59cb\u4ebaVitalik Buterin\u53d1\u6587\u79f0\uff0cAztec\u56e0\u5728\u4f7f\u7528\u6b63\u786e\u8de8\u94fe\u6865\u7684\u524d\u63d0\u4e0b\uff0c\u91c7\u7528\u5bc6\u7801\u5b66\u4e0e\u53ef\u4fe1\u6267\u884c\u73af\u5883\uff08TEE\uff09\u76842-of-2\u673a\u5236\uff0c\u5bf9BN254\u66f2\u7ebf\u98ce\u9669\u5177\u5907\u4e00\u5c42\u9632\u62a4\u3002\u4ed6\u8868\u793a\uff0c\u81ea\u5df1\u8ba4\u540c\u5c06TEE\u4f5c\u4e3a\u989d\u2026",
+  "inLanguage": "zh-CN",
+  "publisher": { "@type": "Organization", "name": "Web3 Exchange Guide" }
+}
+</script>
+</head>
+<body>
+
+<header class="header-bar">
+  <nav class="nav-links" aria-label="主导航">
+    <a href="../index.html">🏠 首页</a>
+    <a href="../article-usstock.html">📈 美股教程</a>
+    <a href="../news.html">🔥 币圈快讯</a>
+    <a href="../news-archive.html">📚 往期归档</a>
+  </nav>
+</header>
+
+<main>
+  <nav class="breadcrumb" aria-label="面包屑">
+    <a href="../news.html">快讯首页</a>
+    <span aria-hidden="true">›</span>
+    <a href="../news-2026-12-07.html">2026-12-07</a>
+    <span aria-hidden="true">›</span>
+    <span class="current">正文</span>
+  </nav>
+
+  <article class="article">
+    <h1 class="article-title">Vitalik：Aztec以密码学与TEE的2-of-2机制抵御BN254风险，可作短期过渡方案</h1>
+
+    <div class="meta-row">
+      <time datetime="2026-12-07T06:46:46+00:00">2026-12-07 14:46</time>
+<span>·</span><span class="badge">PANews</span>      <span>·</span><span>320 字</span>
+    </div>
+
+
+    <div class="article-body">
+<p>PANews 12月7日消息，以太坊联合创始人Vitalik Buterin发文称，Aztec因在使用正确跨链桥的前提下，采用密码学与可信执行环境（TEE）的2-of-2机制，对BN254曲线风险具备一层防护。他表示，自己认同将TEE作为额外防御层的“叠加式”用法，曾在1至2年前为zk rollup倡议这一做法，近几个月又针对高风险混淆协议提出同样主张。Vitalik认为，在生态系统升级至全面形式化验证（FV）和基于哈希的隐私方案之前，这可以成为相关项目的一条短期路径。</p> <p>今日稍早，Aztec<a href="https://www.panewslab.com/zh/articles/01a24e8d-a0ad-7550-b369-5042cc9b0908" target="_blank" rel="noopener noreferrer nofollow">已宣布开源安全协议Oxide</a>，称该协议用于防范密码学层面的安全缺陷并保护用户资金，且在BN254警告发出前，zk.money上的资金已受其保护。</p>
+    </div>
+
+    <aside class="source-note">
+      <p>本文由 <strong>PANews</strong> 发布，本站仅作聚合展示。</p>
+      <a class="origin-link" href="https://www.panewslab.com/zh/articles/01a24f41-414e-73b6-9d52-cde72a5895b9" target="_blank" rel="noopener noreferrer nofollow">
+        查看原文出处<span aria-hidden="true"> ↗</span>
+      </a>
+    </aside>
+  </article>
+
+  <section class="related" aria-label="相关快讯">
+    <h2 class="related-title">同日其他快讯</h2>
+    <ul class="related-list">
+      <li>
+        <a href="a3818514979e.html">
+          <span class="related-time">15:30</span>
+          <span class="related-text">Upbit将在BTC、USDT市场上线SAPIEN代币</span>
+        </a>
+      </li>
+      <li>
+        <a href="66cd1f857356.html">
+          <span class="related-time">15:29</span>
+          <span class="related-text">STRK短时冲高近19%后回落，仍较拉升前涨逾11%</span>
+        </a>
+      </li>
+      <li>
+        <a href="c6c9f727603b.html">
+          <span class="related-time">15:24</span>
+          <span class="related-text">社交化 Meme 交易平台豹拉（Baola）开启公测，首届天梯排位赛奖池最高达 10 万美元</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <aside class="affiliate-box" aria-label="交易所注册入口">
+    <h3>🚀 开启 Web3 交易之旅</h3>
+    <p>通过专属邀请链接注册，可享受手续费返还与新手礼包。</p>
+    <div class="btn-group">
+      <a class="btn-exchange" href="https://www.topfgcnzqwl.net/join/N4LJDJWM" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 欧易 OKX</span>
+<span class="btn-badge">20% 手续费返现</span>      </a>
+      <a class="btn-exchange" href="https://www.usnbweb.blue/register?ref=ZV2BH3A6" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 币安 Binance</span>
+<span class="btn-badge">全球交易量第一</span>      </a>
+      <a class="btn-exchange" href="https://www.gateport.business/zh/signup/VAMVUF1BBA?ref_type=103" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 芝麻开门 Gate.io</span>
+<span class="btn-badge">老牌山寨币首选</span>      </a>
+      <a class="btn-exchange" href="https://www.htx.net.im/invite/zh-cn/1f?invite_code=pyb3e223" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 HTX 火币</span>
+<span class="btn-badge">老牌大厂信誉</span>      </a>
+      <a class="btn-exchange" href="https://share.glassgs.com/u/J3P5Z15T" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 Bitget 交易所</span>
+<span class="btn-badge">跟单与衍生品热门</span>      </a>
+      <a class="btn-exchange" href="https://www.bybitglobal.com/invite?ref=9OVJEKW&amp;medium=referral&amp;utm_campaign=evergreen" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 Bybit 交易所</span>
+<span class="btn-badge">衍生品与 Launchpad 热门</span>      </a>
+      <a class="btn-exchange" href="https://wqayejx.online/zh-CN/register?vipCode=vip888df" target="_blank" rel="sponsored noopener noreferrer">
+        <span class="btn-title">🔥 WEEX 唯客</span>
+<span class="btn-badge">合约与跟单优选</span>      </a>
+    </div>
+    <p class="disclosure">本页含推广/返佣链接，通过该链接注册可能为我们带来收益。</p>
+  </aside>
+</main>
+
+<footer>
+  <p class="disclaimer">本页内容由公开数据源自动聚合，仅供参考，不构成任何投资建议。数字资产价格波动剧烈，请自行评估风险。</p>
+  <p class="copyright">© 2026 Web3 Exchange Guide · 多源自动化快讯聚合系统</p>
+</footer>
+
+</body>
+</html>
