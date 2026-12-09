@@ -1,8 +1,128 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:25:27.260539+08:00",
+  "generated_at": "2026-12-09T18:50:38.274825+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "CryptoRank：2018年以来比特币被“宣布死亡”305次，若每次投入100美元回报率约287%",
+      "url": "https://www.panewslab.com/zh/articles/01a25a66-7fe5-7763-a971-3a8ee5f75a9b",
+      "source": "PANews",
+      "published": "2026-12-09T18:43:16+08:00",
+      "summary": "PANews 12月9日消息，CryptoRank 发文分析，自 2018 年以来，比特币已被宣布“死亡”达 305 次。若每次“死亡”声明时都投入 100 美元，总投入 30,500 美元，当前价值约 117,900 美元（约合 2.44…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，CryptoRank 发文分析，自 2018 年以来，比特币已被宣布“死亡”达 305 次。若每次“死亡”声明时都投入 100 美元，总投入 30,500 美元，当前价值约 117,900 美元（约合 2.44 枚比特币），净利润为 87,400 美元，投资回报率（ROI）达 287%。即便经历近期市场下跌，这一假设投资组合的价值仍接近初始投资额的 4 倍。值得一提的是，《经济学人》昨日刊文，再次提出“比特币是否真的死了”的问题。</p> <p><img src=\"../assets/newsbot/img/cc8d629c4ff3833d.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></p>"
+    },
+    {
+      "title": "CoinDesk：Gate 11 月现货交易量环比增长 19.6%，市场份额升至 5.83% 位列全球第四",
+      "url": "https://www.panewslab.com/zh/articles/01a25a5e-5f67-702e-b0fc-0e97b431799d",
+      "source": "PANews",
+      "published": "2026-12-09T18:34:23+08:00",
+      "summary": "PANews 12月9日消息，据 CoinDesk 最新发布的《Exchange Review》报告，2026 年 11 月，Gate 现货交易量达 596 亿美元，环比增长 19.6%，在现货市场整体交易量下滑的背景下实现逆势增长。Gat…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，据 CoinDesk 最新发布的《Exchange Review》报告，2026 年 11 月，Gate 现货交易量达 596 亿美元，环比增长 19.6%，在现货市场整体交易量下滑的背景下实现逆势增长。Gate 现货市场份额由 10 月的 4.86% 提升至 5.83%，位列全球现货交易平台第四。同期，CoinDesk Data 评级的头部交易平台（Top-Tier Exchanges）现货交易量下降 8.8%。Gate 在行业交易活跃度普遍下降的情况下实现份额提升，巩固了其全球头部交易平台地位。</p> <p>报告显示，11 月中心化交易平台现货总交易量为 9,700 亿美元，环比下降 5.3%。Gate 现货交易量与市场份额的双重增长，体现出其在全球数字资产交易市场的持续竞争力。目前，Gate 已支持超过 5,500 种现货交易资产，并提供多元化交易服务，持续拓展数字资产交易覆盖范围。</p> <p>在资金安全与透明度建设方面，报告还提及 Gate 于 11 月 5 日推出 PoSEC 资金安全证明标准。该体系通过公开资金存储结构及风险覆盖能力，将资产安全的可验证范围从储备充足性进一步延伸至存储安全。根据 Gate 此前披露的数据，其冷存储覆盖率达 104.58%，在覆盖全部用户资金的同时，为极端风险情景预留安全冗余，加速推动行业资金安全与透明度标准升级。</p>"
+    },
+    {
+      "title": "华尔街2027展望汇总：德银预测标普再涨23%，另类资产获12家机构一致看多",
+      "url": "https://www.panewslab.com/zh/articles/01a25a56-4313-735a-87db-53c50f8914c1",
+      "source": "PANews",
+      "published": "2026-12-09T18:25:32+08:00",
+      "summary": "PANews 12月9日消息，PANews 梳理高盛、摩根士丹利、瑞银、汇丰等 19 家国际金融机构发布的 21 份 2027 年度展望发现，华尔街对 2027 年的主流配置是增配股票和债券、低配现金： 股票：14 个标普 500 年底目标…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，PANews 梳理高盛、摩根士丹利、瑞银、汇丰等 19 家国际金融机构发布的 21 份 2027 年度展望发现，华尔街对 2027 年的主流配置是增配股票和债券、低配现金：</p> <p>股票：14 个标普 500 年底目标点位中 13 个高于现价，区间 7,000 至 9,000 点，中位数 8,450 点；</p> <p>债券：谈到债券的 13 家机构中 9 家看多，主要理由是锁定约 6% 的票息；</p> <p>黄金：瑞银与法兴看至 5,000 美元/盎司，高盛看至 4,650 美元/盎司；</p> <p>另类资产：表态的 12 家机构全部看多，基础设施被点名最多（5 家）；保德信预计AI数据中心用电需求将增至2027年的35 吉瓦；</p> <p>风险：13 家机构提到 AI 回报不及预期，12 家提到中东冲突与能源价格。</p> <p>加密资产方面，上述传统机构的配置建议均未纳入比特币；加密及跨界机构 21Shares、Sygnum 与渣打给出的 2027 年比特币目标价在 10 万至 13 万美元之间。</p> <p>更多内容，点击 <a href=\"https://interactive.panewslab.com/wall-street-2027-outlook\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">PANews 交互式</a>专题查看。</p>"
+    },
+    {
+      "title": "BTC突破49000美元，日内涨幅 5.68%",
+      "url": "https://www.panewslab.com/zh/articles/01a25a52-e5b4-719b-877d-35aeb615b311",
+      "source": "PANews",
+      "published": "2026-12-09T18:21:51+08:00",
+      "summary": "PANews 12月9日消息，欧易OKX行情显示，BTC刚刚突破49000美元，现报49015.80美元/枚，日内涨幅 5.68%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，欧易OKX行情显示，BTC刚刚突破49000美元，现报49015.80美元/枚，日内涨幅 5.68%。</p>"
+    },
+    {
+      "title": "2个钱包在Aster做多51,542枚PIEVERSE，目前获利16.6万美元，收益率达409.24%",
+      "url": "https://www.panewslab.com/zh/articles/01a25a50-0003-7147-84eb-0b81f3282917",
+      "source": "PANews",
+      "published": "2026-12-09T18:18:42+08:00",
+      "summary": "PANews 12月9日消息，据 Lookonchain 监测，2 个钱包在 Aster 上做多买入了总计 51,542 枚 PIEVERSE（价值 21 万美元），目前已获利 16.6 万美元，收益率高达 409.24%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，据 Lookonchain 监测，2 个钱包在 Aster 上做多买入了总计 51,542 枚 PIEVERSE（价值 21 万美元），目前已获利 16.6 万美元，收益率高达 409.24%。</p>"
+    },
+    {
+      "title": "Conflux发布后量子密码迁移路线图，完成全面迁移的目标时间设定为2029年",
+      "url": "https://www.panewslab.com/zh/articles/01a25a43-1f1e-7429-ac48-7815f36bedf9",
+      "source": "PANews",
+      "published": "2026-12-09T18:04:38+08:00",
+      "summary": "PANews 12月9日消息，Conflux Network 发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为 2029 年。Conflux 将推出一个专门的后量子测试网，用于评估多种签名方案。预计到 2027 年年中，支持后量子安…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，Conflux Network 发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为 2029 年。Conflux 将推出一个专门的后量子测试网，用于评估多种签名方案。预计到 2027 年年中，支持后量子安全的智能合约钱包即可投入使用，且无需进行主网硬分叉。原生账户系统和权益证明（PoS）共识机制的升级计划将持续推进至 2028 年。Conflux 计划在 2029 年完成整体后量子迁移，并将与验证者、开发者、用户及生态合作伙伴携手合作，共同实现这一目标。目前用户无需迁移主网资产。测试网启动时间及参与方式将另行公布。</p>"
+    },
+    {
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-09T18:01:29+08:00",
+      "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D2SN9NCSFS27DMFJWHABPG/hi-what-is-insider-trading-cboe-1.jpg",
+      "image_local": "assets/newsbot/img/88c0410289353f12.jpg",
+      "content": "<p></p><p>Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.</p>"
+    },
+    {
+      "title": "一位2009年早期矿工或已完成1200枚BTC迁移，价值约5820万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a25a3d-f24c-752c-911a-c76c84734dcc",
+      "source": "PANews",
+      "published": "2026-12-09T17:58:58+08:00",
+      "summary": "PANews 12月9日消息，据 mempool 创始人 mononaut 监测，一名 2009 年的比特币矿工似乎已完成迁移，于 12 月 8 日至 9 日累计转移 24 笔区块奖励，共计 1200 枚 BTC，价值约 5820 万美元…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，据 mempool 创始人 mononaut 监测，一名 2009 年的比特币矿工似乎已完成迁移，于 12 月 8 日至 9 日累计转移 24 笔区块奖励，共计 1200 枚 BTC，价值约 5820 万美元。目前没有迹象表明该矿工在相关区块高度范围内还掌握其他未花费的区块奖励。</p>"
+    },
+    {
+      "title": "斯坦福大学教授：新型密码学方案Praxis或能让比特币在无需软分叉的情况下执行复杂的规则",
+      "url": "https://www.panewslab.com/zh/articles/01a25a26-b77f-75fa-abb4-9f7512b7678a",
+      "source": "PANews",
+      "published": "2026-12-09T17:33:36+08:00",
+      "summary": "PANews 12月9日消息，据 The Block 报道，斯坦福大学教授、Babylon 联合创始人 David Tse 表示，一种名为“Praxis”的新型密码学方案，可以让比特币在无需软分叉或特定操作方群体参与的情况下，执行更为复杂的…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，据 The Block 报道，斯坦福大学教授、Babylon 联合创始人 David Tse 表示，一种名为“Praxis”的新型密码学方案，可以让比特币在无需软分叉或特定操作方群体参与的情况下，执行更为复杂的条件限制。Praxis 是 Tse 与 Nikhil Vanjani、Psi Vesely 共同撰写的一篇论文中提出的一种实用型“见证加密”方案。它生成的密文大小为 7.88 GB，且笔记本电脑可在几秒钟内完成密文的创建与解密。</p>"
+    },
+    {
+      "title": "aelf：主链和侧链的公共全节点访问已恢复",
+      "url": "https://www.panewslab.com/zh/articles/01a25a19-1c52-7402-b8e5-1ddb0c4a8179",
+      "source": "PANews",
+      "published": "2026-12-09T17:18:44+08:00",
+      "summary": "PANews 12月9日消息，L1 区块链 aelf 表示，其主链和侧链的公共全节点访问已恢复，区块浏览器 aelfscan 仍在恢复中。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，L1 区块链 aelf 表示，其主链和侧链的公共全节点访问已恢复，区块浏览器 aelfscan 仍在恢复中。</p>"
+    },
+    {
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-09T16:56:39+08:00",
+      "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer agai…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg",
+      "image_local": "assets/newsbot/img/f8af10d2f2bf669f.jpg",
+      "content": "<p></p><p>The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.</p>"
+    },
+    {
+      "title": "OKX Star：未来十年稳定币市场规模或达 3 万亿美元，AI 将推动加密应用发展",
+      "url": "https://www.panewslab.com/zh/articles/01a259ed-2cb2-71ea-873a-151f62a585ed",
+      "source": "PANews",
+      "published": "2026-12-09T16:30:45+08:00",
+      "summary": "PANews 12月9日消息，在近日与BrainBroCrypto（@BrainBroCrypto）的访谈中，OKX 创始人兼 CEO Star 表示，稳定币是现实世界资产代币化的重要起点，也是目前最成功的代币化形式之一。他认为，未来十年稳…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月9日消息，在近日与BrainBroCrypto（@BrainBroCrypto）的访谈中，OKX 创始人兼 CEO Star 表示，稳定币是现实世界资产代币化的重要起点，也是目前最成功的代币化形式之一。他认为，未来十年稳定币市场规模有望从目前约 3,000 亿美元增长至 3 万亿美元，而股票、债券等更多传统金融资产的代币化，将进一步拓展区块链技术的应用空间。</p> <p>在 AI 方面，Star 表示，AI 智能体具备全天候运行的特点，未来可能更加倾向于使用加密货币及区块链钱包作为资金账户。OKX 已推出智能体钱包，并通过 OKX AI Skills 支持智能体接入相关能力。此外，OKX 正在深入推进 AI 应用，目前约 25% 的工程任务由 AI 完成，相关工作仍需人工审查及上线管理。他认为，AI 与区块链技术的结合将为加密行业带来新的发展机会。</p>"
+    },
     {
       "title": "GameStop清仓比特币，售价较买入低近20%",
       "url": "https://www.panewslab.com/zh/articles/01a257dd-844e-73a7-a7c8-3a6b1fc4087e",
