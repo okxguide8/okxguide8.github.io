@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:45:54.390654+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T13:40:42.518909+08:00",
   "items": [
     {
-      "title": "两枚各含100枚比特币的Casascius实体金条本月被拆封，释放约940万美元资产",
-      "url": "https://www.panewslab.com/zh/articles/01a25dd5-92c6-73a3-b215-1d4193997868",
+      "title": "一沉寂11.4年的预挖地址被激活，内含3000枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a2639a-a617-70b7-a2e0-fa18dd8aa55f",
       "source": "PANews",
-      "published": "2026-12-10T10:43:27+08:00",
-      "summary": "PANews 12月10日消息，据Bitcoin News报道，两枚各含100枚比特币的Casascius实体金条分别于12月2日和12月5日被拆封，释放约940万美元的比特币。Casascius实体币由Mike Caldwell于2011…",
+      "published": "2026-12-11T13:36:49+08:00",
+      "summary": "PANews 12月11日消息，据Whale Alert监测，一个沉寂11.4年的预挖地址被刚刚激活，内含3000枚ETH（434.5292万美元）。该地址在2015年时仅价值930美元。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，据Bitcoin News报道，两枚各含100枚比特币的Casascius实体金条分别于12月2日和12月5日被拆封，释放约940万美元的比特币。Casascius实体币由Mike Caldwell于2011年开始发行，私钥隐藏在防拆全息封膜下，必须破坏封膜才能使用。截至10月1日以来，Casascius Explorer记录显示，已有229枚实体币及金条被兑换，涉及510.6枚比特币，其中12月兑换量已超过上述总量的一半。</p>"
+      "content": "<p>PANews 12月11日消息，据Whale Alert监测，一个沉寂11.4年的预挖地址被刚刚激活，内含3000枚ETH（434.5292万美元）。该地址在2015年时仅价值930美元。</p>"
     },
     {
-      "title": "ZetaLabs正式上线，ZETA代币今日开始迁移至Solana",
-      "url": "https://www.panewslab.com/zh/articles/01a25dd2-86c9-70a0-bfbb-e7e398c3ef36",
+      "title": "Sonic发布后量子安全路线图：2027年Q1引入后量子验证者密钥",
+      "url": "https://www.panewslab.com/zh/articles/01a26399-387e-71cf-8a4b-feb585cf26e0",
       "source": "PANews",
-      "published": "2026-12-10T10:40:07+08:00",
-      "summary": "PANews 12月10日消息，ZetaLabs宣布正式上线，定位为面向Solana生态的金融情报与私密聊天平台，支持用户通过自然语言查询加密货币、股票、永续合约、大宗商品及预测市场等资产信息，并获取实时市场数据及可核查的信息来源。 目前…",
+      "published": "2026-12-11T13:35:15+08:00",
+      "summary": "PANews 12月11日消息，Sonic官方发布后量子安全路线图，计划于2027年第一季度通过网络升级引入后量子验证者密钥，验证者无需重新注册或转移质押资产即可更换密钥。过渡宽限期内，网络将同时接受现有及后量子验证者签名，宽限期结束后将不…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，ZetaLabs宣布正式上线，定位为面向Solana生态的金融情报与私密聊天平台，支持用户通过自然语言查询加密货币、股票、永续合约、大宗商品及预测市场等资产信息，并获取实时市场数据及可核查的信息来源。</p> <p>目前，ZetaLabs已开放多项功能，包括集成实时行情与网页搜索的AI对话、在同一聊天窗口切换不同主流AI模型，以及连接Phantom、Backpack和Solflare钱包，查询个人持仓情况。此外，平台还支持记忆功能，用户可以随时查看或删除已保存的信息。</p> <p>与此同时，ZETA代币迁移至Solana的工作即将启动。官方表示，迁移快照预计于北京时间12月10日13:00左右完成，迁移工作也将于这一时段启动。Solana链上的流动性及交易预计于北京时间12月11日00:00开放。对于使用支持迁移的交易所持有ZETA的用户，无需进行额外操作。</p> <p>此外，ZetaLabs还上线了年度回顾活动「Solana Unwrapped 2026」，用户可以通过一张卡片查看年度链上活动，包括最常使用的应用、2026年盈亏及成就徽章等，并自主选择分享内容。该活动免费开放至12月31日。</p>"
+      "content": "<p>PANews 12月11日消息，Sonic官方发布后量子安全路线图，计划于2027年第一季度通过网络升级引入后量子验证者密钥，验证者无需重新注册或转移质押资产即可更换密钥。过渡宽限期内，网络将同时接受现有及后量子验证者签名，宽限期结束后将不再接受旧签名参与共识。</p> <p>此外，Sonic计划在后续网络升级中支持用户将现有账户升级为智能账户，在保留原有地址的同时启用后量子签名，并允许撤销原有签名密钥，具体时间尚未公布。项目还计划于2027年第一季度推出基准测试网，评估后量子签名对网络性能及交易最终确认的影响。上述升级仍处于规划阶段，后续设计和时间安排可能调整。</p>"
     },
     {
-      "title": "Solana主网将要求程序部署升级至sBPFv3，旧版本程序仍可运行",
-      "url": "https://www.panewslab.com/zh/articles/01a25dd0-dc1b-7240-9747-291a46483c34",
+      "title": "美国议员拟为NSA增加20亿美元拨款，以应对AI带来的加密安全威胁",
+      "url": "https://www.panewslab.com/zh/articles/01a26396-18a3-721c-a216-88a54b8cb193",
       "source": "PANews",
-      "published": "2026-12-10T10:38:18+08:00",
-      "summary": "PANews 12月10日消息，据The Defiant报道，Solana主网即将启用SIMD-0500升级，要求开发者在部署、升级或将程序设为不可变时使用sBPFv3字节码。届时，标准部署机制loader-v3将拒绝使用sBPF v0、v…",
+      "published": "2026-12-11T13:31:50+08:00",
+      "summary": "PANews 12月11日消息，据POLITICO报道，美国国会议员在听取有关人工智能破解加密技术的机密简报后，推动为国家安全局（NSA）增加20亿美元拨款，以应对AI带来的加密安全威胁。美国众议院已通过一项临时拨款法案，其中包含向国防部拨…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，据The Defiant报道，Solana主网即将启用SIMD-0500升级，要求开发者在部署、升级或将程序设为不可变时使用sBPFv3字节码。届时，标准部署机制loader-v3将拒绝使用sBPF v0、v1和v2的程序，但已部署的旧版本程序仍可继续运行，核心程序迁移和升级不受此限制。</p> <p>此次调整主要影响开发者，迁移需要更新构建工具并重新编译程序，而非仅修改版本标记。普通钱包和应用用户无需采取任何行动。目前该功能已在Solana测试网和开发网上启用，主网尚待激活，Anza的功能跟踪器暂未公布具体激活Epoch。PANews 12月10日消息，</p>"
+      "content": "<p>PANews 12月11日消息，据POLITICO报道，美国国会议员在听取有关人工智能破解加密技术的机密简报后，推动为国家安全局（NSA）增加20亿美元拨款，以应对AI带来的加密安全威胁。美国众议院已通过一项临时拨款法案，其中包含向国防部拨款20亿美元用于网络安全和人工智能，目前仍待参议院批准。</p> <p>报道称，美国情报部门近日持续向国会议员通报AI在密码学领域的研究进展。Anthropic和OpenAI近期披露，其未发布模型发现了现有加密方法中的缺陷。NSA已建议国家安全系统运营方加快向后量子加密迁移。参议院情报委员会副主席Mark Warner表示，这笔资金将用于应对AI对情报部门任务及国家安全体系带来的变化。</p>"
     },
     {
-      "title": "加密市场多数上涨，DeFi板块涨超2%，BTC一度突破5万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a25dc1-6f72-7796-995c-0945431bf885",
+      "title": "以太坊现货 ETF 昨日总净流入 1904.49 万美元，贝莱德ETHA净流入8641.81 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a26382-095f-76e5-9941-91064a76fa08",
       "source": "PANews",
-      "published": "2026-12-10T10:21:27+08:00",
-      "summary": "PANews 12月10日消息，根据SoSoValue数据，受谷歌团队解析比特币目前不存在被攻破的风险等综合因素影响，加密市场多数上涨，其中，DeFi板块表现突出，24小时上涨2.68%，板块内，Lighter（LIT）上涨5.47%，Hy…",
+      "published": "2026-12-11T13:08:00+08:00",
+      "summary": "PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）以太坊现货 ETF 总净流入 1904.49 万美元。 昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，根据SoSoValue数据，受谷歌团队解析比特币目前不存在被攻破的风险等综合因素影响，加密市场多数上涨，其中，DeFi板块表现突出，24小时上涨2.68%，板块内，Lighter（LIT）上涨5.47%，Hyperliquid（HYPE）上涨5.39%。<br>\n同时，Bitcoin（BTC）上涨2.70%，盘中一度突破5万美元，现回落至4.8万美元；Ethereum（ETH）上涨2.80%，一度突破1500美元，现报1470美元。值得注意的是，MAG7.ssi上涨2.50%，DEFI.ssi上涨2.46%，MEME.ssi下跌1.05%。<br>\n表现亮眼的板块还包括：AI板块24小时上涨1.29%，Kite（KITE）上涨11.08%；PayFi板块上涨1.11%，Telcoin（TEL）上涨7.92%；Layer1板块上涨0.67%，Network（CC）上涨2.29%；CeFi板块上涨0.47%，OKB（OKB）上涨3.67%。<br>\n其他板块方面，Meme板块下跌1.87%；Layer2板块下跌1.97%，Starknet（STRK）下跌8.92%。</p>"
+      "content": "<p>PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）以太坊现货 ETF 总净流入 1904.49 万美元。<br>\n昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流入为 8641.81 万美元，目前 ETHA 历史总净流入达 106.57 亿美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为富达（Fidelity） ETF FETH，单日净流出为 4839.39 万美元，目前 FETH 历史总净流入达 22.75 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 73.09 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.08%，历史累计净流入已达 105.39 亿美元。</p>"
     },
     {
-      "title": "Sei公布后量子安全路线图，计划支持账户迁移至ML-DSA签名",
-      "url": "https://www.panewslab.com/zh/articles/01a25dbf-a0e8-7311-be42-6965bb6166fe",
+      "title": "比特币现货 ETF 昨日总净流出 4105.16 万美元，过去 3 日净流入后首次净流出",
+      "url": "https://www.panewslab.com/zh/articles/01a26381-c4ba-7153-8683-5eb07f187bbb",
       "source": "PANews",
-      "published": "2026-12-10T10:19:29+08:00",
-      "summary": "PANews 12月10日消息，Sei官方发文公布后量子安全路线图，计划允许Sei账户采用NIST标准化的ML-DSA签名方案，同时保留原有账户地址、余额及交易历史。该方案源于Sei Labs今年7月发布的SIP-5草案，用户可为现有账户注…",
+      "published": "2026-12-11T13:08:00+08:00",
+      "summary": "PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）比特币现货 ETF 总净流出 4105.16 万美元。 昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF I…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，Sei官方发文公布后量子安全路线图，计划允许Sei账户采用NIST标准化的ML-DSA签名方案，同时保留原有账户地址、余额及交易历史。该方案源于Sei Labs今年7月发布的SIP-5草案，用户可为现有账户注册后量子密钥，并自主选择切换时间及签名验证方式，也可轮换已注册密钥。除ML-DSA外，未来还可根据需要支持基于哈希的SLH-DSA签名方案。</p> <p>路线图分为三个阶段：第一阶段在客户端、钱包及RPC中支持密钥注册；第二阶段由交易所、托管机构、硬件供应商及应用完成迁移适配；第三阶段由治理机制决定何时停止支持传统签名。Sei强调，在前两个阶段完成部署、审计、测试及基础设施适配前，不会安排传统签名的停用时间。该草案目前未设定具体实施日期。</p>"
+      "content": "<p>PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）比特币现货 ETF 总净流出 4105.16 万美元。<br>\n昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 4079.83 万美元，目前 IBIT 历史总净流入达 600.66 亿美元。<br>\n其次为 Franklin 比特币 ETF EZBC，单日净流入为 547.79 万美元，目前 EZBC 历史总净流入达 3.08 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单日净流出为 4123.11 万美元，目前 FBTC 历史总净流入达 104.26 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 557.59 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.85%，历史累计净流入已达 501.69 亿美元。</p>"
     },
     {
-      "title": "昨夜今晨重要资讯（12月9日-12月10日）",
-      "url": "https://www.panewslab.com/zh/articles/01a25dad-cafc-774e-93fb-01c023dd0f5e",
+      "title": "标普道琼斯指数将于12月18日收盘后停用多项比特币及加密资产指数",
+      "url": "https://www.panewslab.com/zh/articles/01a26377-f21b-7517-9780-6c9d69428a6f",
       "source": "PANews",
-      "published": "2026-12-10T10:14:01+08:00",
-      "summary": "Conflux发布后量子密码迁移路线图，完成全面迁移的目标时间设定为2029年 Conflux Network 发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为 2029 年。Conflux 将推出一个专门的后量子测试网，用于评估多…",
-      "image": "https://uploads.panewslab.com/79d8b497-273b-45ec-a528-d98998a5b8c0",
-      "image_local": "assets/newsbot/img/9c33010d7f38b471.jpg",
-      "content": "<p>Conflux发布后量子密码迁移路线图，完成全面迁移的目标时间设定为2029年 Conflux Network 发布后量子密码迁移路线图，将完成全面迁移的目标时间设定为 2029 年。Conflux 将推出一个专门的后量子测试网，用于评估多种签名方案。预计到 2027 年年中，支持后量子安全的智能合约钱包即可投入使用，且无需进行主网硬分叉。原生账户系统和权益证明（PoS）共识机制的升级计划将持续推进至 2028 年。Conflux 计划在 2029 年完成整体后量子迁移，并将与验证者、开发者、用户及生态合作伙伴携手合作，共同实现这一目标。目前用户无需迁移主网资产。测试网启动时间及参与方式将另行公布。 CryptoRank：2018年以来比特币被“宣布死亡”305次，若每次投入100美元回报率约287% CryptoRank 发文分析，自 2018 年以来，比特币已被宣布“死亡”达 305 次。若每次“死亡”声明时都投入 100 美元，总投入 30,500 美元，当前价值约 117,900 美元（约合 2.44 枚比特币），净利润为 87,400 美元，投资回报率（ROI）达 287%。即便经历近期市场下跌，这一假设投资组合的价值仍接近初始投资额的 4 倍。值得一提的是，《经济学人》昨日刊文，再次提出“比特币是否真的死了”的问题。 Upbit将在韩元、USDT市场上线IOTX代币 韩国加密交易所Upbit将在韩元、USDT市场上线IOTX代币，交易将于当地时间12月9日21:00开始。 谷歌论文：破解比特币私钥需13台互联量子计算机，目前无实际威胁 谷歌的一篇论文指出，若要在大约 21 秒内破解比特币密钥，需要 13 台相互连接的量子计算机，而目前这类计算机尚不存在。 谷歌量子人工智能（Google Quantum AI）团队的一篇理论论文估算，通过量子网络连接 13 台容错量子计算机，可以在约 21 秒内还原出 secp256k1 私钥，从而将拦截待确认交易的成功率从 61% 提升至 96%。然而，目前并不存在这样的设备；专家预计此类技术最早也要到 2030 年之后才可能实现，且量子网络技术本身也尚未解决。因此，比特币目前并不面临迫在眉睫的风险。 10x Research：过去一周BTC长期持有者向交易所转入量创历史第二高 据 10x Research 分析，过去一周，比特币长期持有者向交易所转入量创下该资产历史上第二高纪录。12 月 3 日和 4 日，分别转入 40,448 枚和 39,025 枚 BTC。截至 12 月 5 日的三天内，累计转入接近 10 万枚 BTC，价值约 48 亿美元。 历史上唯一更高的单日转入发生在 2021 年 7 月 17 日，当时交易所收到 49,454 枚 BTC，但那次多为单次获利了结，市场随后再创新高。此次抛售连续多日，且发生在比特币三天内下跌 27% 期间，显示大量长期持有筹码在市场走弱时集中流出，进一步印证市场投降信号。类似情况可参考 2014 年 10 月：当时长期持有者转入 39,723 枚 BTC 后，价格又下跌 47% 才最终触底。 10x Research 指出，长期持有者的大规模抛售，表明市场信心正在瓦解，同时，大量比特币正在以明显更低的成本基础转移到新买家手中。这是形成一个具有持续性的市场底部所必需的条件。但底部是否已经临近，仍取决于抛售压力是逐渐消退，还是会继续扩大。 法国议员提议对使用隐私币或加密货币混币器行为，处以最高5年监禁及37.5万欧元罚款 法国议员 Nicolas Sansu 提交一项加密资产监管提案，获 25 名议员联署。法案拟对使用隐私币或加密货币混币器的行为，处以最高 5 年监禁及 37.5 万欧元罚款。与此同时，法案拟要求纳税人在一年内任何时间自托管钱包资产总值超过 5 万欧元时进行申报，并建立类似银行账户的国家加密钱包登记系统；将加密货币兑换为稳定币（如 USDC、EURC）视为应税事件。该提案已提交财政委员会审议，目前仅为立法建议，尚未成为法律。 BNB Chain推出CAS20代币标准，专为稳定币与RWA设计 BNB Chain 发布开源、兼容 EVM 的代币标准 CAS20，专为稳定币和代币化现实世界资产（RWA）打造。该标准涵盖了合规名单、角色权限、支付备注以及每日重估机制，所有这些功能均可在单笔交易中完成部署与配置。每个 CAS20 代币在创建时需永久选定为稳定币或资产类型之一，前者面向法币锚定稳定币，后者面向 RWA、基金及代币化股票等资产。 该标准旨在降低发行方碎片化开发成本，方便钱包、交易所和托管机构统一集成。目前仍处于预上线阶段，BNB Chain 正在招募创始发行方共同完善标准。CAS20 将与现有 BEP-20 并存，适用于需要额外合规与运营规则的资产。 Starknet：已公开 Starknet L1 代码，测试网将于 40 天后上线 Starknet 发文表示，已公开 Starknet L1 代码，测试网将于 40 天后上线。Starknet L1 是一个面向数字资产的、具备抗量子能力且支持 AI 的基础层。目前其仍处于早期阶段，尚未经过审计，其设计也可能会持续演变。 Avalanche：京东科技正基于Avalanche区块链开发并测试各类企业级应用 Avalanche 发文表示，京东科技正在基于 Avalanche 区块链进行开发。该公司将开发并测试各类企业级应用，这些应用涵盖可验证记录、访问控制以及安全的信息共享功能。其目标是解决供应链生态系统中的实际商业难题，包括帮助企业验证信息、实现安全的信息共享，并提升协作效率。 Solana成立后量子工作组，目标2027年完成主网升级 Solana 基金会宣布成立 Solana 后量子工作组，联合开发者、密码学家、钱包团队、基础设施提供商及机构，共同推进后量子密码迁移。目标于 2027 年 3 月 31 日前在主网实现后量子资产安全，并于 2027 年底前在主网实现后量子共识。 首批工作组成员包括 Coinbase、OKX、Circle、Ledger、Phantom、Tether、Mastercard、Jupiter 等数十家生态关键方。工作组将协助 Solana 生态内的各团队明确其产品及基础设施中需要调整的部分，测试相关实现方案，并与 Solana 核心开发团队紧密协作，共同推进迁移工作。 美国参议院国防法案拟将美联储发行CBDC禁令延长至2031年6月12日 参议院公布的一项国防法案，拟将“禁止美联储发行央行数字货币（CBDC）”的禁令期限，从2030年12月31日延长至2031年6月12日。该法案还允许五角大楼测试区块链技术在库存追踪方面的应用；此外，在要求美国国务院向国会提交关于“苏丹内战中各方资助来源及获利者”的报告时，该法案将加密货币交易列为国务院可审查的领域之一。 从比特币矿企转型为数据中心开发商的Giga Energy融资4.65亿美元 从比特币挖矿公司转型为数据中心开发商的 Giga Energy 已完成 4.65 亿美元的新一轮融资。此轮融资（B 轮）包含 1.55 亿美元的股权融资和 3.10 亿美元的债务融资。股权融资由风险投资机构 CIV 领投，参与方还包括 Spark Capital 等投资方。据知情人士透露，此轮融资使 Giga Energy 的估值达到 19.3 亿美元。 predict.fun将于12月11日17:00进行PREDICT TGE并开放第一季空投申领 预测市场 predict.fun 发文表示，PREDICT 代币将于 12 月 11 日 17:00 进行 TGE 并开放第一季空投申领。目前用户仍可在两种领取方案中二选一：即时解锁，在 TGE 时获得分配额度的 35%；线性释放，获得 100% 分配额度，在 12 个月内按月分批发放。申领方式的选择窗口将于空投申领开启前两小时关闭。若届时尚未确认选择，系统将默认采用“线性释放”方案。 美联储如期加息25个基点，并上调今明两年经济预期 美联储联邦公开市场委员会（FOMC）宣布一致通过加息25个基点至4.00%—4.25%区间的决定，为年内第二次加息，符合市场预期。声明指出，经济活动正以“强劲步伐”扩张，并上调今明两年GDP增长预期。就业增长与劳动力保持同步，未来三年失业率预期中值均上调至4.2%。通胀仍然“偏高”，预计到2029年回归2%的目标。点阵图中值预测2027年将再加息50个基点，有8人认为明年应再加息75个基点，长期利率预期升至3.4%。 晚些时候消息， 沃什表示，通胀偏高但并未恶化，美联储并未落后于形势，金融条件难言紧缩； 美联储官员预计明年底前再加息50个基点，2028年开始降息。 OpenAI正测试AI助手Dots代用户拨打电话，暂仅向少量用户开放 OpenAI正在测试AI助手Dots代用户拨打电话的功能，以进一步提升AI智能体代替用户处理日常事务的能力。负责Dots开发的OpenAI员工Samir Ahmed周三在X平台发文称，该功能目前正在小范围测试，用户可让自己的Dot代为拨打电话，处理复杂的客户服务流程或应对漫长的电话等待。Ahmed强调，Dot在通话过程中会始终主动说明自己是AI助手。OpenAI尚未透露是否计划将该功能向更多用户开放。其他大型科技公司的AI代理工具也已推出类似功能。 英伟达补交10-Q季度报告，并宣布黄仁勋基本年薪降至1美元 北京时间周四清晨，英伟达赶在延期提交财报的最后时刻补上了10-Q季度报告。此外，英伟达提交美国证券交易委员会（SEC）的文件显示，黄仁勋于2026年11月11日辞去公司总裁兼首席执行官职务，随后重新获任。在截至2028财年的期间，其年度基础薪酬将降至1美元，且不会获得现金激励或新的股权奖励。文件还显示，黄仁勋放弃了价值1.89亿美元的未归属股权奖励。此外，英伟达每位高管将获得价值1500万美元的限制性股票单位（RSU）留任奖励。科莱特·克雷斯（Colette M. Kress）因担任临时CEO，将获得25万美元现金津贴及价值2000万美元的RSU奖励。 美国众议院通过拟禁止总统和国会议员进行股票交易的法案 美国众议员布莱恩·斯泰尔提出的旨在禁止国会议员、总统、副总统及美国最高法院大法官进行股票交易的法案，已在众议院以296票赞成、126票反对获得通过，其中超过80名民主党众议员投了赞成票。法案接下来将提交参议院审议，但能否通过仍存在不确定性，主要受限于国会日程紧张及剩余议事时间不足。斯泰尔表示，他认为参议院应该立即通过一致同意程序处理该法案，即所有参议员达成一致，只要没有人提出异议，法案便可直接通过，无须占用参议院正式辩论时间。 美SEC正考虑将创新豁免机制适用范围扩大至场外交易股票 记者Eleanor Terrett发文称，美国证券交易委员会（SEC）交易与市场部主任Jamie Selway在区块链协会政策峰会上表示，SEC已收到发行方及市场参与者针对其“创新豁免”（Innovation Exemption）提交的大量反馈，并正在研究扩大该豁免的适用范围，将目前覆盖的全国市场系统（NMS）股票扩展至场外交易（OTC）股票。 Selway还提出重新审视交易量上限，并改进发行方通知要求，以进一步完善相关豁免机制。他预计，SEC未来还将发布多批有关该豁免的常见问题解答（FAQ），为市场参与者提供更多指引。 Solana主网启动第三阶段账户租金削减，较创世时已累计下调63% Solana核心开发团队Anza发文宣布，账户租金削减计划（SIMD-0437）第三阶段升级已于主网Epoch 1110正式生效。此次调整后，Solana账户租金降至每字节2575 lamports，较此前的5080 lamports下降约49%，也是五阶段调整计划中幅度最大的一次。与网络创世时每字节6960 lamports的初始标准相比，目前租金已累计下降约63%，后续还剩两个阶段待实施。 Forward Industries解除质押244万枚SOL，并向Fireblocks转移100万枚 Solana财库公司Forward Industries过去24小时解除质押约244万枚SOL（1.49亿美元），并向Fireblocks托管钱包转移100.4万枚SOL（6223万美元）。 谷歌入局个人AI助手赛道，推出Gemini Minis 当地时间周三，谷歌宣布推出个人AI助手Gemini Minis。该产品与Muse、ChatGPT Dots类似，采用色彩鲜艳的团块状外观，能够协助用户处理日常任务。 据介绍，Gemini Minis可在Google Workspace各款应用中使用，用户只需输入简单的提示词即可将任务交给AI处理。谷歌表示，Personal Minis是专属于用户个人的Gemini智能体，使用用户现有的身份凭证运行，只能访问用户授权的系统和数据，且仅与用户本人交互。用户可以将复杂项目拆分为多个并行工作流程，并将需要持续执行的任务分配给已连接的各类工具。此外，Gemini Minis拥有独立的电子邮箱地址和谷歌云盘账号，可以像真人一样与人类协同工作。 以太坊基金会发布leanSPHINCS抗量子签名规范 以太坊基金会已发布leanSPHINCS抗量子签名规范，为钱包及客户端开发者提供可供测试的具体方案，以配合以太坊Hegotá升级。leanSPHINCS是一种基于哈希函数的无状态签名方案，源自SLH-DSA，采用WOTS+C和Keccak-256。其公钥长度为32字节，签名大小约为7740字节，较EIP-8141草案此前引用的版本缩小约27%。该规范使用Lean 4编写，并附有形式化数学证明。相关测试已在hegota-devnet-0和pq-devnet-1等开发网络启动。该方案旨在配合预计于2027年第一季度推出的Hegotá升级，为以太坊引入抗量子安全能力。 Optimism被曝裁员约50%，ZK证明系统上线因BN254安全问题推迟 Optimism工程师Paul Dowman发文称，Optimism今日裁员约半数员工，其本人也在裁员范围内。他表示，任职2年半期间最自豪的成果是完成了用于支持快速提现的ZK证明系统，该功能已部署至Sepolia测试网，原计划两天后激活。不过，由于本周发现BN254椭圆曲线存在安全弱点，相关激活计划已推迟，需先将其替换为BLS12-381曲线。D…</p>"
-    },
-    {
-      "title": "欧盟机构就数字欧元法律框架达成协议，拟对钱包持有量设限",
-      "url": "https://www.panewslab.com/zh/articles/01a25db1-7b15-7249-9a23-f6ffd3beb5ff",
-      "source": "PANews",
-      "published": "2026-12-10T10:04:02+08:00",
-      "summary": "PANews 12月10日消息，据路透社报道，欧盟理事会周四表示，欧盟各机构已就数字欧元相关立法达成协议，内容涵盖数字欧元及现金保障措施，其中包括限制数字欧元钱包可持有的金额。 欧洲央行计划于2029年推出数字欧元。数字欧元本质上是由欧洲央…",
+      "published": "2026-12-11T12:58:54+08:00",
+      "summary": "PANews 12月11日消息，标普道琼斯指数公司公告称，将于12月18日收盘后停止计算多项标普比特币指标指数、标普全球广泛市场指数（BMI）及加密资产广泛数字资产指数的实时和日终数值，并正式停用相关指数。公告称，此次停用是由于指数受损，公…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，据路透社报道，欧盟理事会周四表示，欧盟各机构已就数字欧元相关立法达成协议，内容涵盖数字欧元及现金保障措施，其中包括限制数字欧元钱包可持有的金额。</p> <p>欧洲央行计划于2029年推出数字欧元。数字欧元本质上是由欧洲央行支持的电子钱包，旨在为线上支付提供替代选择，减少对目前占主导地位的美国Visa和Mastercard支付系统的依赖。</p>"
+      "content": "<p>PANews 12月11日消息，标普道琼斯指数公司公告称，将于12月18日收盘后停止计算多项标普比特币指标指数、标普全球广泛市场指数（BMI）及加密资产广泛数字资产指数的实时和日终数值，并正式停用相关指数。公告称，此次停用是由于指数受损，公司将无法在12月18日后继续计算这些指数。届时，部分日终文件将受到影响，其他相关文件也将停止发布至其SFTP（EDX）平台。此次调整还包括适用情况下的NC、NCS和NS版本文件。</p>"
     },
     {
-      "title": "过去30天稳定币供应量降幅排名：USDT减少46亿美元，USD1减少13亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a25dad-cec0-7597-bcc5-4256b291be25",
+      "title": "Zcash测试网NU8升级已确定，预计在区块高度4,726,000激活",
+      "url": "https://www.panewslab.com/zh/articles/01a26376-5b91-7701-bed0-9dfb07bbcf6b",
       "source": "PANews",
-      "published": "2026-12-10T10:00:01+08:00",
-      "summary": "PANews 12月10日消息，据CryptoRank监测，过去30天供应量降幅最大的稳定币中，USDT减少约46亿美元，USD1减少约13亿美元，USDS减少约12亿美元。其中，USD1流通供应量在过去30天内下降近39%，该稳定币还曾于…",
+      "published": "2026-12-11T12:57:10+08:00",
+      "summary": "PANews 12月11日消息，Zcash全节点项目Zakura发文称，Zcash官方测试网NU8升级已确定并准备就绪，升级将在区块高度4,726,000进行，Zakura 1.9.2版本将提供支持。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，据CryptoRank监测，过去30天供应量降幅最大的稳定币中，USDT减少约46亿美元，USD1减少约13亿美元，USDS减少约12亿美元。其中，USD1流通供应量在过去30天内下降近39%，该稳定币还曾于11月下旬短暂脱锚，并因此引发美国监管机构关注。</p>"
+      "content": "<p>PANews 12月11日消息，Zcash全节点项目Zakura发文称，Zcash官方测试网NU8升级已确定并准备就绪，升级将在区块高度4,726,000进行，Zakura 1.9.2版本将提供支持。</p>"
     },
     {
-      "title": "三星拟以145亿美元收购Modexus Solutions，扩大AI数据中心冷却业务",
-      "url": "https://www.panewslab.com/zh/articles/01a25dab-73ff-7042-a6fa-2876b36c7499",
+      "title": "Ansem：比特币或在3.8万至4.4万美元区间盘整数月，短期维持看空倾向",
+      "url": "https://www.panewslab.com/zh/articles/01a26375-1dc6-71b3-a0f9-3f80652065f3",
       "source": "PANews",
-      "published": "2026-12-10T09:57:27+08:00",
-      "summary": "PANews 12月10日消息，三星电子宣布已与全球热管理技术及商用暖通空调（HVAC）解决方案供应商Modexus Solutions达成最终收购协议，拟以约145亿美元股权价值收购其100%股权，并将其纳为三星全资独立子公司。该交易已获…",
+      "published": "2026-12-11T12:55:49+08:00",
+      "summary": "PANews 12月11日消息，交易员Ansem发文分享其比特币市场观点，预计基准情景下，比特币将在3.8万至4.4万美元区间盘整数月，4万美元附近预计能够获得支撑。他指出，比特币月线和周线结构仍偏空，认为跌至3万美元的可能性高于涨至6.5…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，三星电子宣布已与全球热管理技术及商用暖通空调（HVAC）解决方案供应商Modexus Solutions达成最终收购协议，拟以约145亿美元股权价值收购其100%股权，并将其纳为三星全资独立子公司。该交易已获双方董事会一致批准，预计于2027年年中完成，仍需获得Modexus至少三分之二有投票权普通股股东批准及相关监管审批。</p> <p>三星表示，此次收购将结合Modexus在空气冷却、液冷及冷水机组领域的产品和制造能力，以及其在北美的客户基础，与三星旗下欧洲冷却业务FläktGroup形成协同，拓展全球AI数据中心冷却市场。Modexus目前在10个国家拥有29个制造基地。</p>"
+      "content": "<p>PANews 12月11日消息，交易员Ansem发文分享其比特币市场观点，预计基准情景下，比特币将在3.8万至4.4万美元区间盘整数月，4万美元附近预计能够获得支撑。他指出，比特币月线和周线结构仍偏空，认为跌至3万美元的可能性高于涨至6.5万美元，最悲观情景下可能跌至2.5万至3万美元。若月线收于5.7万至5.8万美元上方，其观点将转为看涨；若重新站上6.15万至6.2万美元，则周线结构将发生转变。在此之前，他倾向于维持做空立场，并逢高卖出反弹行情。</p>"
     },
     {
-      "title": "日企松下电器投资美国人形机器人开发商Noble Machines",
-      "url": "https://www.panewslab.com/zh/articles/01a25da9-9f63-73e8-99f4-6ca28f71c34c",
+      "title": "美国 SOL 现货 ETF 单日总净流入 679.85 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a26373-6329-77ee-9d93-c363dce76007",
       "source": "PANews",
-      "published": "2026-12-10T09:55:27+08:00",
-      "summary": "PANews 12月10日消息，日企松下公司宣布通过其企业风险投资基金Panasonic Kurashi Visionary Fund，投资美国加州人形机器人开发商Noble Machines。该基金由松下与SBI Investment共同…",
+      "published": "2026-12-11T12:53:56+08:00",
+      "summary": "PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）SOL 现货 ETF 单日总净流入 679.85 万美元。 昨日净流入最多的 SOL 现货 ETF 为 Fidelity Solana Fu…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月10日消息，日企松下公司宣布通过其企业风险投资基金Panasonic Kurashi Visionary Fund，投资美国加州人形机器人开发商Noble Machines。该基金由松下与SBI Investment共同管理。Noble Machines主要开发面向工业场景的通用人形机器人Moby系列，覆盖机器人硬件、AI、控制系统及云基础设施等技术。</p> <p>Noble Machines首席执行官Wei Ding表示，公司将利用此次投资资金扩大首款商用通用机器人的生产，并拓展其在美国及全球市场的部署。松下表示，此次投资旨在加深对人形机器人及Physical AI技术和市场趋势的了解，并探索人形机器人在生活及商业场景中辅助或替代人工工作的潜力。</p>"
+      "content": "<p>PANews 12月11日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 10 日）SOL 现货 ETF 单日总净流入 679.85 万美元。<br>\n昨日净流入最多的 SOL 现货 ETF 为 Fidelity Solana Fund ETF(FSOL)，单日净流入 350.78 万美元，目前历史总净流入达 2.13 亿美元。<br>\n其次为 Grayscale Solana Trust(GSOL)，单日净流入 329.06 万美元，目前历史总净流入达 1.19 亿美元。<br>\n截至发稿前，SOL 现货 ETF 总资产净值为 8.21 亿美元，SOL 净资产比率 2.35%，历史累计净流入已达 13.91 亿美元。</p>"
     },
     {
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+      "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-10T09:03:24+08:00",
-      "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg",
-      "image_local": "assets/newsbot/img/8175c6319d0ef395.jpg",
-      "content": "<p></p><p>Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.</p>"
+      "published": "2026-12-11T11:51:23+08:00",
+      "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple insta…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity.jpg",
+      "image_local": "assets/newsbot/img/fbfdfd49fb84568b.jpg",
+      "content": "<p></p><p>Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.</p>"
     },
     {
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Adam Back警告：仓促推进比特币抗量子升级或引入新漏洞",
+      "url": "https://www.panewslab.com/zh/articles/01a26333-c1ac-766d-86a1-0e243b7b08bf",
+      "source": "PANews",
+      "published": "2026-12-11T11:44:26+08:00",
+      "summary": "PANews 12月11日消息，据Crypto Briefing报道，Blockstream首席执行官Adam Back警告称，急于为比特币进行抗量子升级可能会引入当前并不存在的安全漏洞。在近期一次采访中，Back表示，Blockstrea…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月11日消息，据Crypto Briefing报道，Blockstream首席执行官Adam Back警告称，急于为比特币进行抗量子升级可能会引入当前并不存在的安全漏洞。在近期一次采访中，Back表示，Blockstream自2025年初就开始研发抗量子签名，并已在Liquid侧链上实施了BIP草案，且在硬件钱包方面取得了进展。</p> <p>他驳斥了近期因NSA公告和理论论文引发的恐慌，称这些论文不切实际，比特币依赖的SHA-256和secp256k1目前并未面临威胁。此外，他预计更多地址格式的草案将于2027年1月发布，并认为托管机构、ETF和交易所可能会在更广泛推广之前率先采用抗量子地址。</p>"
+    },
+    {
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-10T07:10:25+08:00",
-      "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares wit…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png",
-      "image_local": "assets/newsbot/img/74fa3cf0734687cd.jpg",
-      "content": "<p></p><p>The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.</p>"
+      "published": "2026-12-11T10:43:27+08:00",
+      "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg",
+      "image_local": "assets/newsbot/img/6c39d49ac22a4bbe.jpg",
+      "content": "<p></p><p>Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. </p>"
     }
   ]
 }
