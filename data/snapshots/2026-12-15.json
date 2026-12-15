@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T17:55:49.249126+08:00",
+  "degraded": false,
+  "items": [
+    {
+      "title": "伊朗议会通过没收非法挖矿所得加密资产的条款",
+      "url": "https://www.panewslab.com/zh/articles/01a2791b-2285-7232-8df9-c0f7c017c938",
+      "source": "PANews",
+      "published": "2026-12-15T17:49:11+08:00",
+      "summary": "PANews 12月15日消息，据伊朗塔斯尼姆通讯社报道，伊朗议会以174票赞成、33票反对、4票弃权通过一项附加条款，规定对非法利用公共电力等资源挖矿所得的加密资产，若仍由违规者持有，应予没收并上缴国库。该条款是议会审议非法使用水、电、燃…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据伊朗塔斯尼姆通讯社报道，伊朗议会以174票赞成、33票反对、4票弃权通过一项附加条款，规定对非法利用公共电力等资源挖矿所得的加密资产，若仍由违规者持有，应予没收并上缴国库。该条款是议会审议非法使用水、电、燃气等公共资源处罚法修正案时加入的。</p>"
+    },
+    {
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-15T17:48:27+08:00",
+      "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromise…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+      "image_local": "assets/newsbot/img/05e2f6281ff16cb2.jpg",
+      "content": "<p></p><p>Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.</p>"
+    },
+    {
+      "title": "DeepSeek公布分布式缓存无状态路由专利，涉及KV Cache复用",
+      "url": "https://www.panewslab.com/zh/articles/01a27915-a83e-7208-b9b6-0e8d5c9144b8",
+      "source": "PANews",
+      "published": "2026-12-15T17:43:12+08:00",
+      "summary": "PANews 12月15日消息，企查查信息显示，DeepSeek关联公司杭州深度求索人工智能基础技术研究有限公司公布“一种分布式缓存的无状态路由方法”专利。该方案涉分布式计算与AI推理领域，通过在配置阶段校准节点偏置值、在请求阶段结合会话与…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，企查查信息显示，DeepSeek关联公司杭州深度求索人工智能基础技术研究有限公司公布“一种分布式缓存的无状态路由方法”专利。该方案涉分布式计算与AI推理领域，通过在配置阶段校准节点偏置值、在请求阶段结合会话与节点标识计算路由指标并复用历史KV Cache，旨在兼顾缓存命中率与节点权重分配。</p>"
+    },
+    {
+      "title": "阿里发布实时视频世界模型HappyOyster 1.5，支持3分钟720p生成",
+      "url": "https://www.panewslab.com/zh/articles/01a27914-53bc-73e5-acb9-8fb249d3b153",
+      "source": "PANews",
+      "published": "2026-12-15T17:41:45+08:00",
+      "summary": "PANews 12月15日消息，据人民财讯及凤凰网科技报道，阿里巴巴ATH创新事业部今日发布新一代实时视频生成世界模型HappyOyster 1.5，并开放体验入口。该模型支持文本、图像与语音输入，可持续实时生成3分钟以上的720p视频，新…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据人民财讯及凤凰网科技报道，阿里巴巴ATH创新事业部今日发布新一代实时视频生成世界模型HappyOyster 1.5，并开放体验入口。该模型支持文本、图像与语音输入，可持续实时生成3分钟以上的720p视频，新增实时文本指令控制能力并引入3D增强型时空记忆，旨在提升长程生成连贯性与交互响应表现。</p>"
+    },
+    {
+      "title": "海光信息发布AI加速芯片“深算四号”，配备288GB显存",
+      "url": "https://www.panewslab.com/zh/articles/01a2790d-73b1-7366-84cb-0047021e4902",
+      "source": "PANews",
+      "published": "2026-12-15T17:34:14+08:00",
+      "summary": "PANews 12月15日消息，据多家媒体报道，海光信息今日在光合组织2026人工智能创新大会上发布新一代AI加速芯片“深算四号（DCU-4G）”及配套超节点方案。该芯片采用多芯粒架构，集成2900亿个晶体管，搭载288GB显存及7.2TB…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据多家媒体报道，海光信息今日在光合组织2026人工智能创新大会上发布新一代AI加速芯片“深算四号（DCU-4G）”及配套超节点方案。该芯片采用多芯粒架构，集成2900亿个晶体管，搭载288GB显存及7.2TB/s显存带宽，新增支持MXFP4与NVFP4低精度计算，可支撑万卡级集群及大模型训推与多智能体协作等场景。目前该产品已完成内部功能测试，并向部分重点客户及生态伙伴提供工程样片适配验证，尚未形成规模化销售收入。</p>"
+    },
+    {
+      "title": "Kraken推出由Bitwise策展的EURC金库，年化最高3.50%",
+      "url": "https://www.panewslab.com/zh/articles/01a2790a-df29-70c8-8d0e-48e7ed91f009",
+      "source": "PANews",
+      "published": "2026-12-15T17:31:25+08:00",
+      "summary": "PANews 12月15日消息，Kraken在X平台发帖称，正式推出由Bitwise策展的EURC金库（EURC Vault），用户存入欧元或EURC最高可获得3.50%的年化收益，收益以EURC支付。该产品底层采用Circle发行的EUR…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，Kraken在X平台发帖称，正式推出由Bitwise策展的EURC金库（EURC Vault），用户存入欧元或EURC最高可获得3.50%的年化收益，收益以EURC支付。该产品底层采用Circle发行的EURC，金库由Veda Labs构建，借贷通过部署在Kraken孵化网络Ink上的Tydro（基于Aave）运行，预言机和钱包基础设施分别由Chainlink与Privy提供。Kraken同时提示，上述年化收益率为浮动且不保证，链上交互存在技术、市场及运营风险。</p>"
+    },
+    {
+      "title": "日本金融厅拟将部分信托型稳定币纳入“旅行规则”监管",
+      "url": "https://www.panewslab.com/zh/articles/01a27909-1140-71e1-86d7-ece14f55d65f",
+      "source": "PANews",
+      "published": "2026-12-15T17:29:27+08:00",
+      "summary": "PANews 12月15日消息，据CoinPost报道，日本金融厅于12月15日公布《犯罪收益转移防止法》施行规则修订案并启动公众意见征集，截止时间为2027年1月22日11:00（UTC+8）。根据今年6月2日通过的修订法，不采用受益证券…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据CoinPost报道，日本金融厅于12月15日公布《犯罪收益转移防止法》施行规则修订案并启动公众意见征集，截止时间为2027年1月22日11:00（UTC+8）。根据今年6月2日通过的修订法，不采用受益证券发行信托方式、未设受益权名簿或属于无记名受益权的部分信托型稳定币，将被纳入转账时须通知汇款人与收款人信息的“旅行规则”适用范围。金融厅称此类形态存在较高洗钱与恐怖融资风险，正式规则将于意见征集结束后公布实施。</p>"
+    },
+    {
+      "title": "某ETH巨鲸今日在Aave遭清算超5.4万枚ETH，剩余仓位清算价1305-1356美元",
+      "url": "https://www.panewslab.com/zh/articles/01a27908-e577-74f5-b83c-30c0fcf8b079",
+      "source": "PANews",
+      "published": "2026-12-15T17:29:15+08:00",
+      "summary": "PANews 12月15日消息，据链上分析师余烬称，某ETH借贷巨鲸今日14:00-16:00（UTC+8）继续遭清算，当日累计被清算54,262枚ETH（约7376万美元），用于偿还其在Aave上的7097万USDT借款。该巨鲸目前仍在A…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据链上分析师余烬称，某ETH借贷巨鲸今日14:00-16:00（UTC+8）继续遭清算，当日累计被清算54,262枚ETH（约7376万美元），用于偿还其在Aave上的7097万USDT借款。该巨鲸目前仍在Aave抵押105,306枚ETH（约1.44亿美元），借款1.17亿USDT，最新清算价区间为1,305-1,356美元。该巨鲸12月5日曾被清算46,093枚ETH（约6430万美元）。</p>"
+    },
+    {
+      "title": "数据：AguilaTrades以40倍杠杆做多250枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a27901-0452-736a-a269-7eea7969c76f",
+      "source": "PANews",
+      "published": "2026-12-15T17:20:39+08:00",
+      "summary": "PANews 12月15日消息，据Hypurrscan数据，交易员AguilaTrades目前持有250枚BTC多单，采用40倍全仓杠杆，仓位价值约1116万美元，开仓均价为44461.10美元，预估清算价为36443.61美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据Hypurrscan数据，交易员AguilaTrades目前持有250枚BTC多单，采用40倍全仓杠杆，仓位价值约1116万美元，开仓均价为44461.10美元，预估清算价为36443.61美元。</p>"
+    },
+    {
+      "title": "法国央行与Euroclear本周将启动首批代币化商业票据发行",
+      "url": "https://www.panewslab.com/zh/articles/01a27900-9687-71e0-b380-eb3d3a337d81",
+      "source": "PANews",
+      "published": "2026-12-15T17:20:11+08:00",
+      "summary": "PANews 12月15日消息，据法国央行公告，法国央行与Euroclear已上线欧洲可转让商业票据（NEU CP）代币化基础设施，首批发行计划于本周启动，预计有8家发行人参与。该系统采用Euroclear的分布式账本技术，支持代币化票据从…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据法国央行公告，法国央行与Euroclear已上线欧洲可转让商业票据（NEU CP）代币化基础设施，首批发行计划于本周启动，预计有8家发行人参与。该系统采用Euroclear的分布式账本技术，支持代币化票据从发行到兑付的全流程。目前，NEU CP市场未偿余额约为3000亿欧元。</p>"
+    },
+    {
+      "title": "KCS近24小时跌超18%，PI和ZEC跌超10%",
+      "url": "https://www.panewslab.com/zh/articles/01a278fe-8263-77f7-ab17-2789ff83471a",
+      "source": "PANews",
+      "published": "2026-12-15T17:17:55+08:00",
+      "summary": "PANews 12月15日消息，据CoinGecko数据，截至北京时间17时17分，KCS报3.23美元，近24小时下跌18.70%；STABLE报0.01118美元，下跌13.90%。据欧易OKX现货行情，PI报0.0539美元，近24小…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月15日消息，据CoinGecko数据，截至北京时间17时17分，KCS报3.23美元，近24小时下跌18.70%；STABLE报0.01118美元，下跌13.90%。据欧易OKX现货行情，PI报0.0539美元，近24小时下跌14.86%；ZEC报626.05美元，下跌11.91%；KITE报0.06137美元，下跌9.94%。</p>"
+    },
+    {
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-15T15:49:13+08:00",
+      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg",
+      "image_local": "assets/newsbot/img/1ccf5e154be6cb69.jpg",
+      "content": "<p></p><p>Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.</p>"
+    }
+  ]
+}
