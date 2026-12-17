@@ -45,6 +45,32 @@
       box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
     }
 
+    .top-bar {
+      display: flex;
+      justify-content: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+
+    .back-home:hover {
+      color: var(--text);
+      border-color: var(--accent);
+      background-color: rgba(59, 130, 246, 0.12);
+    }
+
     h1 {
       font-size: 20px;
       font-weight: 600;
@@ -205,6 +231,10 @@
 <body>
 
   <div class="card">
+    <div class="top-bar">
+      <a href="./index.html" class="back-home">← 返回首页</a>
+    </div>
+
     <h1>交易所返佣计算器</h1>
     <p class="subtitle">输入交易量与返佣比例，实时估算手续费与返佣收益</p>
 
