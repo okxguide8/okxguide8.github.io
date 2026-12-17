@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:28:21.550609+08:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:50:26.245500+08:00",
   "items": [
     {
-      "title": "预测市场项目MonoPoly Market完成300万美元战略融资",
-      "url": "https://www.panewslab.com/zh/articles/01a28276-6848-70d1-b296-c292ee1b807f",
+      "title": "现货黄金突破3700美元关口",
+      "url": "https://www.panewslab.com/zh/articles/01a28515-12e4-7174-904d-4d5a2d56035c",
       "source": "PANews",
-      "published": "2026-12-17T13:25:27+08:00",
-      "summary": "PANews 12月17日消息，据官方消息，预测市场项目MonoPoly Market宣布完成300万美元战略融资，Maple、Frontier VC、Archer Capital、Zerra Venture及天使投资人参投。 据介绍，Mo…",
+      "published": "2026-12-18T01:38:00+08:00",
+      "summary": "PANews 12月18日消息，现货黄金突破3700美元/盎司整数关口，现报3702.12美元，日内涨幅1.20%。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，据官方消息，预测市场项目MonoPoly Market宣布完成300万美元战略融资，Maple、Frontier VC、Archer Capital、Zerra Venture及天使投资人参投。</p> <p>据介绍，MonoPoly Market致力于围绕与现实世界资产相关的事件构建预测市场，其模式以明确的问题和结果为基础，用户可通过公开信息验证结果。</p>"
+      "content": "<p>PANews 12月18日消息，现货黄金突破3700美元/盎司整数关口，现报3702.12美元，日内涨幅1.20%。</p>"
     },
     {
-      "title": "Vitalik：中本聪早期持有的比特币或无法通过助记词恢复",
-      "url": "https://www.panewslab.com/zh/articles/01a28271-7ca9-754c-877e-f90e1f2b9bf9",
-      "source": "PANews",
-      "published": "2026-12-17T13:20:05+08:00",
-      "summary": "PANews 12月17日消息，据Crypto Briefing报道，以太坊联合创始人Vitalik Buterin在Bitcoin Takeover播客中表示，中本聪早期持有的比特币可能无法通过助记词恢复，因为这些比特币诞生于确定性钱包普…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，据Crypto Briefing报道，以太坊联合创始人Vitalik Buterin在Bitcoin Takeover播客中表示，中本聪早期持有的比特币可能无法通过助记词恢复，因为这些比特币诞生于确定性钱包普及之前。当时每个私钥均独立随机生成，不存在可用于推导和恢复全部私钥的主密钥，因此要证明所有权，必须提供对应的原始私钥。</p> <p>这一问题涉及量子计算威胁下比特币早期资产的恢复方案。此前有提案利用零知识STARK证明，让持有人在不泄露助记词的情况下证明控制权，但Buterin指出，该方法不适用于中本聪的早期持仓。他还提到，理论上可能通过原始设备的随机数生成器相关证据恢复密钥，但这一设想目前仍具有推测性。</p>"
-    },
-    {
-      "title": "以太坊现货 ETF 昨日总净流出 1196.10 万美元，灰度 ETHE 净流出 1080.02 万美元居首",
-      "url": "https://www.panewslab.com/zh/articles/01a28270-6937-77d3-8578-490878899aad",
-      "source": "PANews",
-      "published": "2026-12-17T13:18:54+08:00",
-      "summary": "PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）以太坊现货 ETF 总净流出 1196.10 万美元。 昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以太坊信托 ET…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）以太坊现货 ETF 总净流出 1196.10 万美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以太坊信托 ETF ETHE，单日净流出为 1080.02 万美元，目前 ETHE 历史总净流出达 55.47 亿美元。<br>\n其次为灰度（Grayscale）以太坊迷你信托 ETF ETH，单日净流出为 116.08 万美元，目前 ETH 历史总净流入达 18.09 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 66.85 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.04%，历史累计净流入已达 104.92 亿美元。</p>"
-    },
-    {
-      "title": "比特币现货 ETF 昨日总净流出 2.82 亿美元，持续 5 日净流出",
-      "url": "https://www.panewslab.com/zh/articles/01a28270-3765-7170-bfe1-1bac937db8e0",
-      "source": "PANews",
-      "published": "2026-12-17T13:18:42+08:00",
-      "summary": "PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）比特币现货 ETF 总净流出 2.82 亿美元。 昨日单日净流出最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）比特币现货 ETF 总净流出 2.82 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单日净流出为 1.38 亿美元，目前 FBTC 历史总净流入达 99.39 亿美元。<br>\n其次为贝莱德 (Blackrock） ETF IBIT，单日净流出为 1.21 亿美元，目前 IBIT 历史总净流入达 595.75 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 504.69 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.72%，历史累计净流入已达 491.47 亿美元。</p>"
-    },
-    {
-      "title": "CryptoQuant创始人：量子攻击最坏情况下或导致200万枚比特币面临损失",
-      "url": "https://www.panewslab.com/zh/articles/01a2826c-5a31-743e-95d5-409e09abaa85",
-      "source": "PANews",
-      "published": "2026-12-17T13:14:28+08:00",
-      "summary": "PANews 12月17日消息，CryptoQuant创始人Ki Young Ju发文称，量子攻击最坏情况下可能导致约200万枚比特币面临损失，占比特币总供应量的约10%，其中包括Patoshi早期挖矿地址持有的比特币，以及被认为已经遗失…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，CryptoQuant创始人Ki Young Ju发文称，量子攻击最坏情况下可能导致约200万枚比特币面临损失，占比特币总供应量的约10%，其中包括Patoshi早期挖矿地址持有的比特币，以及被认为已经遗失、超过10年未动用的比特币。他表示，其余约400万枚存在量子攻击风险的比特币，可在量子计算机达到实用攻击能力前完成迁移。</p> <p>Ki Young Ju认为，即使量子攻击成功，初期市场价格受到的冲击也可能更多来自恐慌情绪，而非实际抛售压力，因为短时间内抛售200万枚比特币几乎不可能。他还表示，即使这些比特币最终全部进入市场，市场也可能在一年内消化相关抛压。</p>"
-    },
-    {
-      "title": "币安关联公司对美国政府没收11.67亿枚USDC的计划提出异议",
-      "url": "https://www.panewslab.com/zh/articles/01a2826b-46f2-72fd-8a87-04763ddf54aa",
-      "source": "PANews",
-      "published": "2026-12-17T13:13:18+08:00",
-      "summary": "PANews 12月17日消息，官方文件显示，币安关联托管公司Nest Clearing and Custody近日已向美国联邦法院提交所有权主张书，反对美国政府拟没收约11.67亿美元USDC。Nest称，其中约8.23亿枚USDC曾从其…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，官方文件显示，币安关联托管公司Nest Clearing and Custody近日已向美国联邦法院提交所有权主张书，反对美国政府拟没收约11.67亿美元USDC。Nest称，其中约8.23亿枚USDC曾从其钱包转入攻击者地址，但在进一步转移前已被Circle冻结；另有约3.42亿美元USDC始终留在其智能合约和热钱包中，未被攻击者控制。</p> <p>Nest表示，其及关联公司已向受影响用户全额赔付，并以资产所有者及无辜所有人的身份要求法院返还相关资产。12月14日，联邦法官要求美国政府解释此前为何未向法院披露Nest提出的所有权主张。</p>"
-    },
-    {
-      "title": "币安计划在乌克兰建立本地加密交易平台，拟于2027年申请牌照",
-      "url": "https://www.panewslab.com/zh/articles/01a28261-6d45-707e-9af7-102f1f382e41",
-      "source": "PANews",
-      "published": "2026-12-17T13:02:32+08:00",
-      "summary": "PANews 12月17日消息，据Forbes Ukraine报道，币安中东欧、中亚及非洲地区负责人Kirill Khomyakov表示，乌克兰《虚拟资产法》预计于2027年7月1日生效，届时币安计划申请当地牌照，并建立独立的本地加密交易平…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，据Forbes Ukraine报道，币安中东欧、中亚及非洲地区负责人Kirill Khomyakov表示，乌克兰《虚拟资产法》预计于2027年7月1日生效，届时币安计划申请当地牌照，并建立独立的本地加密交易平台。乌克兰用户届时可自行选择转入本地平台或继续使用全球平台，在此之前现有服务不会发生变化。Khomyakov称，乌克兰是币安全球业务排名前十的市场。建立本地平台的主要成本将是组建乌克兰团队、设立办公室及缴纳当地税费，而非技术投入。</p>"
-    },
-    {
-      "title": "Upbit和Bithumb母公司场外股价较高点分别下跌68.7%和81.9%",
-      "url": "https://www.panewslab.com/zh/articles/01a28260-1069-7283-bb96-953e960e424e",
-      "source": "PANews",
-      "published": "2026-12-17T13:01:03+08:00",
-      "summary": "PANews 12月17日消息，据Money Today报道，韩国两大加密货币交易所Upbit和Bithumb的母公司股价持续下跌。截至12月15日，Upbit运营商Dunamu场外股价收于13.9万韩元，较52周高点下跌68.7%；Bit…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，据Money Today报道，韩国两大加密货币交易所Upbit和Bithumb的母公司股价持续下跌。截至12月15日，Upbit运营商Dunamu场外股价收于13.9万韩元，较52周高点下跌68.7%；Bithumb收于7.05万韩元，较高点下跌81.9%。同期，两家交易所的日均交易量均较7月低点回升。</p> <p>报道指出，交易所大股东持股比例限制、监管政策不确定性及企业合并审查延迟，正影响两家公司的估值。韩国政府此前提出将交易所大股东及关联方持股比例上限设为20%，而Bithumb母公司持股比例达73.56%，面临较大调整压力。此外，Dunamu与Naver Financial的换股合并计划已推迟至明年3月，韩国《数字资产基本法》相关立法也因国会审议停滞而面临延后。</p>"
-    },
-    {
-      "title": "TRUMP团队过去3周共向Bitgo Custody转移6200万枚TRUMP",
-      "url": "https://www.panewslab.com/zh/articles/01a2825c-d7f5-72a5-86a1-7375ca07f438",
-      "source": "PANews",
-      "published": "2026-12-17T12:57:32+08:00",
-      "summary": "PANews 12月17日消息，据Lookonchain监测，TRUMP Meme币团队在过去3周内向Bitgo Custody钱包转移6200万枚TRUMP（4830万美元）。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，据Lookonchain监测，TRUMP Meme币团队在过去3周内向Bitgo Custody钱包转移6200万枚TRUMP（4830万美元）。</p>"
-    },
-    {
-      "title": "Zcash主网激活NU8升级，新增Bonsai抗量子透明地址",
-      "url": "https://www.panewslab.com/zh/articles/01a2822b-f57e-70a0-8675-0ad5d1b3c683",
-      "source": "PANews",
-      "published": "2026-12-17T12:04:08+08:00",
-      "summary": "PANews 12月17日消息，Zcash官方发文称，NU8升级已在主网成功激活。此次升级引入抗量子透明地址Bonsai、可扩展的v7交易格式，并停止接受新的Sapling存款，同时加入明确的交易手续费机制，以及允许用户通过网络可持续性机制…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月17日消息，Zcash官方发文称，NU8升级已在主网成功激活。此次升级引入抗量子透明地址Bonsai、可扩展的v7交易格式，并停止接受新的Sapling存款，同时加入明确的交易手续费机制，以及允许用户通过网络可持续性机制自愿移除流通中ZEC的功能。</p>"
-    },
-    {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-17T08:44:15+08:00",
-      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
-      "image_local": "assets/newsbot/img/2b61d0cd4efdb5b9.jpg",
-      "content": "<p></p><p>Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.</p>"
+      "published": "2026-12-18T01:35:38+08:00",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows acros…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
+      "image_local": "assets/newsbot/img/730c265813dffbfb.jpg",
+      "content": "<p></p><p>Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.</p>"
     },
     {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "据Whale Alert监测，1.53万枚BTC从未知钱包转至另一未知钱包",
+      "url": "https://www.panewslab.com/zh/articles/01a28512-bf98-7013-8768-43d432bb2869",
+      "source": "PANews",
+      "published": "2026-12-18T01:35:17+08:00",
+      "summary": "PANews12月18日消息，据Whale Alert监测，15,297枚BTC（约7.08亿美元）从未知钱包转入另一未知钱包。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews12月18日消息，据Whale Alert监测，15,297枚BTC（约7.08亿美元）从未知钱包转入另一未知钱包。</p>"
+    },
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-17T07:54:23+08:00",
-      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
-      "image_local": "assets/newsbot/img/9b5d69291479474a.jpg",
-      "content": "<p></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.</p>"
+      "published": "2026-12-18T01:12:06+08:00",
+      "summary": "bitcoin and a token looking through curtains to a green glow from congress",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
+      "image_local": "assets/newsbot/img/ba7ba34b59ef15b1.jpg",
+      "content": "bitcoin and a token looking through curtains to a green glow from congress"
+    },
+    {
+      "title": "ETH突破1500美元，日内涨幅 2.29%",
+      "url": "https://www.panewslab.com/zh/articles/01a284f7-27b4-77a0-89cc-08d6b7abdc34",
+      "source": "PANews",
+      "published": "2026-12-18T01:05:19+08:00",
+      "summary": "PANews 12月18日消息，欧易OKX行情显示，ETH刚刚突破1500美元，现报1500.49美元/枚，日内涨幅 2.29%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月18日消息，欧易OKX行情显示，ETH刚刚突破1500美元，现报1500.49美元/枚，日内涨幅 2.29%。</p>"
+    },
+    {
+      "title": "KuCoin称欧盟制裁禁止其全球交易所交易，EU用户需1月7日前提取资产",
+      "url": "https://www.panewslab.com/zh/articles/01a284f5-1ea5-7381-a4f2-3b2f29de9fe7",
+      "source": "PANews",
+      "published": "2026-12-18T01:03:00+08:00",
+      "summary": "PANews 12月18日消息，据Decrypt报道，KuCoin表示，欧盟针对俄罗斯的制裁禁止与其全球交易所进行交易，欧盟用户应在1月7日前提取资产。KuCoin称，该措施为交易禁令，并非资产冻结，所有用户资产均保持安全，非欧盟用户不受影…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月18日消息，据Decrypt报道，KuCoin表示，欧盟针对俄罗斯的制裁禁止与其全球交易所进行交易，欧盟用户应在1月7日前提取资产。KuCoin称，该措施为交易禁令，并非资产冻结，所有用户资产均保持安全，非欧盟用户不受影响。KuCoin表示将采取法律救济措施，包括向欧盟法院提起诉讼。</p>"
+    },
+    {
+      "title": "Binance公布量子安全路线图，承诺投入1000万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a284ec-bca8-74aa-a156-d4cda4633e48",
+      "source": "PANews",
+      "published": "2026-12-18T00:53:50+08:00",
+      "summary": "PANews 12月18日消息，据Crypto Briefing报道，Binance公布量子安全路线图，承诺向区块链升级投入1000万美元。Binance称，80%的基础设施升级已经完成，目标是到2027年3月将符合条件的冷钱包迁移至一次性…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月18日消息，据Crypto Briefing报道，Binance公布量子安全路线图，承诺向区块链升级投入1000万美元。Binance称，80%的基础设施升级已经完成，目标是到2027年3月将符合条件的冷钱包迁移至一次性地址。目前已有57个区块链项目表达参与意向。</p>"
+    },
+    {
+      "title": "Solana：后量子升级将于2027年2月启动，较此前指引提前一个月",
+      "url": "https://www.panewslab.com/zh/articles/01a284ea-025b-76f2-93b6-7af4b1e7e80a",
+      "source": "PANews",
+      "published": "2026-12-18T00:50:50+08:00",
+      "summary": "PANews 12月18日消息，Solana在X平台发文称，Solana后量子升级将于2027年2月启动，较此前指引提前一个月。Solana核心开发者Anza在采用Falcon-512、ML-DSA-44和SLH-DSA-128s的后量子集…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月18日消息，Solana在X平台发文称，Solana后量子升级将于2027年2月启动，较此前指引提前一个月。Solana核心开发者Anza在采用Falcon-512、ML-DSA-44和SLH-DSA-128s的后量子集群中完成测试，显示网络在使用新签名算法后仍保持良好性能。他们还将后量子共识安全纳入2月升级，较原计划提前9个月。</p>"
+    },
+    {
+      "title": "AWS发布Chainlink驱动的可验证资产参考架构",
+      "url": "https://www.panewslab.com/zh/articles/01a284e2-c711-77fc-9c29-b8d0cabb4353",
+      "source": "PANews",
+      "published": "2026-12-18T00:42:58+08:00",
+      "summary": "PANews12月18日消息，据Cointelegraph报道，AWS发布了由Chainlink驱动的官方参考架构，用于为基金和股票等代币化资产构建可验证控制机制。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews12月18日消息，据Cointelegraph报道，AWS发布了由Chainlink驱动的官方参考架构，用于为基金和股票等代币化资产构建可验证控制机制。</p>"
+    },
+    {
+      "title": "Polymarket US月交易量从2.82亿美元增至171亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a284db-9ef7-72a6-87ba-43a7d34e1911",
+      "source": "PANews",
+      "published": "2026-12-18T00:35:07+08:00",
+      "summary": "PANews 12月18日消息，据The Block报道， Polymarket US（美国合规预测市场平台）月度交易量从1月的2.82亿美元增至11月的171亿美元，增幅超过60倍。其美国平台目前处理的交易量是国际平台的3.5倍，占两者合…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月18日消息，据The Block报道， Polymarket US（美国合规预测市场平台）月度交易量从1月的2.82亿美元增至11月的171亿美元，增幅超过60倍。其美国平台目前处理的交易量是国际平台的3.5倍，占两者合计月度交易活动的78%。</p>"
+    },
+    {
+      "title": "沃伦要求英伟达律师及董事会成员到参议院作证",
+      "url": "https://www.panewslab.com/zh/articles/01a284b2-3c7d-74db-b0e4-aef51c2c177f",
+      "source": "PANews",
+      "published": "2026-12-17T23:50:03+08:00",
+      "summary": "PANews 12月17日消息，据金十报道，美国参议员伊丽莎白·沃伦已要求英伟达首席法律顾问、四名董事会成员以及美国商务部一名高级官员出席听证会并作证。被要求出席作证的人员包括英伟达董事会主席哈维·C·琼斯、总法律顾问蒂姆·泰特以及美国商务…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据金十报道，美国参议员伊丽莎白·沃伦已要求英伟达首席法律顾问、四名董事会成员以及美国商务部一名高级官员出席听证会并作证。被要求出席作证的人员包括英伟达董事会主席哈维·C·琼斯、总法律顾问蒂姆·泰特以及美国商务部官员杰夫·凯斯勒。另外三名董事均为英伟达新成立的国家安全与出口管制监督委员会成员。美国参议院银行委员会主席蒂姆·斯科特表示，相关证人将出席作证，必要时将向其发出传票。沃伦希望相关作证程序在2027年1月底前完成。</p>"
+    },
+    {
+      "title": "俄亥俄州一男子因加密骗局损失超57万美元退休金，美司法部拟没收相关USDC",
+      "url": "https://www.panewslab.com/zh/articles/01a284a8-ceec-747e-8755-1bc1537dadf5",
+      "source": "PANews",
+      "published": "2026-12-17T23:39:45+08:00",
+      "summary": "PANews 12月17日消息，据美国俄亥俄州北区联邦检察官办公室公告，检方于 12 月 14 日提起民事没收诉讼，拟没收约 105.5 万枚被查扣 USDC。此前一名俄亥俄州受害者被诱导提取 401(k) 退休金在虚假平台 Coin Mi…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据美国俄亥俄州北区联邦检察官办公室公告，检方于 12 月 14 日提起民事没收诉讼，拟没收约 105.5 万枚被查扣 USDC。此前一名俄亥俄州受害者被诱导提取 401(k) 退休金在虚假平台 Coin Mine 交易，该平台曾显示账户余额约 150 万美元。当受害者尝试提取约 100 万美元时，骗子以需支付额外费用和税费为由要求继续转账，导致资金无法取出，累计被骗约 57.6 万美元。Circle 已根据联邦扣押令将这些地址列入黑名单，诉讼还涉及另一名密歇根州受害者约 3.44 万美元的相关资金，总申请没收金额约 105.52 万 USDC。检方称地址内超出两名受害者损失的其余资金亦涉嫌欺诈与洗钱收益，若没收成功将寻求返还受害者。</p>"
     }
   ]
 }
