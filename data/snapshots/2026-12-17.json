@@ -1,8 +1,128 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T04:56:42.771793+08:00",
+  "generated_at": "2026-12-17T13:28:22.824844+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "预测市场项目MonoPoly Market完成300万美元战略融资",
+      "url": "https://www.panewslab.com/zh/articles/01a28276-6848-70d1-b296-c292ee1b807f",
+      "source": "PANews",
+      "published": "2026-12-17T13:25:27+08:00",
+      "summary": "PANews 12月17日消息，据官方消息，预测市场项目MonoPoly Market宣布完成300万美元战略融资，Maple、Frontier VC、Archer Capital、Zerra Venture及天使投资人参投。 据介绍，Mo…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据官方消息，预测市场项目MonoPoly Market宣布完成300万美元战略融资，Maple、Frontier VC、Archer Capital、Zerra Venture及天使投资人参投。</p> <p>据介绍，MonoPoly Market致力于围绕与现实世界资产相关的事件构建预测市场，其模式以明确的问题和结果为基础，用户可通过公开信息验证结果。</p>"
+    },
+    {
+      "title": "Vitalik：中本聪早期持有的比特币或无法通过助记词恢复",
+      "url": "https://www.panewslab.com/zh/articles/01a28271-7ca9-754c-877e-f90e1f2b9bf9",
+      "source": "PANews",
+      "published": "2026-12-17T13:20:05+08:00",
+      "summary": "PANews 12月17日消息，据Crypto Briefing报道，以太坊联合创始人Vitalik Buterin在Bitcoin Takeover播客中表示，中本聪早期持有的比特币可能无法通过助记词恢复，因为这些比特币诞生于确定性钱包普…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据Crypto Briefing报道，以太坊联合创始人Vitalik Buterin在Bitcoin Takeover播客中表示，中本聪早期持有的比特币可能无法通过助记词恢复，因为这些比特币诞生于确定性钱包普及之前。当时每个私钥均独立随机生成，不存在可用于推导和恢复全部私钥的主密钥，因此要证明所有权，必须提供对应的原始私钥。</p> <p>这一问题涉及量子计算威胁下比特币早期资产的恢复方案。此前有提案利用零知识STARK证明，让持有人在不泄露助记词的情况下证明控制权，但Buterin指出，该方法不适用于中本聪的早期持仓。他还提到，理论上可能通过原始设备的随机数生成器相关证据恢复密钥，但这一设想目前仍具有推测性。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流出 1196.10 万美元，灰度 ETHE 净流出 1080.02 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a28270-6937-77d3-8578-490878899aad",
+      "source": "PANews",
+      "published": "2026-12-17T13:18:54+08:00",
+      "summary": "PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）以太坊现货 ETF 总净流出 1196.10 万美元。 昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以太坊信托 ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）以太坊现货 ETF 总净流出 1196.10 万美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为灰度（Grayscale）以太坊信托 ETF ETHE，单日净流出为 1080.02 万美元，目前 ETHE 历史总净流出达 55.47 亿美元。<br>\n其次为灰度（Grayscale）以太坊迷你信托 ETF ETH，单日净流出为 116.08 万美元，目前 ETH 历史总净流入达 18.09 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 66.85 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.04%，历史累计净流入已达 104.92 亿美元。</p>"
+    },
+    {
+      "title": "比特币现货 ETF 昨日总净流出 2.82 亿美元，持续 5 日净流出",
+      "url": "https://www.panewslab.com/zh/articles/01a28270-3765-7170-bfe1-1bac937db8e0",
+      "source": "PANews",
+      "published": "2026-12-17T13:18:42+08:00",
+      "summary": "PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）比特币现货 ETF 总净流出 2.82 亿美元。 昨日单日净流出最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 16 日）比特币现货 ETF 总净流出 2.82 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为富达 (Fidelity） ETF FBTC，单日净流出为 1.38 亿美元，目前 FBTC 历史总净流入达 99.39 亿美元。<br>\n其次为贝莱德 (Blackrock） ETF IBIT，单日净流出为 1.21 亿美元，目前 IBIT 历史总净流入达 595.75 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 504.69 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.72%，历史累计净流入已达 491.47 亿美元。</p>"
+    },
+    {
+      "title": "CryptoQuant创始人：量子攻击最坏情况下或导致200万枚比特币面临损失",
+      "url": "https://www.panewslab.com/zh/articles/01a2826c-5a31-743e-95d5-409e09abaa85",
+      "source": "PANews",
+      "published": "2026-12-17T13:14:28+08:00",
+      "summary": "PANews 12月17日消息，CryptoQuant创始人Ki Young Ju发文称，量子攻击最坏情况下可能导致约200万枚比特币面临损失，占比特币总供应量的约10%，其中包括Patoshi早期挖矿地址持有的比特币，以及被认为已经遗失…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，CryptoQuant创始人Ki Young Ju发文称，量子攻击最坏情况下可能导致约200万枚比特币面临损失，占比特币总供应量的约10%，其中包括Patoshi早期挖矿地址持有的比特币，以及被认为已经遗失、超过10年未动用的比特币。他表示，其余约400万枚存在量子攻击风险的比特币，可在量子计算机达到实用攻击能力前完成迁移。</p> <p>Ki Young Ju认为，即使量子攻击成功，初期市场价格受到的冲击也可能更多来自恐慌情绪，而非实际抛售压力，因为短时间内抛售200万枚比特币几乎不可能。他还表示，即使这些比特币最终全部进入市场，市场也可能在一年内消化相关抛压。</p>"
+    },
+    {
+      "title": "币安关联公司对美国政府没收11.67亿枚USDC的计划提出异议",
+      "url": "https://www.panewslab.com/zh/articles/01a2826b-46f2-72fd-8a87-04763ddf54aa",
+      "source": "PANews",
+      "published": "2026-12-17T13:13:18+08:00",
+      "summary": "PANews 12月17日消息，官方文件显示，币安关联托管公司Nest Clearing and Custody近日已向美国联邦法院提交所有权主张书，反对美国政府拟没收约11.67亿美元USDC。Nest称，其中约8.23亿枚USDC曾从其…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，官方文件显示，币安关联托管公司Nest Clearing and Custody近日已向美国联邦法院提交所有权主张书，反对美国政府拟没收约11.67亿美元USDC。Nest称，其中约8.23亿枚USDC曾从其钱包转入攻击者地址，但在进一步转移前已被Circle冻结；另有约3.42亿美元USDC始终留在其智能合约和热钱包中，未被攻击者控制。</p> <p>Nest表示，其及关联公司已向受影响用户全额赔付，并以资产所有者及无辜所有人的身份要求法院返还相关资产。12月14日，联邦法官要求美国政府解释此前为何未向法院披露Nest提出的所有权主张。</p>"
+    },
+    {
+      "title": "币安计划在乌克兰建立本地加密交易平台，拟于2027年申请牌照",
+      "url": "https://www.panewslab.com/zh/articles/01a28261-6d45-707e-9af7-102f1f382e41",
+      "source": "PANews",
+      "published": "2026-12-17T13:02:32+08:00",
+      "summary": "PANews 12月17日消息，据Forbes Ukraine报道，币安中东欧、中亚及非洲地区负责人Kirill Khomyakov表示，乌克兰《虚拟资产法》预计于2027年7月1日生效，届时币安计划申请当地牌照，并建立独立的本地加密交易平…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据Forbes Ukraine报道，币安中东欧、中亚及非洲地区负责人Kirill Khomyakov表示，乌克兰《虚拟资产法》预计于2027年7月1日生效，届时币安计划申请当地牌照，并建立独立的本地加密交易平台。乌克兰用户届时可自行选择转入本地平台或继续使用全球平台，在此之前现有服务不会发生变化。Khomyakov称，乌克兰是币安全球业务排名前十的市场。建立本地平台的主要成本将是组建乌克兰团队、设立办公室及缴纳当地税费，而非技术投入。</p>"
+    },
+    {
+      "title": "Upbit和Bithumb母公司场外股价较高点分别下跌68.7%和81.9%",
+      "url": "https://www.panewslab.com/zh/articles/01a28260-1069-7283-bb96-953e960e424e",
+      "source": "PANews",
+      "published": "2026-12-17T13:01:03+08:00",
+      "summary": "PANews 12月17日消息，据Money Today报道，韩国两大加密货币交易所Upbit和Bithumb的母公司股价持续下跌。截至12月15日，Upbit运营商Dunamu场外股价收于13.9万韩元，较52周高点下跌68.7%；Bit…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据Money Today报道，韩国两大加密货币交易所Upbit和Bithumb的母公司股价持续下跌。截至12月15日，Upbit运营商Dunamu场外股价收于13.9万韩元，较52周高点下跌68.7%；Bithumb收于7.05万韩元，较高点下跌81.9%。同期，两家交易所的日均交易量均较7月低点回升。</p> <p>报道指出，交易所大股东持股比例限制、监管政策不确定性及企业合并审查延迟，正影响两家公司的估值。韩国政府此前提出将交易所大股东及关联方持股比例上限设为20%，而Bithumb母公司持股比例达73.56%，面临较大调整压力。此外，Dunamu与Naver Financial的换股合并计划已推迟至明年3月，韩国《数字资产基本法》相关立法也因国会审议停滞而面临延后。</p>"
+    },
+    {
+      "title": "TRUMP团队过去3周共向Bitgo Custody转移6200万枚TRUMP",
+      "url": "https://www.panewslab.com/zh/articles/01a2825c-d7f5-72a5-86a1-7375ca07f438",
+      "source": "PANews",
+      "published": "2026-12-17T12:57:32+08:00",
+      "summary": "PANews 12月17日消息，据Lookonchain监测，TRUMP Meme币团队在过去3周内向Bitgo Custody钱包转移6200万枚TRUMP（4830万美元）。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，据Lookonchain监测，TRUMP Meme币团队在过去3周内向Bitgo Custody钱包转移6200万枚TRUMP（4830万美元）。</p>"
+    },
+    {
+      "title": "Zcash主网激活NU8升级，新增Bonsai抗量子透明地址",
+      "url": "https://www.panewslab.com/zh/articles/01a2822b-f57e-70a0-8675-0ad5d1b3c683",
+      "source": "PANews",
+      "published": "2026-12-17T12:04:08+08:00",
+      "summary": "PANews 12月17日消息，Zcash官方发文称，NU8升级已在主网成功激活。此次升级引入抗量子透明地址Bonsai、可扩展的v7交易格式，并停止接受新的Sapling存款，同时加入明确的交易手续费机制，以及允许用户通过网络可持续性机制…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月17日消息，Zcash官方发文称，NU8升级已在主网成功激活。此次升级引入抗量子透明地址Bonsai、可扩展的v7交易格式，并停止接受新的Sapling存款，同时加入明确的交易手续费机制，以及允许用户通过网络可持续性机制自愿移除流通中ZEC的功能。</p>"
+    },
+    {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-17T08:44:15+08:00",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+      "image_local": "assets/newsbot/img/2b61d0cd4efdb5b9.jpg",
+      "content": "<p></p><p>Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.</p>"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-17T07:54:23+08:00",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+      "image_local": "assets/newsbot/img/9b5d69291479474a.jpg",
+      "content": "<p></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.</p>"
+    },
     {
       "title": "BTC突破44000美元，日内涨幅 2.74%",
       "url": "https://www.panewslab.com/zh/articles/01a28090-6ff2-758a-aa38-f46aee727906",
