@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>交易所返佣计算器</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --input-bg: #0f172a;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+      --green-bg: rgba(16, 185, 129, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      width: 100%;
+      max-width: 460px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    /* 切换按钮 */
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background-color: var(--input-bg);
+      border-radius: 10px;
+      padding: 4px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .tab-btn {
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background-color: var(--accent);
+      color: #fff;
+    }
+
+    /* 表单项 */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      background-color: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 48px 12px 14px;
+      color: var(--text);
+      font-size: 16px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="number"]:focus {
+      border-color: var(--accent);
+    }
+
+    .unit {
+      position: absolute;
+      right: 14px;
+      color: var(--muted);
+      font-size: 13px;
+      pointer-events: none;
+    }
+
+    /* 快捷标签 */
+    .quick-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tag:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    /* 结果区 */
+    .result-box {
+      margin-top: 24px;
+      background-color: var(--green-bg);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .result-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 12px;
+    }
+
+    .result-label {
+      font-size: 14px;
+      color: var(--green);
+      font-weight: 500;
+    }
+
+    .result-value {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .divider {
+      height: 1px;
+      background-color: rgba(16, 185, 129, 0.2);
+      margin: 10px 0;
+    }
+
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .result-row span:last-child {
+      color: var(--text);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>交易所返佣计算器</h1>
+    <p class="subtitle">输入交易量与返佣比例，实时估算手续费与返佣收益</p>
+
+    <!-- 现货 / 合约 切换 -->
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-spot" onclick="switchType('spot')">现货交易</button>
+      <button class="tab-btn" id="tab-futures" onclick="switchType('futures')">合约交易</button>
+    </div>
+
+    <!-- 交易量 -->
+    <div class="form-group">
+      <label>
+        <span>交易量（成交额）</span>
+        <span>单边或双边总计</span>
+      </label>
+      <div class="input-wrap">
+        <input type="number" id="volume" value="100000" min="0" step="any" placeholder="例如 100000" oninput="calculate()" />
+        <span class="unit">USDT</span>
+      </div>
+      <div class="quick-tags">
+        <span class="tag" onclick="setVolume(10000)">1万</span>
+        <span class="tag" onclick="setVolume(100000)">10万</span>
+        <span class="tag" onclick="setVolume(500000)">50万</span>
+        <span class="tag" onclick="setVolume(1000000)">100万</span>
+        <span class="tag" onclick="setVolume(5000000)">500万</span>
+      </div>
+    </div>
+
+    <!-- 基础手续费率 -->
+    <div class="form-group">
+      <label>
+        <span>基础手续费率</span>
+        <span id="fee-hint">现货默认 0.1%（千一）</span>
+      </label>
+      <div class="input-wrap">
+        <input type="number" id="feeRate" value="0.1" min="0" step="0.001" placeholder="例如 0.1" oninput="calculate()" />
+        <span class="unit">%</span>
+      </div>
+      <div class="quick-tags" id="fee-presets">
+        <!-- 由 JS 动态填充 -->
+      </div>
+    </div>
+
+    <!-- 返佣比例 -->
+    <div class="form-group">
+      <label>
+        <span>返佣比例</span>
+        <span>按手续费的百分比返还</span>
+      </label>
+      <div class="input-wrap">
+        <input type="number" id="rebateRate" value="20" min="0" max="100" step="1" placeholder="例如 20" oninput="calculate()" />
+        <span class="unit">%</span>
+      </div>
+      <div class="quick-tags">
+        <span class="tag" onclick="setRebate(20)">20%</span>
+        <span class="tag" onclick="setRebate(30)">30%</span>
+        <span class="tag" onclick="setRebate(40)">40%</span>
+        <span class="tag" onclick="setRebate(50)">50%</span>
+      </div>
+    </div>
+
+    <!-- 计算结果 -->
+    <div class="result-box">
+      <div class="result-main">
+        <span class="result-label">预计返佣金额</span>
+        <span class="result-value" id="res-rebate">20.00 USDT</span>
+      </div>
+      <div class="divider"></div>
+      <div class="result-row">
+        <span>原始手续费</span>
+        <span id="res-fee">100.00 USDT</span>
+      </div>
+      <div class="result-row">
+        <span>返佣后实际手续费</span>
+        <span id="res-net-fee">80.00 USDT</span>
+      </div>
+      <div class="result-row">
+        <span>返佣后等效费率</span>
+        <span id="res-eff-rate">0.0800%</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentType = 'spot';
+
+    const presets = {
+      spot: {
+        defaultRate: 0.1,
+        hint: '现货常见：挂单 0.08%~0.1%，吃单 0.1%',
+        tags: [
+          { label: '0.075% (BNB抵扣)', val: 0.075 },
+          { label: '0.08% (欧易Maker)', val: 0.08 },
+          { label: '0.1% (常规)', val: 0.1 }
+        ]
+      },
+      futures: {
+        defaultRate: 0.05,
+        hint: '合约常见：挂单 0.02%，吃单 0.05%',
+        tags: [
+          { label: '0.02% (Maker挂单)', val: 0.02 },
+          { label: '0.04% (VIP/抵扣)', val: 0.04 },
+          { label: '0.05% (Taker吃单)', val: 0.05 }
+        ]
+      }
+    };
+
+    function switchType(type) {
+      currentType = type;
+      document.getElementById('tab-spot').classList.toggle('active', type === 'spot');
+      document.getElementById('tab-futures').classList.toggle('active', type === 'futures');
+      
+      const config = presets[type];
+      document.getElementById('feeRate').value = config.defaultRate;
+      document.getElementById('fee-hint').textContent = config.hint;
+      renderFeePresets();
+      calculate();
+    }
+
+    function renderFeePresets() {
+      const container = document.getElementById('fee-presets');
+      container.innerHTML = '';
+      presets[currentType].tags.forEach(item => {
+        const span = document.createElement('span');
+        span.className = 'tag';
+        span.textContent = item.label;
+        span.onclick = () => {
+          document.getElementById('feeRate').value = item.val;
+          calculate();
+        };
+        container.appendChild(span);
+      });
+    }
+
+    function setVolume(val) {
+      document.getElementById('volume').value = val;
+      calculate();
+    }
+
+    function setRebate(val) {
+      document.getElementById('rebateRate').value = val;
+      calculate();
+    }
+
+    function formatMoney(num) {
+      return num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function calculate() {
+      const volume = parseFloat(document.getElementById('volume').value) || 0;
+      const feeRate = parseFloat(document.getElementById('feeRate').value) || 0;
+      const rebateRate = parseFloat(document.getElementById('rebateRate').value) || 0;
+
+      const totalFee = volume * (feeRate / 100);
+      const rebate = totalFee * (rebateRate / 100);
+      const netFee = totalFee - rebate;
+      const effRate = feeRate * (1 - rebateRate / 100);
+
+      document.getElementById('res-rebate').textContent = formatMoney(rebate) + ' USDT';
+      document.getElementById('res-fee').textContent = formatMoney(totalFee) + ' USDT';
+      document.getElementById('res-net-fee').textContent = formatMoney(netFee) + ' USDT';
+      document.getElementById('res-eff-rate').textContent = effRate.toFixed(4) + '%';
+    }
+
+    // 初始化
+    renderFeePresets();
+    calculate();
+  </script>
+</body>
+</html>
