@@ -1,8 +1,118 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:35:55.447884+08:00",
+  "generated_at": "2026-12-19T12:44:54.570975+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "一新钱包从Binance提取3500亿枚PEPE，价值144万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c94-0e25-72ad-b12a-fcb31820ebe4",
+      "source": "PANews",
+      "published": "2026-12-19T12:34:02+08:00",
+      "summary": "PANews 12月19日消息，据 Lookonchain 监测，一个新创建的钱包（0x583C）从 Binance 提取了 3500 亿枚 PEPE，价值 144 万美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据 Lookonchain 监测，一个新创建的钱包（0x583C）从 Binance 提取了 3500 亿枚 PEPE，价值 144 万美元。</p>"
+    },
+    {
+      "title": "期权交易工具平台Greeks live发现数据泄露隐患，已与交易所协调撤销关联API密钥",
+      "url": "https://www.panewslab.com/zh/articles/01a28c6d-a919-7426-a555-325c8526c429",
+      "source": "PANews",
+      "published": "2026-12-19T11:52:06+08:00",
+      "summary": "PANews 12月19日消息，期权交易工具平台 Greeks.live 发布安全通知，在近期内部安全调查中发现潜在数据暴露风险。截至目前，尚未发现因该事件导致的资金损失。作为预防措施，Greeks live 已与 Deribit、OKX…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，期权交易工具平台 Greeks.live 发布安全通知，在近期内部安全调查中发现潜在数据暴露风险。截至目前，尚未发现因该事件导致的资金损失。作为预防措施，Greeks live 已与 Deribit、OKX 等合作交易所协调撤销与平台关联的 API 密钥。用户可在交易所重新生成 API 密钥或通过 OAuth 重新绑定账户以恢复服务。Greeks live 提醒用户创建新密钥时开启 IP 白名单，进一步保护账户安全。</p>"
+    },
+    {
+      "title": "此前盈利超200万美元的某交易员在Hyperliquid做多1.2354万枚ETH，价值1923万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c65-60a4-7502-a9dc-31b1bbcc3498",
+      "source": "PANews",
+      "published": "2026-12-19T11:43:03+08:00",
+      "summary": "PANews 12月19日消息，据 Lookonchain 监测，曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，并以 20 倍杠杆做多 1.23…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据 Lookonchain 监测，曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，并以 20 倍杠杆做多 1.2354 万枚 ETH，仓位价值 1923 万美元。开仓价为 1566.69 美元，清算价为 1396.87 美元。</p>"
+    },
+    {
+      "title": "Vitalik：致敬为以太坊改进付出多年努力却未上线的贡献者，其提案为以太坊保留了升级选项",
+      "url": "https://www.panewslab.com/zh/articles/01a28c56-7a3a-7422-bea4-e8c71a31fd94",
+      "source": "PANews",
+      "published": "2026-12-19T11:26:47+08:00",
+      "summary": "PANews 12月19日消息，以太坊联合创始人 Vitalik Buterin 发文称，特别感谢多年来持续推动重大协议改进、但最终方案未被采纳的贡献者。Vitalik 表示，推进大型 EIP（以太坊改进提案）常面临多种风险：研究者认可但客…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，以太坊联合创始人 Vitalik Buterin 发文称，特别感谢多年来持续推动重大协议改进、但最终方案未被采纳的贡献者。Vitalik 表示，推进大型 EIP（以太坊改进提案）常面临多种风险：研究者认可但客户端开发者反对、发现更优方案、与其他决策不兼容等。有时团队会同时推进两种方案，最终导致多年工作未能上链。但这些努力对以太坊至关重要，因为它们提供了选择空间与技术准备。Vitalik 提到了 EOF、eWASM、Verkle 树和完整状态过期等项目。Vitalik 强调，这些想法未来仍有可能被重新启用。以 Orbit 为例，两年前提出、一年前几乎停滞，如今又重新活跃。</p>"
+    },
+    {
+      "title": "Panoptic V2遭攻击，团队已暂停市场并关闭交易界面",
+      "url": "https://www.panewslab.com/zh/articles/01a28c4a-8ac8-761b-8a04-d32ff8969c86",
+      "source": "PANews",
+      "published": "2026-12-19T11:13:45+08:00",
+      "summary": "PANews 12月19日消息，去中心化永续期权交易协议 Panoptic 发布公告称，Panoptic V2 发生安全事件，团队已暂停 V2 市场，并暂时关闭交易界面。Panoptic 称，攻击者疑似已将 USDC 兑换为 ETH 后存入…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，去中心化永续期权交易协议 Panoptic 发布公告称，Panoptic V2 发生安全事件，团队已暂停 V2 市场，并暂时关闭交易界面。Panoptic 称，攻击者疑似已将 USDC 兑换为 ETH 后存入 Tornado Cash。团队正在调查事件原因，并评估追回剩余资金的可能性。</p>"
+    },
+    {
+      "title": "美国 HYPE 现货 ETF 单日净流入 229.81 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-b887-7122-a237-7c6cce1aa6d4",
+      "source": "PANews",
+      "published": "2026-12-19T10:42:16+08:00",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）HYPE 现货 ETF 单日总净流入 229.81 万美元。 昨日净流入最多的 HYPE 现货 ETF 为 Grayscale Hyperl…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）HYPE 现货 ETF 单日总净流入 229.81 万美元。</p> <p>昨日净流入最多的 HYPE 现货 ETF 为 Grayscale Hyperliquid Staking ETF(HYPG)，单日净流入 116.17 万美元，目前历史总净流入达 1.59 亿美元。其次为 21Shares Hyperliquid ETF(THYP)，单日净流入 113.64 万美元，目前历史总净流入达 1602.76 万美元。</p> <p>截至发稿前，HYPE 现货 ETF 总资产净值为 3.01 亿美元，HYPE 净资产比率 1.95%，历史累计净流入已达 2.74 亿美元。</p>"
+    },
+    {
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-2abe-7780-bbf4-9e9495881690",
+      "source": "PANews",
+      "published": "2026-12-19T10:41:40+08:00",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）ZEC 现货 ETF 单日总净流入 158.48 万美元。 昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 158.48 万美元…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）ZEC 现货 ETF 单日总净流入 158.48 万美元。</p> <p>昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 158.48 万美元，目前历史总净流入达 1.99 亿美元。</p> <p>截至发稿前，ZEC 现货 ETF 总资产净值为 3.77 亿美元，ZEC 净资产比率 3.31%，历史累计净流入已达 1.99 亿美元。</p>"
+    },
+    {
+      "title": "Orbit Chain黑客2小时前花费500万枚DAI买入3216枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a28c18-c034-7211-8bf8-fe6489d3650b",
+      "source": "PANews",
+      "published": "2026-12-19T10:19:22+08:00",
+      "summary": "PANews 12月19日消息，据余烬监测，2024 年初从 Orbit Chain 盗取 8150 万美元资产的黑客于 2 小时前花费 500 万枚 DAI 以每枚 1555 美元的价格买入 3216 枚 ETH。目前该黑客在以太坊网络上…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据余烬监测，2024 年初从 Orbit Chain 盗取 8150 万美元资产的黑客于 2 小时前花费 500 万枚 DAI 以每枚 1555 美元的价格买入 3216 枚 ETH。目前该黑客在以太坊网络上持有 12718 枚 ETH（约 1964 万美元）和 1500 万枚 DAI。</p>"
+    },
+    {
+      "title": "两个新地址约1小时前从Kucoin提出142.1万枚PIEVERSE，价值570.5万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c08-4ea4-7098-bb7b-ccdc0bc945c9",
+      "source": "PANews",
+      "published": "2026-12-19T10:01:24+08:00",
+      "summary": "PANews 12月19日消息，据链上分析师 Ai 姨监测，两个新地址1 小时前从 Kucoin 累计提出 142.1 万枚 PIEVERSE，价值 570.5 万美元，提出均价 4.01 美元。接收地址归属尚不明确，不排除是 Kucoin…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据链上分析师 Ai 姨监测，两个新地址1 小时前从 Kucoin 累计提出 142.1 万枚 PIEVERSE，价值 570.5 万美元，提出均价 4.01 美元。接收地址归属尚不明确，不排除是 Kucoin 新建热钱包的可能性。目前 Kucoin 是 PIEVERSE 合约 OI 排名第二的交易平台，仅次于币安。</p>"
+    },
+    {
+      "title": "Trade xyz将Anthropic的未平仓头寸上限提高至12.5亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28bfb-ad60-712a-a5df-02f2bc4647d3",
+      "source": "PANews",
+      "published": "2026-12-19T09:47:36+08:00",
+      "summary": "PANews 12月19日消息， Trade xyz 发文表示，已将 Hyperliquid 上的 Anthropic 股票永续合约（ANT）未平仓头寸上限由 9 亿美元提高至 12.5 亿美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息， Trade xyz 发文表示，已将 Hyperliquid 上的 Anthropic 股票永续合约（ANT）未平仓头寸上限由 9 亿美元提高至 12.5 亿美元。</p>"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-19T06:05:48+08:00",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews an…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
+      "image_local": "assets/newsbot/img/f9771226e804a10a.jpg",
+      "content": "<p></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>"
+    },
     {
       "title": "Binance、Bybit今日起封锁KuCoin等受欧盟制裁平台交易",
       "url": "https://www.panewslab.com/zh/articles/01a28a31-e5b1-764e-84a2-6b6b8f32ca3f",

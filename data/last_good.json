@@ -1,7 +1,117 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:35:54.346679+08:00",
+  "generated_at": "2026-12-19T12:44:53.357829+08:00",
   "items": [
+    {
+      "title": "一新钱包从Binance提取3500亿枚PEPE，价值144万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c94-0e25-72ad-b12a-fcb31820ebe4",
+      "source": "PANews",
+      "published": "2026-12-19T12:34:02+08:00",
+      "summary": "PANews 12月19日消息，据 Lookonchain 监测，一个新创建的钱包（0x583C）从 Binance 提取了 3500 亿枚 PEPE，价值 144 万美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据 Lookonchain 监测，一个新创建的钱包（0x583C）从 Binance 提取了 3500 亿枚 PEPE，价值 144 万美元。</p>"
+    },
+    {
+      "title": "期权交易工具平台Greeks live发现数据泄露隐患，已与交易所协调撤销关联API密钥",
+      "url": "https://www.panewslab.com/zh/articles/01a28c6d-a919-7426-a555-325c8526c429",
+      "source": "PANews",
+      "published": "2026-12-19T11:52:06+08:00",
+      "summary": "PANews 12月19日消息，期权交易工具平台 Greeks.live 发布安全通知，在近期内部安全调查中发现潜在数据暴露风险。截至目前，尚未发现因该事件导致的资金损失。作为预防措施，Greeks live 已与 Deribit、OKX…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，期权交易工具平台 Greeks.live 发布安全通知，在近期内部安全调查中发现潜在数据暴露风险。截至目前，尚未发现因该事件导致的资金损失。作为预防措施，Greeks live 已与 Deribit、OKX 等合作交易所协调撤销与平台关联的 API 密钥。用户可在交易所重新生成 API 密钥或通过 OAuth 重新绑定账户以恢复服务。Greeks live 提醒用户创建新密钥时开启 IP 白名单，进一步保护账户安全。</p>"
+    },
+    {
+      "title": "此前盈利超200万美元的某交易员在Hyperliquid做多1.2354万枚ETH，价值1923万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c65-60a4-7502-a9dc-31b1bbcc3498",
+      "source": "PANews",
+      "published": "2026-12-19T11:43:03+08:00",
+      "summary": "PANews 12月19日消息，据 Lookonchain 监测，曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，并以 20 倍杠杆做多 1.23…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据 Lookonchain 监测，曾在 papertrade.xyz 盈利超 200 万美元的交易员 altoshi 向 Hyperliquid 存入 245 万枚 USDC，并以 20 倍杠杆做多 1.2354 万枚 ETH，仓位价值 1923 万美元。开仓价为 1566.69 美元，清算价为 1396.87 美元。</p>"
+    },
+    {
+      "title": "Vitalik：致敬为以太坊改进付出多年努力却未上线的贡献者，其提案为以太坊保留了升级选项",
+      "url": "https://www.panewslab.com/zh/articles/01a28c56-7a3a-7422-bea4-e8c71a31fd94",
+      "source": "PANews",
+      "published": "2026-12-19T11:26:47+08:00",
+      "summary": "PANews 12月19日消息，以太坊联合创始人 Vitalik Buterin 发文称，特别感谢多年来持续推动重大协议改进、但最终方案未被采纳的贡献者。Vitalik 表示，推进大型 EIP（以太坊改进提案）常面临多种风险：研究者认可但客…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，以太坊联合创始人 Vitalik Buterin 发文称，特别感谢多年来持续推动重大协议改进、但最终方案未被采纳的贡献者。Vitalik 表示，推进大型 EIP（以太坊改进提案）常面临多种风险：研究者认可但客户端开发者反对、发现更优方案、与其他决策不兼容等。有时团队会同时推进两种方案，最终导致多年工作未能上链。但这些努力对以太坊至关重要，因为它们提供了选择空间与技术准备。Vitalik 提到了 EOF、eWASM、Verkle 树和完整状态过期等项目。Vitalik 强调，这些想法未来仍有可能被重新启用。以 Orbit 为例，两年前提出、一年前几乎停滞，如今又重新活跃。</p>"
+    },
+    {
+      "title": "Panoptic V2遭攻击，团队已暂停市场并关闭交易界面",
+      "url": "https://www.panewslab.com/zh/articles/01a28c4a-8ac8-761b-8a04-d32ff8969c86",
+      "source": "PANews",
+      "published": "2026-12-19T11:13:45+08:00",
+      "summary": "PANews 12月19日消息，去中心化永续期权交易协议 Panoptic 发布公告称，Panoptic V2 发生安全事件，团队已暂停 V2 市场，并暂时关闭交易界面。Panoptic 称，攻击者疑似已将 USDC 兑换为 ETH 后存入…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，去中心化永续期权交易协议 Panoptic 发布公告称，Panoptic V2 发生安全事件，团队已暂停 V2 市场，并暂时关闭交易界面。Panoptic 称，攻击者疑似已将 USDC 兑换为 ETH 后存入 Tornado Cash。团队正在调查事件原因，并评估追回剩余资金的可能性。</p>"
+    },
+    {
+      "title": "美国 HYPE 现货 ETF 单日净流入 229.81 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-b887-7122-a237-7c6cce1aa6d4",
+      "source": "PANews",
+      "published": "2026-12-19T10:42:16+08:00",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）HYPE 现货 ETF 单日总净流入 229.81 万美元。 昨日净流入最多的 HYPE 现货 ETF 为 Grayscale Hyperl…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）HYPE 现货 ETF 单日总净流入 229.81 万美元。</p> <p>昨日净流入最多的 HYPE 现货 ETF 为 Grayscale Hyperliquid Staking ETF(HYPG)，单日净流入 116.17 万美元，目前历史总净流入达 1.59 亿美元。其次为 21Shares Hyperliquid ETF(THYP)，单日净流入 113.64 万美元，目前历史总净流入达 1602.76 万美元。</p> <p>截至发稿前，HYPE 现货 ETF 总资产净值为 3.01 亿美元，HYPE 净资产比率 1.95%，历史累计净流入已达 2.74 亿美元。</p>"
+    },
+    {
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c2d-2abe-7780-bbf4-9e9495881690",
+      "source": "PANews",
+      "published": "2026-12-19T10:41:40+08:00",
+      "summary": "PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）ZEC 现货 ETF 单日总净流入 158.48 万美元。 昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 158.48 万美元…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 18 日）ZEC 现货 ETF 单日总净流入 158.48 万美元。</p> <p>昨日仅 Zcash ETF(ZCSH) 净流入，单日净流入 158.48 万美元，目前历史总净流入达 1.99 亿美元。</p> <p>截至发稿前，ZEC 现货 ETF 总资产净值为 3.77 亿美元，ZEC 净资产比率 3.31%，历史累计净流入已达 1.99 亿美元。</p>"
+    },
+    {
+      "title": "Orbit Chain黑客2小时前花费500万枚DAI买入3216枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a28c18-c034-7211-8bf8-fe6489d3650b",
+      "source": "PANews",
+      "published": "2026-12-19T10:19:22+08:00",
+      "summary": "PANews 12月19日消息，据余烬监测，2024 年初从 Orbit Chain 盗取 8150 万美元资产的黑客于 2 小时前花费 500 万枚 DAI 以每枚 1555 美元的价格买入 3216 枚 ETH。目前该黑客在以太坊网络上…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据余烬监测，2024 年初从 Orbit Chain 盗取 8150 万美元资产的黑客于 2 小时前花费 500 万枚 DAI 以每枚 1555 美元的价格买入 3216 枚 ETH。目前该黑客在以太坊网络上持有 12718 枚 ETH（约 1964 万美元）和 1500 万枚 DAI。</p>"
+    },
+    {
+      "title": "两个新地址约1小时前从Kucoin提出142.1万枚PIEVERSE，价值570.5万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28c08-4ea4-7098-bb7b-ccdc0bc945c9",
+      "source": "PANews",
+      "published": "2026-12-19T10:01:24+08:00",
+      "summary": "PANews 12月19日消息，据链上分析师 Ai 姨监测，两个新地址1 小时前从 Kucoin 累计提出 142.1 万枚 PIEVERSE，价值 570.5 万美元，提出均价 4.01 美元。接收地址归属尚不明确，不排除是 Kucoin…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息，据链上分析师 Ai 姨监测，两个新地址1 小时前从 Kucoin 累计提出 142.1 万枚 PIEVERSE，价值 570.5 万美元，提出均价 4.01 美元。接收地址归属尚不明确，不排除是 Kucoin 新建热钱包的可能性。目前 Kucoin 是 PIEVERSE 合约 OI 排名第二的交易平台，仅次于币安。</p>"
+    },
+    {
+      "title": "Trade xyz将Anthropic的未平仓头寸上限提高至12.5亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a28bfb-ad60-712a-a5df-02f2bc4647d3",
+      "source": "PANews",
+      "published": "2026-12-19T09:47:36+08:00",
+      "summary": "PANews 12月19日消息， Trade xyz 发文表示，已将 Hyperliquid 上的 Anthropic 股票永续合约（ANT）未平仓头寸上限由 9 亿美元提高至 12.5 亿美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月19日消息， Trade xyz 发文表示，已将 Hyperliquid 上的 Anthropic 股票永续合约（ANT）未平仓头寸上限由 9 亿美元提高至 12.5 亿美元。</p>"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-19T06:05:48+08:00",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews an…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
+      "image_local": "assets/newsbot/img/f9771226e804a10a.jpg",
+      "content": "<p></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>"
+    },
     {
       "title": "Binance、Bybit今日起封锁KuCoin等受欧盟制裁平台交易",
       "url": "https://www.panewslab.com/zh/articles/01a28a31-e5b1-764e-84a2-6b6b8f32ca3f",
@@ -11,116 +121,6 @@
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
       "content": "<p>PANews 12月19日消息，据The Block报道，欧盟第22轮制裁方案生效后，Binance与Bybit自今日起封锁来自KuCoin及十多个加密平台的交易。Binance警告称，试图与上述受制裁平台进行转账的用户可能面临交易禁令或资产被冻结。</p>"
-    },
-    {
-      "title": "ETH突破1500美元，日内涨幅 0.24%",
-      "url": "https://www.panewslab.com/zh/articles/01a289fb-6725-76de-8aeb-c6f6dabc4bd1",
-      "source": "PANews",
-      "published": "2026-12-19T00:28:04+08:00",
-      "summary": "PANews 12月19日消息，欧易OKX行情显示，ETH刚刚突破1500美元，现报1500.72美元/枚，日内涨幅 0.24%。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月19日消息，欧易OKX行情显示，ETH刚刚突破1500美元，现报1500.72美元/枚，日内涨幅 0.24%。</p>"
-    },
-    {
-      "title": "Coinbase通报第三方身份验证商AU10TIX安全事件",
-      "url": "https://www.panewslab.com/zh/articles/01a289f4-a47a-76bd-ba97-a9631f5547b8",
-      "source": "PANews",
-      "published": "2026-12-19T00:20:37+08:00",
-      "summary": "PANews12月19日消息，*Walter Bloomberg发文称，Coinbase已就一家第三方身份验证提供商AU10TIX发生的安全事件，通知了一小部分客户。Coinbase表示，事件仅限于AU10TIX的系统，涉及部分Coinba…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews12月19日消息，*Walter Bloomberg发文称，Coinbase已就一家第三方身份验证提供商AU10TIX发生的安全事件，通知了一小部分客户。Coinbase表示，事件仅限于AU10TIX的系统，涉及部分Coinbase客户数据，以及与AU10TIX其他客户相关的数据。AU10TIX是一家全球身份验证与反欺诈公司，提供KYC合规等身份验证产品。</p>"
-    },
-    {
-      "title": "五个美国联邦承认部落组建联盟，依托Kalshi推出预测市场应用",
-      "url": "https://www.panewslab.com/zh/articles/01a289e0-bd3b-74b5-8b64-2ec4b7d26e6e",
-      "source": "PANews",
-      "published": "2026-12-18T23:58:56+08:00",
-      "summary": "PANews 12月18日消息，据The Block报道，五个获美国联邦政府承认的印第安部落已组建联盟，将共同拥有并运营一款依托受联邦监管交易所Kalshi的预测市场应用。该应用产生的收入将用于支持各部落的医疗、住房、教育及基础设施等优先事…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，据The Block报道，五个获美国联邦政府承认的印第安部落已组建联盟，将共同拥有并运营一款依托受联邦监管交易所Kalshi的预测市场应用。该应用产生的收入将用于支持各部落的医疗、住房、教育及基础设施等优先事项。该联盟成员包括Flandreau Santee Sioux部落、Fort Bidwell印第安社区、Redwood Valley Little River Band of Pomo Indians、Greenville Rancheria及堪萨斯州Kickapoo部落，并向其他联邦承认部落开放加入。</p>"
-    },
-    {
-      "title": "Aztec旗下隐私支付应用zk.money新增ETH支持",
-      "url": "https://www.panewslab.com/zh/articles/01a289df-a4c9-76c8-b284-01be690bd002",
-      "source": "PANews",
-      "published": "2026-12-18T23:57:45+08:00",
-      "summary": "PANews 12月18日消息，zk.money在X平台发帖称，现已新增ETH支持，用户可在应用中将ETH与稳定币一并私密持有。据The Block报道，该应用为Aztec Labs基于以太坊推出的自托管隐私支付钱包，此次同步完成界面改版并…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，zk.money在X平台发帖称，现已新增ETH支持，用户可在应用中将ETH与稳定币一并私密持有。据The Block报道，该应用为Aztec Labs基于以太坊推出的自托管隐私支付钱包，此次同步完成界面改版并支持ETH私密收发；zk.money市场负责人Graham Nelson表示，此前约七分之一的提现操作涉及将稳定币兑换为ETH。</p>"
-    },
-    {
-      "title": "Kinetiq完成超20%私募股权回购，投资方占比降至不足6%",
-      "url": "https://www.panewslab.com/zh/articles/01a289de-d95b-7116-a304-a0e45cfd2f83",
-      "source": "PANews",
-      "published": "2026-12-18T23:56:52+08:00",
-      "summary": "PANews 12月18日消息，Hyperliquid生态流动性质押协议Kinetiq联合创始人Omnia在X平台发帖称，Kinetiq已完成对其2024年底唯一一轮175万美元私募融资中超20%股权的回购。过去数月团队向所有投资方提出全额…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，Hyperliquid生态流动性质押协议Kinetiq联合创始人Omnia在X平台发帖称，Kinetiq已完成对其2024年底唯一一轮175万美元私募融资中超20%股权的回购。过去数月团队向所有投资方提出全额回购邀约，最终20%的投资方接受并完成交割，近80%的股权持有方拒绝了内部或外部收购报价。此次回购后，Kinetiq投资方占比从7.50%降至不足6%。</p>"
-    },
-    {
-      "title": "Circle原生USDC正式上线Canton Network，支持受监管机构隐私结算",
-      "url": "https://www.panewslab.com/zh/articles/01a289d3-026d-7667-8ac9-3fd7d0fa1f37",
-      "source": "PANews",
-      "published": "2026-12-18T23:43:57+08:00",
-      "summary": "PANews 12月18日消息，Canton Network官方宣布，Circle原生USDC已正式在Canton Network上线。该稳定币符合美国GENIUS法案及欧盟MiCA监管要求，允许受监管机构在Canton网络上以隐私方式持有…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，Canton Network官方宣布，Circle原生USDC已正式在Canton Network上线。该稳定币符合美国GENIUS法案及欧盟MiCA监管要求，允许受监管机构在Canton网络上以隐私方式持有、转移和结算稳定币。符合条件的机构现可通过Circle Mint进行Canton原生USDC的存取操作，区别于此前通过Circle xReserve支持的USDCx。</p>"
-    },
-    {
-      "title": "德意志资产管理DWS获卢森堡监管批准，将在Canton和Stellar发行首只代币化货币市场基金",
-      "url": "https://www.panewslab.com/zh/articles/01a289d2-5ac0-730a-9186-0e6dae3fd9ce",
-      "source": "PANews",
-      "published": "2026-12-18T23:43:14+08:00",
-      "summary": "PANews 12月18日消息，德意志银行旗下资产管理公司Deutsche Asset Management（DWS）宣布，其设立于卢森堡的UCITS SICAV架构“DWS Tokenized”已获卢森堡监管批准，将以代币化形式发行基金份…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，德意志银行旗下资产管理公司Deutsche Asset Management（DWS）宣布，其设立于卢森堡的UCITS SICAV架构“DWS Tokenized”已获卢森堡监管批准，将以代币化形式发行基金份额。其首只子基金为代币化货币市场基金“DWS Tokenized Euro Short-Term Money Market Fund”，面向符合条件的机构投资者，投资传统短期货币市场工具并力求维持每份1.00欧元的稳定价值，不涉及加密货币敞口。基金份额将在Canton和Stellar区块链网络上发行并记录所有权。该基金由DWS与道富银行（State Street）联合开发，道富银行通过其数字资产平台提供代币化、数字过户代理、投资者钱包管理及基金会计与行政管理服务。</p> <p>11月12日，<a href=\"https://www.panewslab.com/zh/articles/01a1cb5b-df82-76d6-80e5-7a8728bd6e82\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">德意志银行曾与旗下DWS签署谅解备忘录，计划探索代币化货币市场基金等相关产品</a>。</p>"
-    },
-    {
-      "title": "美股三大指数集体上涨，标普500指数日内涨幅达1.01%",
-      "url": "https://www.panewslab.com/zh/articles/01a289cf-67f5-728f-8fdb-6f91fffbaa4b",
-      "source": "PANews",
-      "published": "2026-12-18T23:40:00+08:00",
-      "summary": "PANews 12月18日消息，据币安行情，美股三大指数盘中集体上涨，道指日内涨幅达0.93%，纳指日内涨幅达0.93%，标普500指数日内涨幅达1.01%。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，据币安行情，美股三大指数盘中集体上涨，道指日内涨幅达0.93%，纳指日内涨幅达0.93%，标普500指数日内涨幅达1.01%。</p>"
-    },
-    {
-      "title": "过去24小时全网合约爆仓4.73亿美元，多空双爆",
-      "url": "https://www.panewslab.com/zh/articles/01a289c6-3e6b-7655-b065-501ab9b43975",
-      "source": "PANews",
-      "published": "2026-12-18T23:30:00+08:00",
-      "summary": "PANews 12月18日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓4.73亿美元，其中多单爆仓2.43亿美元，空单爆仓2.30亿美元。BTC爆仓总金额2.30亿美元，ETH爆仓总金额1.17亿美元。最大单笔爆仓…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月18日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓4.73亿美元，其中多单爆仓2.43亿美元，空单爆仓2.30亿美元。BTC爆仓总金额2.30亿美元，ETH爆仓总金额1.17亿美元。最大单笔爆仓单发生在GATE-BTC_USDT，价值1173.90万美元。</p>"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-18T22:43:56+08:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
-      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
-    },
-    {
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-18T22:35:31+08:00",
-      "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operat…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
-      "image_local": "assets/newsbot/img/555769e9887a7091.jpg",
-      "content": "<p></p><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p>"
     }
   ]
 }
