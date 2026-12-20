@@ -1,8 +1,108 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T00:51:05.115258+08:00",
+  "generated_at": "2026-12-20T12:34:29.943164+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "Yuga Labs副总裁：Black Check合约疑出现漏洞，攻击者可超额铸造BLKCHK代币",
+      "url": "https://www.panewslab.com/zh/articles/01a291aa-cf25-73ee-945f-4caa7818458e",
+      "source": "PANews",
+      "published": "2026-12-20T12:17:00+08:00",
+      "summary": "PANews 12月20日消息，Yuga Labs 区块链副总裁 Quit 发文表示，Black Check合约疑出现漏洞，已有至少两名攻击者成功利用。攻击者通过 Balancer 闪电贷借入 5 枚 WETH，购买 16 枚单级 Chec…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，Yuga Labs 区块链副总裁 Quit 发文表示，Black Check合约疑出现漏洞，已有至少两名攻击者成功利用。攻击者通过 Balancer 闪电贷借入 5 枚 WETH，购买 16 枚单级 Checks，利用合约漏洞重复计算资产价值，铸造出实际价值约 4 倍的 BLKCHK，随后在 Uniswap V4 流动性池中卖出，获得 2.41 枚 ETH，偿还贷款及 Gas 费用后净获利约 0.15 枚 ETH。Quit 建议，在解决方案公布前，用户不要持有 BLKCHK 或为其提供流动性，并撤销对 Black Check 合约的授权，直至问题解决。</p>"
+    },
+    {
+      "title": "苹果Siri团队正研发新一代AI智能体",
+      "url": "https://www.panewslab.com/zh/articles/01a291a6-546f-77c8-8530-350311604768",
+      "source": "PANews",
+      "published": "2026-12-20T12:12:06+08:00",
+      "summary": "PANews 12月20日消息，据财联社报道，苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。苹果本周发布的一则招聘信息称，公司正在打造“新一代智能体”，并计划面向全球最大规模的用户群部署。相关岗位为Siri智能体建…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据财联社报道，苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。苹果本周发布的一则招聘信息称，公司正在打造“新一代智能体”，并计划面向全球最大规模的用户群部署。相关岗位为Siri智能体建模机器学习研究工程师，工作内容包括训练大语言模型，使其能够理解用户请求并完成任务，同时优化模型运行效率，以支持在设备端运行。招聘信息尚未披露相关技术的具体功能和发布时间。苹果此前已在其他招聘信息中透露，正在探索能够浏览网页、操控应用和编写代码的AI智能体。</p>"
+    },
+    {
+      "title": "Tom Lee：美股风险回报比仍具吸引力，不应对市场过度悲观",
+      "url": "https://www.panewslab.com/zh/articles/01a29183-f2dd-71c3-b151-faf838f42e66",
+      "source": "PANews",
+      "published": "2026-12-20T11:34:33+08:00",
+      "summary": "PANews 12月20日消息，Bitmine 董事长 Tom Lee 发文表示，尽管近期股价表现糟糕导致许多人转向看空，但美股的风险回报比仍具吸引力。他指出，美联储并非试图通过加息破坏经济，而是在推动利率正常化，当前环境与 2016 年有…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，Bitmine 董事长 Tom Lee 发文表示，尽管近期股价表现糟糕导致许多人转向看空，但美股的风险回报比仍具吸引力。他指出，美联储并非试图通过加息破坏经济，而是在推动利率正常化，当前环境与 2016 年有相似之处；科技股基本面依然强劲，即使跌幅较大的板块也不例外。此外，市场持仓已转向看空，并经历大规模去杠杆，美股还在 12 月初出现了四个标准差的下行走势。</p>"
+    },
+    {
+      "title": "交易员pension-usdt.eth正做空500枚BTC和400枚XYZ100",
+      "url": "https://www.panewslab.com/zh/articles/01a29161-7122-7477-8849-f3c8b8196a0b",
+      "source": "PANews",
+      "published": "2026-12-20T10:56:51+08:00",
+      "summary": "PANews 12月20日消息，据 Lookonchain 监测，交易员 pension-usdt.eth 曾取得 23 连胜，随后有价值 1.06 亿美元的 5 万枚 ETH 被清算。该交易员目前做空 BTC 和 XYZ100，当前仓位为…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据 Lookonchain 监测，交易员 pension-usdt.eth 曾取得 23 连胜，随后有价值 1.06 亿美元的 5 万枚 ETH 被清算。该交易员目前做空 BTC 和 XYZ100，当前仓位为 500 枚 BTC（2335 万美元）和 400 枚 XYZ100（1114 万美元）。</p>"
+    },
+    {
+      "title": "以太坊白帽救援阻止黑客窃取2048枚ETH，目前受害者正寻求Lido DAO补偿",
+      "url": "https://www.panewslab.com/zh/articles/01a2915f-577e-7533-a606-c99c68da7ece",
+      "source": "PANews",
+      "published": "2026-12-20T10:54:34+08:00",
+      "summary": "PANews 12月20日消息，据 DeFi 研究员 Ignas 披露，一名以太坊验证者在解除质押 2048 枚 ETH（约 320 万美元）前，其提款钱包遭黑客入侵。因解除质押需数天时间，黑客机器人与白帽黑客均在等待 ETH 到账后抢先清…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据 DeFi 研究员 Ignas 披露，一名以太坊验证者在解除质押 2048 枚 ETH（约 320 万美元）前，其提款钱包遭黑客入侵。因解除质押需数天时间，黑客机器人与白帽黑客均在等待 ETH 到账后抢先清空钱包。据受害者称，黑客机器人最高愿支付 99.5% 的 ETH 作为区块构建者小费以优先打包交易；白帽则出价 100% 成功抢先。由于该验证者属于 Lido 节点，大部分 ETH 被自动分配给 stETH 持有者，导致当日 stETH 年化收益率从 2.33% 飙升至 9.27%。黑客未能得手，白帽有机会追回资金，但需 Lido DAO 批准。目前受害者正向 DAO 申请补偿，而补偿或需动用 DAO 金库，前景尚不明朗。</p>"
+    },
+    {
+      "title": "OpenAI发布千禧年难题BSD猜想证明论文，目前仍待数学界验证",
+      "url": "https://www.panewslab.com/zh/articles/01a29145-dc58-72f8-bc2b-8475fdd73e23",
+      "source": "PANews",
+      "published": "2026-12-20T10:26:44+08:00",
+      "summary": "PANews 12月20日消息，OpenAI 首席执行官 Sam Altman 分享的一篇论文称，已证明对于每一条定义在有理数域上的椭圆曲线 E，其有理点群 E (Q) 的秩等于 L 函数 L (E, s) 在 s=1 处的零点阶数，从而确…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，OpenAI 首席执行官 Sam Altman 分享的一篇论文称，已证明对于每一条定义在有理数域上的椭圆曲线 E，其有理点群 E (Q) 的秩等于 L 函数 L (E, s) 在 s=1 处的零点阶数，从而确立了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩相等关系。目前该结果仍待数学界进一步验证。该猜想是克雷数学研究所悬赏 100 万美元的七大千禧年难题之一。此外，该突破与比特币、以太坊等使用的椭圆曲线密码是不同层面的问题。</p>"
+    },
+    {
+      "title": "Hyperliquid BTC第三大多头持仓浮盈145万美元，期间部分止盈获利74.7万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2912a-3582-71bc-afa7-fbac82e851b9",
+      "source": "PANews",
+      "published": "2026-12-20T09:56:32+08:00",
+      "summary": "PANews 12月20日消息，据链上分析师 Ai 姨监测，某地址现持有 951.2 枚 BTC 的 15 倍多单，价值 4470 万美元，开仓均价 45394.8 美元，为 Hyperliquid BTC 第三大规模多头头寸。该地址自 1…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据链上分析师 Ai 姨监测，某地址现持有 951.2 枚 BTC 的 15 倍多单，价值 4470 万美元，开仓均价 45394.8 美元，为 Hyperliquid BTC 第三大规模多头头寸。该地址自 12 月 15 日下午开启多单，在 12 月 17 日和 12 月 18 日经历两波下跌；BTC 短时跌至 4.25 万美元时，一度浮亏超 100 万美元。期间逢高部分止盈，共盈利 74.7 万美元；目前剩余持仓浮盈 145.3 万美元。</p>"
+    },
+    {
+      "title": "Zcash新增软分叉提案草案，拟在椭圆曲线攻击迫近时冻结隐私资金池",
+      "url": "https://www.panewslab.com/zh/articles/01a29120-947f-7203-a623-f13da665c40e",
+      "source": "PANews",
+      "published": "2026-12-20T09:46:01+08:00",
+      "summary": "PANews 12月20日消息，隐私协议 Zcash 在其 ZIP（Zcash 改进提案）代码库中新增了一项软分叉提案草案；若椭圆曲线攻击迫在眉睫，该提案可用于冻结隐私资金池。目前，该提案尚未设定任何网络的冻结区块高度，负责签署相关公告的密…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，隐私协议 Zcash 在其 ZIP（Zcash 改进提案）代码库中新增了一项软分叉提案草案；若椭圆曲线攻击迫在眉睫，该提案可用于冻结隐私资金池。目前，该提案尚未设定任何网络的冻结区块高度，负责签署相关公告的密钥及其签署机制也尚未确定。</p>"
+    },
+    {
+      "title": "a16z Frontier申请赎回约51万枚HYPE，浮盈约7200万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a29110-90d4-7513-b3e7-b74d97497090",
+      "source": "PANews",
+      "published": "2026-12-20T09:28:31+08:00",
+      "summary": "PANews 12月20日消息，据链上分析师余烬监测，投资基金 a16z crypto（现更名为 a16z Frontier）在 3 小时前从质押中申请赎回 51.023 万枚 HYPE，价值 3418 万美元。该基金在 10 至 12 个…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据链上分析师余烬监测，投资基金 a16z crypto（现更名为 a16z Frontier）在 3 小时前从质押中申请赎回 51.023 万枚 HYPE，价值 3418 万美元。该基金在 10 至 12 个月前通过多个钱包质押 189.7 万枚 HYPE，当时 HYPE 价格约 28 美元。HYPE 价格已从高点 98 美元回调至当前 66 美元，该基金仍浮盈 7200 万美元。</p>"
+    },
+    {
+      "title": "瑞典警方：今年8月以来发生约20起涉加密货币抢劫事件，超60人被捕",
+      "url": "https://www.panewslab.com/zh/articles/01a29109-599e-753b-9a1e-4394490c65b9",
+      "source": "PANews",
+      "published": "2026-12-20T09:20:38+08:00",
+      "summary": "PANews 12月20日消息，瑞典警方通报，自今年 8 月以来，瑞典各地发生了约 20 起疑似加密资产盗窃案件。在大多数已报告的案件中，犯罪分子未能获取任何加密资产，警方已逮捕 60 多名犯罪嫌疑人，其中包括企图持械抢劫和持械抢劫的嫌疑人…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，瑞典警方通报，自今年 8 月以来，瑞典各地发生了约 20 起疑似加密资产盗窃案件。在大多数已报告的案件中，犯罪分子未能获取任何加密资产，警方已逮捕 60 多名犯罪嫌疑人，其中包括企图持械抢劫和持械抢劫的嫌疑人。犯罪团伙常通过社交媒体招募年轻人，利用入室抢劫等暴力手段获取加密钱包，部分受害者信息可能源于国际数据泄露或网络攻击。警方建议加密持有者避免公开资产信息，注意周边安全，如感被监视或威胁应立即报警。</p>"
+    },
     {
       "title": "Hyperliquid限制与KuCoin交互的钱包访问前端，涉及12月17日前相关地址",
       "url": "https://www.panewslab.com/zh/articles/01a28f01-5f75-72d4-bb3f-04ef1acb478d",
