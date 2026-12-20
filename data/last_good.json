@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:34:28.761581+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:06:03.819486+08:00",
   "items": [
     {
-      "title": "Yuga Labs副总裁：Black Check合约疑出现漏洞，攻击者可超额铸造BLKCHK代币",
-      "url": "https://www.panewslab.com/zh/articles/01a291aa-cf25-73ee-945f-4caa7818458e",
+      "title": "David Sacks发帖讽刺Anthropic CEO Dario Amodei，称其为\"神皇\"",
+      "url": "https://www.panewslab.com/zh/articles/01a2942c-4d9c-7010-8ae6-82c4421c5375",
       "source": "PANews",
-      "published": "2026-12-20T12:17:00+08:00",
-      "summary": "PANews 12月20日消息，Yuga Labs 区块链副总裁 Quit 发文表示，Black Check合约疑出现漏洞，已有至少两名攻击者成功利用。攻击者通过 Balancer 闪电贷借入 5 枚 WETH，购买 16 枚单级 Chec…",
+      "published": "2026-12-20T23:57:41+08:00",
+      "summary": "PANews 12月20日消息，David Sacks刚刚在X发帖称，\"起初一无所有，后来有了超级智能。Dario赋予它生命与希望……神皇Dario带我们回家。\" 该帖子用宗教式的语言调侃Anthropic CEO Dario Amodei…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，Yuga Labs 区块链副总裁 Quit 发文表示，Black Check合约疑出现漏洞，已有至少两名攻击者成功利用。攻击者通过 Balancer 闪电贷借入 5 枚 WETH，购买 16 枚单级 Checks，利用合约漏洞重复计算资产价值，铸造出实际价值约 4 倍的 BLKCHK，随后在 Uniswap V4 流动性池中卖出，获得 2.41 枚 ETH，偿还贷款及 Gas 费用后净获利约 0.15 枚 ETH。Quit 建议，在解决方案公布前，用户不要持有 BLKCHK 或为其提供流动性，并撤销对 Black Check 合约的授权，直至问题解决。</p>"
+      "content": "<p>PANews 12月20日消息，David Sacks刚刚在X发帖称，\"起初一无所有，后来有了超级智能。Dario赋予它生命与希望……神皇Dario带我们回家。\"</p> <p>该帖子用宗教式的语言调侃Anthropic CEO Dario Amodei。</p>"
     },
     {
-      "title": "苹果Siri团队正研发新一代AI智能体",
-      "url": "https://www.panewslab.com/zh/articles/01a291a6-546f-77c8-8530-350311604768",
+      "title": "马斯克：Grok Bot\"用你的数据训练\"实为定位并修复错误",
+      "url": "https://www.panewslab.com/zh/articles/01a29421-2c3f-723d-bfd1-e2e70af2d298",
       "source": "PANews",
-      "published": "2026-12-20T12:12:06+08:00",
-      "summary": "PANews 12月20日消息，据财联社报道，苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。苹果本周发布的一则招聘信息称，公司正在打造“新一代智能体”，并计划面向全球最大规模的用户群部署。相关岗位为Siri智能体建…",
+      "published": "2026-12-20T23:45:31+08:00",
+      "summary": "PANews 12月20日消息，马斯克在 X 发帖称，Grok Bot 所说的\"用你的数据训练\"，实际只是用来找出 Bot 出错时需要修复的地方。马斯克拿特斯拉 FSD 作类比：团队不需要再增加一百万个 AI 处理正确的简单案例，改进 Gr…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，据财联社报道，苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。苹果本周发布的一则招聘信息称，公司正在打造“新一代智能体”，并计划面向全球最大规模的用户群部署。相关岗位为Siri智能体建模机器学习研究工程师，工作内容包括训练大语言模型，使其能够理解用户请求并完成任务，同时优化模型运行效率，以支持在设备端运行。招聘信息尚未披露相关技术的具体功能和发布时间。苹果此前已在其他招聘信息中透露，正在探索能够浏览网页、操控应用和编写代码的AI智能体。</p>"
+      "content": "<p>PANews 12月20日消息，马斯克在 X 发帖称，Grok Bot 所说的\"用你的数据训练\"，实际只是用来找出 Bot 出错时需要修复的地方。马斯克拿特斯拉 FSD 作类比：团队不需要再增加一百万个 AI 处理正确的简单案例，改进 Grok Bot 需要的是它出错或没能完成任务的案例，以便修复漏洞。</p>"
     },
     {
-      "title": "Tom Lee：美股风险回报比仍具吸引力，不应对市场过度悲观",
-      "url": "https://www.panewslab.com/zh/articles/01a29183-f2dd-71c3-b151-faf838f42e66",
+      "title": "美参议院未能推进2027财年国防授权法案，内含预测市场及CBDC限制条款",
+      "url": "https://www.panewslab.com/zh/articles/01a29413-7755-776f-9899-51efc7528f31",
       "source": "PANews",
-      "published": "2026-12-20T11:34:33+08:00",
-      "summary": "PANews 12月20日消息，Bitmine 董事长 Tom Lee 发文表示，尽管近期股价表现糟糕导致许多人转向看空，但美股的风险回报比仍具吸引力。他指出，美联储并非试图通过加息破坏经济，而是在推动利率正常化，当前环境与 2016 年有…",
+      "published": "2026-12-20T23:30:33+08:00",
+      "summary": "PANews 12月20日消息，据外媒报道，美国参议院今日以56票赞成、42票反对（未达60票门槛）未能推进1.15万亿美元的《2027财年国防授权法案》（NDAA），此前众议院也已否决该法案。此次僵局主要源于民主党要求限制对伊朗的未经授权…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，Bitmine 董事长 Tom Lee 发文表示，尽管近期股价表现糟糕导致许多人转向看空，但美股的风险回报比仍具吸引力。他指出，美联储并非试图通过加息破坏经济，而是在推动利率正常化，当前环境与 2016 年有相似之处；科技股基本面依然强劲，即使跌幅较大的板块也不例外。此外，市场持仓已转向看空，并经历大规模去杠杆，美股还在 12 月初出现了四个标准差的下行走势。</p>"
+      "content": "<p>PANews 12月20日消息，据外媒报道，美国参议院今日以56票赞成、42票反对（未达60票门槛）未能推进1.15万亿美元的《2027财年国防授权法案》（NDAA），此前众议院也已否决该法案。此次僵局主要源于民主党要求限制对伊朗的未经授权军事行动。值得注意的是，该法案包含多项加密相关条款，拟禁止美军及情报人员利用非公开信息交易预测市场（情报人员离职后延续两年），并将CBDC禁令延长至2031年6月。随着民主党将于2027年1月3日接掌国会，相关条款落地或被推迟。</p>"
     },
     {
-      "title": "交易员pension-usdt.eth正做空500枚BTC和400枚XYZ100",
-      "url": "https://www.panewslab.com/zh/articles/01a29161-7122-7477-8849-f3c8b8196a0b",
+      "title": "过去24小时全网合约爆仓2.79亿美元，主爆多单",
+      "url": "https://www.panewslab.com/zh/articles/01a29412-f5f6-72ae-a8f9-a45c0476e34c",
       "source": "PANews",
-      "published": "2026-12-20T10:56:51+08:00",
-      "summary": "PANews 12月20日消息，据 Lookonchain 监测，交易员 pension-usdt.eth 曾取得 23 连胜，随后有价值 1.06 亿美元的 5 万枚 ETH 被清算。该交易员目前做空 BTC 和 XYZ100，当前仓位为…",
+      "published": "2026-12-20T23:30:00+08:00",
+      "summary": "PANews 12月20日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.79亿美元，其中多单爆仓1.82亿美元，空单爆仓9648.25万美元。BTC爆仓总金额1.29亿美元，ETH爆仓总金额7826.88万美元…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，据 Lookonchain 监测，交易员 pension-usdt.eth 曾取得 23 连胜，随后有价值 1.06 亿美元的 5 万枚 ETH 被清算。该交易员目前做空 BTC 和 XYZ100，当前仓位为 500 枚 BTC（2335 万美元）和 400 枚 XYZ100（1114 万美元）。</p>"
+      "content": "<p>PANews 12月20日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.79亿美元，其中多单爆仓1.82亿美元，空单爆仓9648.25万美元。BTC爆仓总金额1.29亿美元，ETH爆仓总金额7826.88万美元。最大单笔爆仓单发生在HYPERLIQUID-BTC-USD，价值1625.16万美元。</p>"
     },
     {
-      "title": "以太坊白帽救援阻止黑客窃取2048枚ETH，目前受害者正寻求Lido DAO补偿",
-      "url": "https://www.panewslab.com/zh/articles/01a2915f-577e-7533-a606-c99c68da7ece",
+      "title": "美参议院确认4名SEC及CFTC委员，两机构恢复两党格局",
+      "url": "https://www.panewslab.com/zh/articles/01a2940e-8268-76ea-8276-a04760fc1f5f",
       "source": "PANews",
-      "published": "2026-12-20T10:54:34+08:00",
-      "summary": "PANews 12月20日消息，据 DeFi 研究员 Ignas 披露，一名以太坊验证者在解除质押 2048 枚 ETH（约 320 万美元）前，其提款钱包遭黑客入侵。因解除质押需数天时间，黑客机器人与白帽黑客均在等待 ETH 到账后抢先清…",
+      "published": "2026-12-20T23:25:08+08:00",
+      "summary": "PANews 12月20日消息，据The Block报道，美国参议院周日确认特朗普提名的4名SEC及CFTC委员人选，为两机构各补1名民主党与1名共和党委员。其中，Kristin Johnson（民主党）与Steven Levine（共和党…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，据 DeFi 研究员 Ignas 披露，一名以太坊验证者在解除质押 2048 枚 ETH（约 320 万美元）前，其提款钱包遭黑客入侵。因解除质押需数天时间，黑客机器人与白帽黑客均在等待 ETH 到账后抢先清空钱包。据受害者称，黑客机器人最高愿支付 99.5% 的 ETH 作为区块构建者小费以优先打包交易；白帽则出价 100% 成功抢先。由于该验证者属于 Lido 节点，大部分 ETH 被自动分配给 stETH 持有者，导致当日 stETH 年化收益率从 2.33% 飙升至 9.27%。黑客未能得手，白帽有机会追回资金，但需 Lido DAO 批准。目前受害者正向 DAO 申请补偿，而补偿或需动用 DAO 金库，前景尚不明朗。</p>"
+      "content": "<p>PANews 12月20日消息，据The Block报道，美国参议院周日确认特朗普提名的4名SEC及CFTC委员人选，为两机构各补1名民主党与1名共和党委员。其中，Kristin Johnson（民主党）与Steven Levine（共和党）出任SEC委员，该机构正推进含“创新豁免”在内的代币化议程；Matthew Rowland（民主党）与Nathan Anonick（共和党）出任CFTC委员，加入此前唯一在任的主席Michael Selig，目前CFTC正与多州争夺预测市场监管权。</p>"
     },
     {
-      "title": "OpenAI发布千禧年难题BSD猜想证明论文，目前仍待数学界验证",
-      "url": "https://www.panewslab.com/zh/articles/01a29145-dc58-72f8-bc2b-8475fdd73e23",
+      "title": "Michael Saylor：中本聪时代21,954个公开公钥的地址无一被破解，比特币无需急于引入抗量子密码",
+      "url": "https://www.panewslab.com/zh/articles/01a29402-9eb3-70f3-b998-bdd4baf10f1c",
       "source": "PANews",
-      "published": "2026-12-20T10:26:44+08:00",
-      "summary": "PANews 12月20日消息，OpenAI 首席执行官 Sam Altman 分享的一篇论文称，已证明对于每一条定义在有理数域上的椭圆曲线 E，其有理点群 E (Q) 的秩等于 L 函数 L (E, s) 在 s=1 处的零点阶数，从而确…",
+      "published": "2026-12-20T23:12:09+08:00",
+      "summary": "PANews 12月20日消息，Strategy 创始人 Michael Saylor 发文称，中本聪早期挖矿所得约 110 万枚 BTC（约 500 亿美元）分布在 21,954 个公开公钥中，近 18 年来没有一个被破解。他将这些公钥称…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，OpenAI 首席执行官 Sam Altman 分享的一篇论文称，已证明对于每一条定义在有理数域上的椭圆曲线 E，其有理点群 E (Q) 的秩等于 L 函数 L (E, s) 在 s=1 处的零点阶数，从而确立了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩相等关系。目前该结果仍待数学界进一步验证。该猜想是克雷数学研究所悬赏 100 万美元的七大千禧年难题之一。此外，该突破与比特币、以太坊等使用的椭圆曲线密码是不同层面的问题。</p>"
+      "content": "<p>PANews 12月20日消息，Strategy 创始人 Michael Saylor 发文称，中本聪早期挖矿所得约 110 万枚 BTC（约 500 亿美元）分布在 21,954 个公开公钥中，近 18 年来没有一个被破解。他将这些公钥称为“中本聪的盔甲”，认为它们既是悬赏，也是衡量比特币安全的指标和预警信号。Saylor 测算，用 Pollard's rho 算法破解单个密钥约需 2^128 次运算：一座 100MW 数据中心需约 4 千万亿年，动用全人类能源也需约 200 亿年。即便芯片效率逼近 Landauer 热力学极限，仍需约 270 年。他主张抗量子签名应作为可选升级逐步引入，不需要硬分叉，也不应淘汰椭圆曲线密码学，仓促升级反而会带来新的安全风险。</p>"
     },
     {
-      "title": "Hyperliquid BTC第三大多头持仓浮盈145万美元，期间部分止盈获利74.7万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2912a-3582-71bc-afa7-fbac82e851b9",
+      "title": "Hyperliquid 巨鲸平仓 4383 万美元 BTC 多单，获利 76.19 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a293fc-243c-76db-af64-2899703503fe",
       "source": "PANews",
-      "published": "2026-12-20T09:56:32+08:00",
-      "summary": "PANews 12月20日消息，据链上分析师 Ai 姨监测，某地址现持有 951.2 枚 BTC 的 15 倍多单，价值 4470 万美元，开仓均价 45394.8 美元，为 Hyperliquid BTC 第三大规模多头头寸。该地址自 1…",
+      "published": "2026-12-20T23:05:04+08:00",
+      "summary": "PANews 12月20日消息，据 Onchain Lens 发帖称，一 Hyperliquid 巨鲸持有 BTC 多单 3 天多后平仓，仓位价值 4383 万美元，获利 76.19 万美元。该地址近 3 笔交易累计盈利 146 万美元，3…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，据链上分析师 Ai 姨监测，某地址现持有 951.2 枚 BTC 的 15 倍多单，价值 4470 万美元，开仓均价 45394.8 美元，为 Hyperliquid BTC 第三大规模多头头寸。该地址自 12 月 15 日下午开启多单，在 12 月 17 日和 12 月 18 日经历两波下跌；BTC 短时跌至 4.25 万美元时，一度浮亏超 100 万美元。期间逢高部分止盈，共盈利 74.7 万美元；目前剩余持仓浮盈 145.3 万美元。</p>"
+      "content": "<p>PANews 12月20日消息，据 Onchain Lens 发帖称，一 Hyperliquid 巨鲸持有 BTC 多单 3 天多后平仓，仓位价值 4383 万美元，获利 76.19 万美元。该地址近 3 笔交易累计盈利 146 万美元，30 天胜率为 100%（3/3），历史总盈利为 142 万美元。</p>"
     },
     {
-      "title": "Zcash新增软分叉提案草案，拟在椭圆曲线攻击迫近时冻结隐私资金池",
-      "url": "https://www.panewslab.com/zh/articles/01a29120-947f-7203-a623-f13da665c40e",
+      "title": "数据：Coldcard被盗五个月后73%被盗BTC仍未转移",
+      "url": "https://www.panewslab.com/zh/articles/01a293f5-0c11-7084-b383-b55c92825490",
       "source": "PANews",
-      "published": "2026-12-20T09:46:01+08:00",
-      "summary": "PANews 12月20日消息，隐私协议 Zcash 在其 ZIP（Zcash 改进提案）代码库中新增了一项软分叉提案草案；若椭圆曲线攻击迫在眉睫，该提案可用于冻结隐私资金池。目前，该提案尚未设定任何网络的冻结区块高度，负责签署相关公告的密…",
+      "published": "2026-12-20T22:57:19+08:00",
+      "summary": "PANews 12月20日消息，Galaxy研究主管Alex Thorn在X平台发帖称，截至12月19日区块980858，Coldcard被盗五个月后，1836.79枚被盗BTC中仍有73%（1347.75枚）未转移。该事件波及9218个地…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，隐私协议 Zcash 在其 ZIP（Zcash 改进提案）代码库中新增了一项软分叉提案草案；若椭圆曲线攻击迫在眉睫，该提案可用于冻结隐私资金池。目前，该提案尚未设定任何网络的冻结区块高度，负责签署相关公告的密钥及其签署机制也尚未确定。</p>"
+      "content": "<p>PANews 12月20日消息，Galaxy研究主管Alex Thorn在X平台发帖称，截至12月19日区块980858，Coldcard被盗五个月后，1836.79枚被盗BTC中仍有73%（1347.75枚）未转移。该事件波及9218个地址、估计约1560名受害者，按现价计约8400万美元（案发时约合1.18亿美元），89%在案发前三天被转走。已移动资金中，332.63枚流入CoinJoin，68.99枚跨链，49.36枚转入加密追回信托，37.28枚流向交易所等，11月9日以来仅约3.8枚移动。</p>"
     },
     {
-      "title": "a16z Frontier申请赎回约51万枚HYPE，浮盈约7200万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a29110-90d4-7513-b3e7-b74d97497090",
+      "title": "法院裁定Ondo创始人母亲合法出任CEO，解除De Bode职务",
+      "url": "https://www.panewslab.com/zh/articles/01a293f3-3dcb-7666-9faf-b30e6a2e48f2",
       "source": "PANews",
-      "published": "2026-12-20T09:28:31+08:00",
-      "summary": "PANews 12月20日消息，据链上分析师余烬监测，投资基金 a16z crypto（现更名为 a16z Frontier）在 3 小时前从质押中申请赎回 51.023 万枚 HYPE，价值 3418 万美元。该基金在 10 至 12 个…",
+      "published": "2026-12-20T22:55:21+08:00",
+      "summary": "PANews 12月20日消息，据《华尔街日报》报道，美国特拉华州法院上周五裁定，已故Ondo Finance创始人Nathan Allman的母亲Kathleen Allman此前自行出任公司CEO的做法合法有效，并裁决解除代任CEO I…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，据链上分析师余烬监测，投资基金 a16z crypto（现更名为 a16z Frontier）在 3 小时前从质押中申请赎回 51.023 万枚 HYPE，价值 3418 万美元。该基金在 10 至 12 个月前通过多个钱包质押 189.7 万枚 HYPE，当时 HYPE 价格约 28 美元。HYPE 价格已从高点 98 美元回调至当前 66 美元，该基金仍浮盈 7200 万美元。</p>"
+      "content": "<p>PANews 12月20日消息，据《华尔街日报》报道，美国特拉华州法院上周五裁定，已故Ondo Finance创始人Nathan Allman的母亲Kathleen Allman此前自行出任公司CEO的做法合法有效，并裁决解除代任CEO Ian De Bode的全部职务，同时认定Chen并非公司董事。不过，依据今年9月生效的一项法庭令，Ian De Bode目前仍暂留代任CEO一职。Ondo方面表示，该裁决是推动公司走出诉讼纠纷的重要一步。欧易行情显示，ONDO现报0.2043 USDT，24小时下跌7.68%。</p>"
     },
     {
-      "title": "瑞典警方：今年8月以来发生约20起涉加密货币抢劫事件，超60人被捕",
-      "url": "https://www.panewslab.com/zh/articles/01a29109-599e-753b-9a1e-4394490c65b9",
+      "title": "Google 澄清 Gemini 现行模型阵容：helium、neon、carbon、titanium 分工明确",
+      "url": "https://www.panewslab.com/zh/articles/01a293e7-8d13-76cd-b5ff-07c5f3ab525c",
       "source": "PANews",
-      "published": "2026-12-20T09:20:38+08:00",
-      "summary": "PANews 12月20日消息，瑞典警方通报，自今年 8 月以来，瑞典各地发生了约 20 起疑似加密资产盗窃案件。在大多数已报告的案件中，犯罪分子未能获取任何加密资产，警方已逮捕 60 多名犯罪嫌疑人，其中包括企图持械抢劫和持械抢劫的嫌疑人…",
+      "published": "2026-12-20T22:42:35+08:00",
+      "summary": "PANews 12月20日消息，Google DeepMind 员工 Philipp Schmid 发帖称，Gemini 当前模型阵容分为四款：helium 用于日常快速 Agent 任务与聊天；neon 用于编程与复杂任务；carbon…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月20日消息，瑞典警方通报，自今年 8 月以来，瑞典各地发生了约 20 起疑似加密资产盗窃案件。在大多数已报告的案件中，犯罪分子未能获取任何加密资产，警方已逮捕 60 多名犯罪嫌疑人，其中包括企图持械抢劫和持械抢劫的嫌疑人。犯罪团伙常通过社交媒体招募年轻人，利用入室抢劫等暴力手段获取加密钱包，部分受害者信息可能源于国际数据泄露或网络攻击。警方建议加密持有者避免公开资产信息，注意周边安全，如感被监视或威胁应立即报警。</p>"
+      "content": "<p>PANews 12月20日消息，Google DeepMind 员工 Philipp Schmid 发帖称，Gemini 当前模型阵容分为四款：helium 用于日常快速 Agent 任务与聊天；neon 用于编程与复杂任务；carbon 用于最深度的长周期调试；titanium 面向前沿网络安全场景，通过 Fairwind 提供。helium 已去掉名称中的“4”。hydrogen 与 argon 已属上一代模型，建议用 helium 替代 hydrogen，用 carbon 或 neon 替代 argon。Schmid 表示，团队正在调整命名方式。</p>"
     },
     {
-      "title": "Hyperliquid限制与KuCoin交互的钱包访问前端，涉及12月17日前相关地址",
-      "url": "https://www.panewslab.com/zh/articles/01a28f01-5f75-72d4-bb3f-04ef1acb478d",
-      "source": "PANews",
-      "published": "2026-12-19T23:52:41+08:00",
-      "summary": "PANews 12月19日消息，Hyperliquid发布公告称，根据平台使用条款，截至2026年12月17日曾与KuCoin发生资金往来（包括向其转账或接收其资金）的钱包地址，将无法使用其官方前端app.hyperliquid.xyz。此…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月19日消息，Hyperliquid发布公告称，根据平台使用条款，截至2026年12月17日曾与KuCoin发生资金往来（包括向其转账或接收其资金）的钱包地址，将无法使用其官方前端app.hyperliquid.xyz。此次限制与欧盟最新通过的第22轮制裁措施将KuCoin列入制裁名单有关。</p>"
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T22:00:00+08:00",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
+      "image_local": "assets/newsbot/img/cf5d8a56a74168fd.jpg",
+      "content": "<p></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.</p>"
     },
     {
-      "title": "数据：现货比特币ETF年内净流出已达75.5亿美元，总净资产缩水过半",
-      "url": "https://www.panewslab.com/zh/articles/01a28efd-459c-75ca-bf20-56665809ed66",
-      "source": "PANews",
-      "published": "2026-12-19T23:48:12+08:00",
-      "summary": "PANews 12月19日消息，据Cointelegraph引援的数据，2026年迄今现货比特币ETF净流出已达75.5亿美元。12个月中有7个月出现资金净流出，仅11月就流失62亿美元。其总净资产已从2025年底的1132.9亿美元降至目…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月19日消息，据Cointelegraph引援的数据，2026年迄今现货比特币ETF净流出已达75.5亿美元。12个月中有7个月出现资金净流出，仅11月就流失62亿美元。其总净资产已从2025年底的1132.9亿美元降至目前的525.1亿美元，缩水过半。</p>"
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T20:15:00+08:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
+      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
     }
   ]
 }

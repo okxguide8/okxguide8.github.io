@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:06:05.066342+08:00",
+  "degraded": false,
+  "items": [
+    {
+      "title": "David Sacks发帖讽刺Anthropic CEO Dario Amodei，称其为\"神皇\"",
+      "url": "https://www.panewslab.com/zh/articles/01a2942c-4d9c-7010-8ae6-82c4421c5375",
+      "source": "PANews",
+      "published": "2026-12-20T23:57:41+08:00",
+      "summary": "PANews 12月20日消息，David Sacks刚刚在X发帖称，\"起初一无所有，后来有了超级智能。Dario赋予它生命与希望……神皇Dario带我们回家。\" 该帖子用宗教式的语言调侃Anthropic CEO Dario Amodei…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，David Sacks刚刚在X发帖称，\"起初一无所有，后来有了超级智能。Dario赋予它生命与希望……神皇Dario带我们回家。\"</p> <p>该帖子用宗教式的语言调侃Anthropic CEO Dario Amodei。</p>"
+    },
+    {
+      "title": "马斯克：Grok Bot\"用你的数据训练\"实为定位并修复错误",
+      "url": "https://www.panewslab.com/zh/articles/01a29421-2c3f-723d-bfd1-e2e70af2d298",
+      "source": "PANews",
+      "published": "2026-12-20T23:45:31+08:00",
+      "summary": "PANews 12月20日消息，马斯克在 X 发帖称，Grok Bot 所说的\"用你的数据训练\"，实际只是用来找出 Bot 出错时需要修复的地方。马斯克拿特斯拉 FSD 作类比：团队不需要再增加一百万个 AI 处理正确的简单案例，改进 Gr…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，马斯克在 X 发帖称，Grok Bot 所说的\"用你的数据训练\"，实际只是用来找出 Bot 出错时需要修复的地方。马斯克拿特斯拉 FSD 作类比：团队不需要再增加一百万个 AI 处理正确的简单案例，改进 Grok Bot 需要的是它出错或没能完成任务的案例，以便修复漏洞。</p>"
+    },
+    {
+      "title": "美参议院未能推进2027财年国防授权法案，内含预测市场及CBDC限制条款",
+      "url": "https://www.panewslab.com/zh/articles/01a29413-7755-776f-9899-51efc7528f31",
+      "source": "PANews",
+      "published": "2026-12-20T23:30:33+08:00",
+      "summary": "PANews 12月20日消息，据外媒报道，美国参议院今日以56票赞成、42票反对（未达60票门槛）未能推进1.15万亿美元的《2027财年国防授权法案》（NDAA），此前众议院也已否决该法案。此次僵局主要源于民主党要求限制对伊朗的未经授权…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据外媒报道，美国参议院今日以56票赞成、42票反对（未达60票门槛）未能推进1.15万亿美元的《2027财年国防授权法案》（NDAA），此前众议院也已否决该法案。此次僵局主要源于民主党要求限制对伊朗的未经授权军事行动。值得注意的是，该法案包含多项加密相关条款，拟禁止美军及情报人员利用非公开信息交易预测市场（情报人员离职后延续两年），并将CBDC禁令延长至2031年6月。随着民主党将于2027年1月3日接掌国会，相关条款落地或被推迟。</p>"
+    },
+    {
+      "title": "过去24小时全网合约爆仓2.79亿美元，主爆多单",
+      "url": "https://www.panewslab.com/zh/articles/01a29412-f5f6-72ae-a8f9-a45c0476e34c",
+      "source": "PANews",
+      "published": "2026-12-20T23:30:00+08:00",
+      "summary": "PANews 12月20日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.79亿美元，其中多单爆仓1.82亿美元，空单爆仓9648.25万美元。BTC爆仓总金额1.29亿美元，ETH爆仓总金额7826.88万美元…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.79亿美元，其中多单爆仓1.82亿美元，空单爆仓9648.25万美元。BTC爆仓总金额1.29亿美元，ETH爆仓总金额7826.88万美元。最大单笔爆仓单发生在HYPERLIQUID-BTC-USD，价值1625.16万美元。</p>"
+    },
+    {
+      "title": "美参议院确认4名SEC及CFTC委员，两机构恢复两党格局",
+      "url": "https://www.panewslab.com/zh/articles/01a2940e-8268-76ea-8276-a04760fc1f5f",
+      "source": "PANews",
+      "published": "2026-12-20T23:25:08+08:00",
+      "summary": "PANews 12月20日消息，据The Block报道，美国参议院周日确认特朗普提名的4名SEC及CFTC委员人选，为两机构各补1名民主党与1名共和党委员。其中，Kristin Johnson（民主党）与Steven Levine（共和党…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据The Block报道，美国参议院周日确认特朗普提名的4名SEC及CFTC委员人选，为两机构各补1名民主党与1名共和党委员。其中，Kristin Johnson（民主党）与Steven Levine（共和党）出任SEC委员，该机构正推进含“创新豁免”在内的代币化议程；Matthew Rowland（民主党）与Nathan Anonick（共和党）出任CFTC委员，加入此前唯一在任的主席Michael Selig，目前CFTC正与多州争夺预测市场监管权。</p>"
+    },
+    {
+      "title": "Michael Saylor：中本聪时代21,954个公开公钥的地址无一被破解，比特币无需急于引入抗量子密码",
+      "url": "https://www.panewslab.com/zh/articles/01a29402-9eb3-70f3-b998-bdd4baf10f1c",
+      "source": "PANews",
+      "published": "2026-12-20T23:12:09+08:00",
+      "summary": "PANews 12月20日消息，Strategy 创始人 Michael Saylor 发文称，中本聪早期挖矿所得约 110 万枚 BTC（约 500 亿美元）分布在 21,954 个公开公钥中，近 18 年来没有一个被破解。他将这些公钥称…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，Strategy 创始人 Michael Saylor 发文称，中本聪早期挖矿所得约 110 万枚 BTC（约 500 亿美元）分布在 21,954 个公开公钥中，近 18 年来没有一个被破解。他将这些公钥称为“中本聪的盔甲”，认为它们既是悬赏，也是衡量比特币安全的指标和预警信号。Saylor 测算，用 Pollard's rho 算法破解单个密钥约需 2^128 次运算：一座 100MW 数据中心需约 4 千万亿年，动用全人类能源也需约 200 亿年。即便芯片效率逼近 Landauer 热力学极限，仍需约 270 年。他主张抗量子签名应作为可选升级逐步引入，不需要硬分叉，也不应淘汰椭圆曲线密码学，仓促升级反而会带来新的安全风险。</p>"
+    },
+    {
+      "title": "Hyperliquid 巨鲸平仓 4383 万美元 BTC 多单，获利 76.19 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a293fc-243c-76db-af64-2899703503fe",
+      "source": "PANews",
+      "published": "2026-12-20T23:05:04+08:00",
+      "summary": "PANews 12月20日消息，据 Onchain Lens 发帖称，一 Hyperliquid 巨鲸持有 BTC 多单 3 天多后平仓，仓位价值 4383 万美元，获利 76.19 万美元。该地址近 3 笔交易累计盈利 146 万美元，3…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据 Onchain Lens 发帖称，一 Hyperliquid 巨鲸持有 BTC 多单 3 天多后平仓，仓位价值 4383 万美元，获利 76.19 万美元。该地址近 3 笔交易累计盈利 146 万美元，30 天胜率为 100%（3/3），历史总盈利为 142 万美元。</p>"
+    },
+    {
+      "title": "数据：Coldcard被盗五个月后73%被盗BTC仍未转移",
+      "url": "https://www.panewslab.com/zh/articles/01a293f5-0c11-7084-b383-b55c92825490",
+      "source": "PANews",
+      "published": "2026-12-20T22:57:19+08:00",
+      "summary": "PANews 12月20日消息，Galaxy研究主管Alex Thorn在X平台发帖称，截至12月19日区块980858，Coldcard被盗五个月后，1836.79枚被盗BTC中仍有73%（1347.75枚）未转移。该事件波及9218个地…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，Galaxy研究主管Alex Thorn在X平台发帖称，截至12月19日区块980858，Coldcard被盗五个月后，1836.79枚被盗BTC中仍有73%（1347.75枚）未转移。该事件波及9218个地址、估计约1560名受害者，按现价计约8400万美元（案发时约合1.18亿美元），89%在案发前三天被转走。已移动资金中，332.63枚流入CoinJoin，68.99枚跨链，49.36枚转入加密追回信托，37.28枚流向交易所等，11月9日以来仅约3.8枚移动。</p>"
+    },
+    {
+      "title": "法院裁定Ondo创始人母亲合法出任CEO，解除De Bode职务",
+      "url": "https://www.panewslab.com/zh/articles/01a293f3-3dcb-7666-9faf-b30e6a2e48f2",
+      "source": "PANews",
+      "published": "2026-12-20T22:55:21+08:00",
+      "summary": "PANews 12月20日消息，据《华尔街日报》报道，美国特拉华州法院上周五裁定，已故Ondo Finance创始人Nathan Allman的母亲Kathleen Allman此前自行出任公司CEO的做法合法有效，并裁决解除代任CEO I…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，据《华尔街日报》报道，美国特拉华州法院上周五裁定，已故Ondo Finance创始人Nathan Allman的母亲Kathleen Allman此前自行出任公司CEO的做法合法有效，并裁决解除代任CEO Ian De Bode的全部职务，同时认定Chen并非公司董事。不过，依据今年9月生效的一项法庭令，Ian De Bode目前仍暂留代任CEO一职。Ondo方面表示，该裁决是推动公司走出诉讼纠纷的重要一步。欧易行情显示，ONDO现报0.2043 USDT，24小时下跌7.68%。</p>"
+    },
+    {
+      "title": "Google 澄清 Gemini 现行模型阵容：helium、neon、carbon、titanium 分工明确",
+      "url": "https://www.panewslab.com/zh/articles/01a293e7-8d13-76cd-b5ff-07c5f3ab525c",
+      "source": "PANews",
+      "published": "2026-12-20T22:42:35+08:00",
+      "summary": "PANews 12月20日消息，Google DeepMind 员工 Philipp Schmid 发帖称，Gemini 当前模型阵容分为四款：helium 用于日常快速 Agent 任务与聊天；neon 用于编程与复杂任务；carbon…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月20日消息，Google DeepMind 员工 Philipp Schmid 发帖称，Gemini 当前模型阵容分为四款：helium 用于日常快速 Agent 任务与聊天；neon 用于编程与复杂任务；carbon 用于最深度的长周期调试；titanium 面向前沿网络安全场景，通过 Fairwind 提供。helium 已去掉名称中的“4”。hydrogen 与 argon 已属上一代模型，建议用 helium 替代 hydrogen，用 carbon 或 neon 替代 argon。Schmid 表示，团队正在调整命名方式。</p>"
+    },
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T22:00:00+08:00",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
+      "image_local": "assets/newsbot/img/cf5d8a56a74168fd.jpg",
+      "content": "<p></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.</p>"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-20T20:15:00+08:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
+      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
+    }
+  ]
+}
