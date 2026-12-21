@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:59:46.103950+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:58:06.322740+08:00",
   "items": [
     {
-      "title": "Pump.fun联创Alon：回滚Callout Rewards实验性算法调整，恢复此前版本",
-      "url": "https://www.panewslab.com/zh/articles/01a296d8-40f7-77df-85b9-8df6851979aa",
-      "source": "PANews",
-      "published": "2026-12-21T12:24:44+08:00",
-      "summary": "PANews 12月21日消息，Pump.fun联合创始人Alon在X平台发文称，几天前公布的Callout Rewards（喊单奖励）算法实验性调整已于今日回滚，恢复此前版本。此前版本主要根据喊单带来的交易量，以及跟随者在喊单后1小时、4…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，Pump.fun联合创始人Alon在X平台发文称，几天前公布的Callout Rewards（喊单奖励）算法实验性调整已于今日回滚，恢复此前版本。此前版本主要根据喊单带来的交易量，以及跟随者在喊单后1小时、4小时、24小时和48小时内的最大潜在盈利来评估喊单者的表现。</p> <p>Alon表示，实验性算法的最大变化是按喊单者持有自身仓位的时长，以及跟随者在该时段内的盈亏来评估表现，喊单者一旦全部卖出仓位，就不再获得归因和奖励。但他指出，这会让喊单者倾向于在第一个有利时机全部卖出，以锁定正向的跟随者盈亏，而不是承担更长期持有的风险，从而鼓励更快止盈和更短的持仓时间。他还称，数据尚未显示止盈行为增多，但已有许多喊单者减少喊单，以免对所持代币产生负面影响。</p> <p>Alon称，实验背后的目标并未改变，即奖励真正让跟随者赚钱的喊单，并逐步摆脱较为随意、更容易被操纵的固定1小时和4小时统计节点。团队将继续朝着这些目标迭代，推出对喊单者更简单易懂的方案。</p>"
-    },
-    {
-      "title": "Aptos治理投票通过后量子签名提案AIP-137，执行后将在主网生效",
-      "url": "https://www.panewslab.com/zh/articles/01a296d5-7b9a-70aa-a617-2b378d3e6017",
-      "source": "PANews",
-      "published": "2026-12-21T12:21:42+08:00",
-      "summary": "PANews 12月21日消息，Aptos在X平台发帖称，治理投票已通过启用AIP-137提案，后量子签名将在提案执行后于主网生效。Aptos Labs补充表示，提案执行后，主网账户可通过单笔交易自愿切换至基于哈希的NIST标准（FIPS…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，Aptos在X平台发帖称，治理投票已通过启用AIP-137提案，后量子签名将在提案执行后于主网生效。Aptos Labs补充表示，提案执行后，主网账户可通过单笔交易自愿切换至基于哈希的NIST标准（FIPS 205）后量子签名方案SLH-DSA-SHA2-128s，原有账户地址和余额保持不变。</p>"
-    },
-    {
-      "title": "KuCoin因欧盟制裁取消全员2026年终奖，高管降薪30%",
-      "url": "https://www.panewslab.com/zh/articles/01a296d4-9cbf-76a8-87b2-52c8ca184df2",
-      "source": "PANews",
-      "published": "2026-12-21T12:20:45+08:00",
-      "summary": "PANews 12月21日消息，据吴说报道，KuCoin于12月21日发布内部信称，由于欧盟对俄制裁涉及KuCoin导致公司经营环境发生变化，决定取消全体员工2026年度年终奖金，并取消2026年评优活动，同时将全体高管薪酬下调30%，暂停…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，据吴说报道，KuCoin于12月21日发布内部信称，由于欧盟对俄制裁涉及KuCoin导致公司经营环境发生变化，决定取消全体员工2026年度年终奖金，并取消2026年评优活动，同时将全体高管薪酬下调30%，暂停所有非必要差旅安排并暂缓团建等福利支出。内部信称，目前公司面临阶段性困难，呼吁员工共同度过这一时期。</p>"
-    },
-    {
-      "title": "付鹏：2027年年中是AI盈利“死线”，若美国三季度经济放缓全球将进入“比烂游戏”",
-      "url": "https://www.panewslab.com/zh/articles/01a296c5-dd7e-7305-ae9d-eb200ec906a1",
-      "source": "PANews",
-      "published": "2026-12-21T12:04:39+08:00",
-      "summary": "PANews 12月21日消息，据华尔街见闻报道，经济学家付鹏12月19日在Alpha峰会上表示，资本市场对AI应用层的耐心最多维持到2027年年中。届时若仍无可持续盈利的商业模式，市场将视AI为泡沫，上游资本开支预算将被削减。他指出，20…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，据华尔街见闻报道，经济学家付鹏12月19日在Alpha峰会上表示，资本市场对AI应用层的耐心最多维持到2027年年中。届时若仍无可持续盈利的商业模式，市场将视AI为泡沫，上游资本开支预算将被削减。他指出，2026年二季度互联网大厂自由现金流转负，转向举债和发股融资，AI投资由此进入追问ROI的下半场。他预计流动性收紧将持续至2027年二、三季度，2027年最优情景是“高增长、高通胀、高利率”叠加AI应用落地。他警告，若2027年三季度美国经济放缓，全球将进入“比烂游戏”。</p>"
-    },
-    {
-      "title": "马斯克：X 主信息流中移除互动数据是值得的",
-      "url": "https://www.panewslab.com/zh/articles/01a296bf-ba23-769c-aa7d-0dee8b588c3f",
-      "source": "PANews",
-      "published": "2026-12-21T11:57:57+08:00",
-      "summary": "PANews 12月21日消息，马斯克在 X 发帖称，X 主信息流中的浏览量已被隐藏，点进帖子后仍可查看。他表示，X 之后还将从主信息流中移除全部互动数据，并认为减少“像素噪音”是值得的。此前，Bill Ackman 发帖询问 X 为何不再…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，马斯克在 X 发帖称，X 主信息流中的浏览量已被隐藏，点进帖子后仍可查看。他表示，X 之后还将从主信息流中移除全部互动数据，并认为减少“像素噪音”是值得的。此前，Bill Ackman 发帖询问 X 为何不再在回复、转发和点赞数旁显示浏览量。</p>"
-    },
-    {
-      "title": "安全机构：TAC Bridge被盗系单投票者共识批准消息所致",
-      "url": "https://www.panewslab.com/zh/articles/01a296be-057b-7744-a63f-e61c4d55fad6",
-      "source": "PANews",
-      "published": "2026-12-21T11:56:05+08:00",
-      "summary": "PANews 12月21日消息，区块链安全机构CertiK在X平台发帖称，TAC Bridge跨链遭攻击并损失约490万美元，系单一投票者共识批准消息并向攻击者记账所致。目前698枚ETH（约合105万美元）已归集至0x1c1c883c4B…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，区块链安全机构CertiK在X平台发帖称，TAC Bridge跨链遭攻击并损失约490万美元，系单一投票者共识批准消息并向攻击者记账所致。目前698枚ETH（约合105万美元）已归集至0x1c1c883c4B8db5C9a7DAf6EDfbbf2444351e2989。</p>"
-    },
-    {
-      "title": "Bithumb因网络升级将于明日19:00暂停VERONA充提",
-      "url": "https://www.panewslab.com/zh/articles/01a296bd-2d90-7173-860d-db55c48a80ca",
-      "source": "PANews",
-      "published": "2026-12-21T11:55:10+08:00",
-      "summary": "PANews 12月21日消息，据官方公告，韩国加密交易所Bithumb因支持Verona网络升级，将于北京时间12月22日19:00起暂停VERONA充值和提现，待网络稳定后恢复。此次网络升级预计于12月23日02:00进行。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，据官方公告，韩国加密交易所Bithumb因支持Verona网络升级，将于北京时间12月22日19:00起暂停VERONA充值和提现，待网络稳定后恢复。此次网络升级预计于12月23日02:00进行。</p>"
-    },
-    {
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-21T11:52:03+08:00",
-      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds volun…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg",
-      "image_local": "assets/newsbot/img/9e92965c9a91daaa.jpg",
-      "content": "<p></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>"
+      "published": "2026-12-22T04:38:35+08:00",
+      "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corpora…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
+      "image_local": "",
+      "content": "<p></p><p>The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.</p>"
     },
     {
-      "title": "数据：GRVT现货约24分钟内一度下跌逾10%",
-      "url": "https://www.panewslab.com/zh/articles/01a296a7-d464-738c-ab88-45d4e4b703ad",
-      "source": "PANews",
-      "published": "2026-12-21T11:31:51+08:00",
-      "summary": "PANews 12月21日消息，据OKX现货行情，GRVT/USDT从11:04的分钟收盘价0.13236 USDT跌至11:28的低点0.11837 USDT，约24分钟内一度下跌10.57%。11:30分钟收盘报0.11972 USDT…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，据OKX现货行情，GRVT/USDT从11:04的分钟收盘价0.13236 USDT跌至11:28的低点0.11837 USDT，约24分钟内一度下跌10.57%。11:30分钟收盘报0.11972 USDT。</p>"
-    },
-    {
-      "title": "XRP 现货 ETF 上周净流出 499.79 万美元，灰度 GXRP 为唯一流出",
-      "url": "https://www.panewslab.com/zh/articles/01a29698-e00c-7571-b3bf-08da5044002a",
-      "source": "PANews",
-      "published": "2026-12-21T11:15:30+08:00",
-      "summary": "PANews 12月21日消息，据 SoSoValue 数据，12月14日至12月18日，XRP 现货 ETF 净流出 499.79 万美元，全部来自灰度 XRP 信托 GXRP，其历史总净流入为 1.25 亿美元。目前，XRP 现货 ET…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，据 SoSoValue 数据，12月14日至12月18日，XRP 现货 ETF 净流出 499.79 万美元，全部来自灰度 XRP 信托 GXRP，其历史总净流入为 1.25 亿美元。目前，XRP 现货 ETF 总资产净值为 8.27 亿美元，占 XRP 总市值的 1.69%，历史累计净流入为 17.50 亿美元。</p>"
-    },
-    {
-      "title": "CFTC主席重申预测市场归属联邦监管，警告50州各自立法将导致市场碎片化",
-      "url": "https://www.panewslab.com/zh/articles/01a29696-bf34-756b-a44d-55d8cea0f3cc",
-      "source": "PANews",
-      "published": "2026-12-21T11:13:11+08:00",
-      "summary": "PANews 12月21日消息，美国CFTC主席Mike Selig重申，预测市场受联邦专属监管管辖，并警告若由50个州各自制定规则，将导致市场结构与流动性碎片化。 此前CFTC于12月4日批准Rule 40.11修订案以确立事件合约联邦审…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，美国CFTC主席Mike Selig重申，预测市场受联邦专属监管管辖，并警告若由50个州各自制定规则，将导致市场结构与流动性碎片化。</p> <p>此前CFTC于12月4日批准Rule 40.11修订案以确立事件合约联邦审查框架（原定2027年2月8日生效），但随后遭纽约、俄亥俄等24个州总检察长联合起诉，各方围绕“联邦衍生品监管与州博彩法孰先”展开激烈博弈。</p>"
-    },
-    {
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-21T09:32:03+08:00",
-      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg",
-      "image_local": "assets/newsbot/img/18918c6c3a873bd7.jpg",
-      "content": "<p></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>"
+      "published": "2026-12-22T03:25:26+08:00",
+      "summary": "lady balancing on a spikey mountain",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg",
+      "image_local": "assets/newsbot/img/68c41e8d6171c816.jpg",
+      "content": "lady balancing on a spikey mountain"
+    },
+    {
+      "title": "DOJ关闭与PO Wealth Sharing及Vantapeak相关48个域名",
+      "url": "https://www.panewslab.com/zh/articles/01a29a08-7b2e-76f1-9224-24dd56f01a40",
+      "source": "PANews",
+      "published": "2026-12-22T03:16:10+08:00",
+      "summary": "PANews 12月22日消息，据The Block报道，美国司法部负责打击海外诈骗园区的部门表示，已关闭PO Wealth Sharing与Vantapeak使用的48个网络域名，作为一项更大规模涉嫌欺诈计划的一部分。检方周一称，该骗局涉…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据The Block报道，美国司法部负责打击海外诈骗园区的部门表示，已关闭PO Wealth Sharing与Vantapeak使用的48个网络域名，作为一项更大规模涉嫌欺诈计划的一部分。检方周一称，该骗局涉嫌以加密货币交易盈利为诱饵诱骗美国人投资，实际运作方式类似金字塔式庞氏骗局。</p>"
+    },
+    {
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-22T02:26:41+08:00",
+      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png",
+      "image_local": "assets/newsbot/img/26e303e193ba3768.jpg",
+      "content": "<p></p><p>Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.</p>"
+    },
+    {
+      "title": "Circle：JCB等将在松屋银座测试Arc上USDC",
+      "url": "https://www.panewslab.com/zh/articles/01a299c4-0b7f-7634-921f-c7b8c0a51dce",
+      "source": "PANews",
+      "published": "2026-12-22T02:01:29+08:00",
+      "summary": "PANews 12月22日消息，Circle在X平台发文称，JCB、Digital Garage、Canal Payment Service与Matsuya在松屋银座部分销售楼层启动概念验证，在结账场景测试基于Arc、Base和Polygo…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，Circle在X平台发文称，JCB、Digital Garage、Canal Payment Service与Matsuya在松屋银座部分销售楼层启动概念验证，在结账场景测试基于Arc、Base和Polygon的USDC。</p>"
+    },
+    {
+      "title": "Tom Lee：Bitmine已结束持续76周的ETH买入，未实现账面亏损110亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a299bc-e265-7221-bca7-ed6aad7c3270",
+      "source": "PANews",
+      "published": "2026-12-22T01:51:06+08:00",
+      "summary": "PANews 12月22日消息，据CoinDesk报道，Bitmine董事长Tom Lee确认，该公司持续76周的以太坊买入行动已经结束。Lee表示，公司因此产生约110亿美元的未实现（账面）亏损。 此前截至12月14日，Bitmine持有…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据CoinDesk报道，Bitmine董事长Tom Lee确认，该公司持续76周的以太坊买入行动已经结束。Lee表示，公司因此产生约110亿美元的未实现（账面）亏损。</p> <p>此前截至12月14日，Bitmine持有约610.94万枚ETH，约占以太坊总供应量的4.99%，并称其加密资产与现金合计约95亿美元。</p>"
+    },
+    {
+      "title": "Stripe子公司Bridge获OCC批准设立联邦特许国民信托银行",
+      "url": "https://www.panewslab.com/zh/articles/01a299bb-b215-7738-95ce-480b57c1b3fe",
+      "source": "PANews",
+      "published": "2026-12-22T01:50:27+08:00",
+      "summary": "PANews 12月22日消息，据Crypto Briefing报道，Stripe子公司Bridge已获得美国货币监理署（OCC）的最终批准，可设立一家联邦特许国民信托银行。该特许状授权Bridge发行美元支持的稳定币，提供托管钱包，并促进…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据Crypto Briefing报道，Stripe子公司Bridge已获得美国货币监理署（OCC）的最终批准，可设立一家联邦特许国民信托银行。该特许状授权Bridge发行美元支持的稳定币，提供托管钱包，并促进法币与稳定币之间的兑换。Bridge是一家提供稳定币支付基础设施的金融科技公司。</p>"
+    },
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-22T01:42:56+08:00",
+      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg",
+      "image_local": "assets/newsbot/img/dcbd6fda2242ae62.jpg",
+      "content": "<p></p><p>Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.</p>"
+    },
+    {
+      "title": "The Block：Arch Network以3500万美元收购Velox",
+      "url": "https://www.panewslab.com/zh/articles/01a29992-05cd-72c9-b88b-cc8fce735278",
+      "source": "PANews",
+      "published": "2026-12-22T01:06:48+08:00",
+      "summary": "PANews 12月22日消息，据The Block报道，比特币原生应用平台Arch Network已收购加密量化交易公司Velox，交易金额为3500万美元。该交易对Arch Network的估值达到2亿美元。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据The Block报道，比特币原生应用平台Arch Network已收购加密量化交易公司Velox，交易金额为3500万美元。该交易对Arch Network的估值达到2亿美元。</p>"
+    },
+    {
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-22T00:48:15+08:00",
+      "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strength…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png",
+      "image_local": "assets/newsbot/img/27ccb3a0b2a91a31.jpg",
+      "content": "<p></p><p>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.</p>"
+    },
+    {
+      "title": "Aptos主网上线SLH-DSA后量子签名，账户可自愿启用",
+      "url": "https://www.panewslab.com/zh/articles/01a29957-755a-713d-aa9b-a611b167d1c7",
+      "source": "PANews",
+      "published": "2026-12-22T00:02:49+08:00",
+      "summary": "PANews12月22日消息，Aptos在X平台发文称，Aptos主网已上线后量子签名；通过AIP-137，Aptos账户现可自愿选择启用SLH-DSA这一经NIST标准化的基于哈希的签名方案。Aptos表示，账户地址与资产保持不变，现有签…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews12月22日消息，Aptos在X平台发文称，Aptos主网已上线后量子签名；通过AIP-137，Aptos账户现可自愿选择启用SLH-DSA这一经NIST标准化的基于哈希的签名方案。Aptos表示，账户地址与资产保持不变，现有签名方案继续有效。</p> <p>此前Aptos治理页面显示，AIP-137提案已获全票通过，将启用SLH-DSA-SHA2-128s签名机制，为Aptos账户提供抗量子签名认证能力。该提案获得309913791.82枚APT支持，反对票为零，达到3亿枚APT的最低通过门槛。</p>"
+    },
+    {
+      "title": "Sei通过SIP-5抗量子升级提案，将采用NIST标准ML-DSA-44签名",
+      "url": "https://www.panewslab.com/zh/articles/01a29941-a589-7253-a185-85a9f3cbbf0d",
+      "source": "PANews",
+      "published": "2026-12-21T23:39:05+08:00",
+      "summary": "PANews 12月21日消息，Sei在X平台发文表示，其抗量子安全升级正式推进。Sei已通过链上治理提案SIP-5，将在验证者和EVM账户中采用美国国家标准与技术研究院（NIST）标准化的ML-DSA-44签名方案，以应对未来量子计算带来…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月21日消息，Sei在X平台发文表示，其抗量子安全升级正式推进。Sei已通过链上治理提案SIP-5，将在验证者和EVM账户中采用美国国家标准与技术研究院（NIST）标准化的ML-DSA-44签名方案，以应对未来量子计算带来的潜在安全威胁。此次升级将保留用户现有地址，无需更换地址。</p>"
     }
   ]
 }
