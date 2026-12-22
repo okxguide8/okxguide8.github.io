@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:18:43.194707+08:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:02:20.172461+08:00",
   "items": [
     {
-      "title": "Bancor LM遭闪电贷攻击，损失约1.4万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a29c5d-42e5-7408-ac67-908377a79fdd",
+      "title": "BTC跌破45000美元，日内下跌 1.26%",
+      "url": "https://www.panewslab.com/zh/articles/01a29ecb-6d43-730e-9f2d-0754fabc5566",
       "source": "PANews",
-      "published": "2026-12-22T14:08:07+08:00",
-      "summary": "PANews 12月22日消息，据SlowMist监测，Bancor LM（FND）遭攻击，损失约13,977美元。攻击者通过Morpho闪电贷借入19,794.56枚WETH，操纵Uniswap V2交易对的即时储备价格，导致占比达99…",
+      "published": "2026-12-23T01:27:41+08:00",
+      "summary": "PANews 12月23日消息，欧易OKX行情显示，BTC刚刚跌破45000美元，现报44991.50美元/枚，日内下跌 1.26%。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据SlowMist监测，Bancor LM（FND）遭攻击，损失约13,977美元。攻击者通过Morpho闪电贷借入19,794.56枚WETH，操纵Uniswap V2交易对的即时储备价格，导致占比达99.99%的代币估值大幅下跌，随后仅存入0.002枚ETH便获得大量份额，并提取合约约80%的资产。</p> <p>SlowMist指出，漏洞源于FND合约的deposit()函数通过1inch获取即时预期兑换价格计算份额，未设置时间加权平均价格（TWAP）、价格偏差或数据时效性检查，且异常处理机制可能将错误返回值设为0。</p>"
+      "content": "<p>PANews 12月23日消息，欧易OKX行情显示，BTC刚刚跌破45000美元，现报44991.50美元/枚，日内下跌 1.26%。</p>"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-22T14:00:00+08:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
-      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
+      "published": "2026-12-23T01:15:35+08:00",
+      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg",
+      "image_local": "assets/newsbot/img/0e8ff8d935e45ac9.jpg",
+      "content": "<p></p><p>Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.</p>"
     },
     {
-      "title": "Eclipse基金会决定关停Eclipse主网，2027年3月31日停止处理交易",
-      "url": "https://www.panewslab.com/zh/articles/01a29c53-3c0d-741a-ba6a-6c2731b90595",
+      "title": "Lavarage公布赔偿方案：受影响质押者可全额提回被盗前余额",
+      "url": "https://www.panewslab.com/zh/articles/01a29e79-50ec-7243-985f-191ab78c410a",
       "source": "PANews",
-      "published": "2026-12-22T13:57:10+08:00",
-      "summary": "PANews 12月22日消息，以太坊L2网络Eclipse发文称，Eclipse基金会决定逐步关停Eclipse主网，且不再计划对该网络进行后续开发，用户需尽快将资金迁出。时间安排为：北京时间1月15日20时关闭充值，2月15日20时为通…",
+      "published": "2026-12-22T23:58:00+08:00",
+      "summary": "PANews 12月22日消息，Solana生态DeFi协议Lavarage在X平台公布12月14日被盗事件的恢复方案，称借贷池重新开放后，SOL和USDC借贷池中所有受影响的外部质押者均可照常解除质押并全额（100.00%）提回12月14…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，以太坊L2网络Eclipse发文称，Eclipse基金会决定逐步关停Eclipse主网，且不再计划对该网络进行后续开发，用户需尽快将资金迁出。时间安排为：北京时间1月15日20时关闭充值，2月15日20时为通过Eclipse跨链桥发起ETH提现的最后一天，2月28日20时为通过该桥领取提现的最后一天，3月31日20时主网停止处理交易，此后留在Eclipse上的资产将无法再通过L2提取。</p> <p>Eclipse跨链桥最低提现0.002枚ETH，并有24小时等待期；余额较小的用户可使用桥应用中由Relay支持的即时提现选项。用户需在操作完成前预留足够的ETH支付Eclipse上的手续费，在以太坊上领取提现同样需要ETH。Eclipse Labs将继续运营并开发其他项目。</p>"
+      "content": "<p>PANews 12月22日消息，Solana生态DeFi协议Lavarage在X平台公布12月14日被盗事件的恢复方案，称借贷池重新开放后，SOL和USDC借贷池中所有受影响的外部质押者均可照常解除质押并全额（100.00%）提回12月14日被盗前的原有余额，队列中的待处理提款也将另行全额申领，无需承担折价或等待被盗资产追回。为保障外部用户优先全额退出，Lavarage团队及同意配合的密切合作伙伴已推迟提取自有池内余额。官方同时提醒不存在恢复代币、空投或申领入口，谨防钓鱼诈骗。</p>"
     },
     {
-      "title": "Zodial宣布将于12月31日前逐步关闭，暂停恢复存款及借贷业务",
-      "url": "https://www.panewslab.com/zh/articles/01a29c3a-77e7-71ab-8517-5b03e10fa06d",
+      "title": "Galaxy Digital拟就1亿美元BitGo案裁决提起上诉",
+      "url": "https://www.panewslab.com/zh/articles/01a29e78-ec86-7702-91f1-cb1d4eca47b2",
       "source": "PANews",
-      "published": "2026-12-22T13:30:07+08:00",
-      "summary": "PANews 12月22日消息，DeFi平台Zodial宣布，受12月19日安全事件影响，将于12月31日前逐步结束运营，存款及借贷业务不会恢复。目前应用处于仅允许减少风险敞口的模式，相关事件涉及的代码路径已被阻断，借款人仍可偿还贷款，利息…",
+      "published": "2026-12-22T23:57:34+08:00",
+      "summary": "PANews 12月22日消息，据Cointelegraph报道，Galaxy Digital在向美国证券交易委员会（SEC）提交的Form 8-K文件中披露，其不同意特拉华州衡平法院于12月21日作出的判令其向BitGo支付1亿美元赔偿金…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，DeFi平台Zodial宣布，受12月19日安全事件影响，将于12月31日前逐步结束运营，存款及借贷业务不会恢复。目前应用处于仅允许减少风险敞口的模式，相关事件涉及的代码路径已被阻断，借款人仍可偿还贷款，利息计算及清算机制继续运行。</p> <p>Zodial表示，用户可在账户状态、流动性及账目核对条件允许的情况下提取资金，部分仓位目前尚无法退出，团队正在核对相关仓位并弥补外部资金缺口。事后分析报告预计下周发布，12月31日后如有需要将继续处理未解决的索赔，目前尚未开放索赔入口。</p>"
+      "content": "<p>PANews 12月22日消息，据Cointelegraph报道，Galaxy Digital在向美国证券交易委员会（SEC）提交的Form 8-K文件中披露，其不同意特拉华州衡平法院于12月21日作出的判令其向BitGo支付1亿美元赔偿金及利息的裁决，并计划在法院作出最终判决后提起上诉。此前，特拉华州衡平法院裁定Galaxy Digital于2022年8月单方面终止与BitGo的12亿美元并购协议构成违约。</p>"
     },
     {
-      "title": "具身大脑公司中科第五纪连续完成A3及Pre-B轮融资，跻身独角兽行列",
-      "url": "https://www.panewslab.com/zh/articles/01a29c24-b538-7092-b167-8b2ce275fd7b",
+      "title": "Jupiter发起ASR投票，季度奖励拟减半至2500万枚JUP",
+      "url": "https://www.panewslab.com/zh/articles/01a29e78-131c-74f5-93df-ad57bbbaac9f",
       "source": "PANews",
-      "published": "2026-12-22T13:06:21+08:00",
-      "summary": "PANews 12月22日消息，据投资界报道，具身大脑公司中科第五纪已连续完成A3及Pre-B轮融资。其中A3轮由景祥资本、中平资本、柳州星曜启航基金、优必选、某产业方联合投资，老股东卓源亚洲超额加注；Pre-B轮由中金资本、优必选联合领投…",
+      "published": "2026-12-22T23:56:39+08:00",
+      "summary": "PANews 12月22日消息，JupiterDAO在X平台发文称，已开启将活跃质押奖励（ASR）延续至2027年底或终止该计划的治理投票，为期5天。目前ASR资金仅覆盖至2026年第四季度末，提案拟动用已流通的DAO热钱包资金（合计1亿枚…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据投资界报道，具身大脑公司中科第五纪已连续完成A3及Pre-B轮融资。其中A3轮由景祥资本、中平资本、柳州星曜启航基金、优必选、某产业方联合投资，老股东卓源亚洲超额加注；Pre-B轮由中金资本、优必选联合领投，普罗资本跟投。至此，中科第五纪正式迈入独角兽行列。</p> <p>中科第五纪成立于2024年底，由中国科学院自动化研究所博士刘年丰带队，至今已完成11轮融资。公司自主研发FAM系列具身操作大模型，FAM 2.0引入“动作光流”技术，实现跨本体数据复用与迁移。目前，中科第五纪已进入工业物流、柔性制造、能源巡操等领域，并与中石化、零跑、西门子能源等企业开展合作，获得多家海外头部企业合计数亿元订单。其轮式人形机器人“纪灵”已通过欧盟工业级CE认证与安全评估。</p>"
+      "content": "<p>PANews 12月22日消息，JupiterDAO在X平台发文称，已开启将活跃质押奖励（ASR）延续至2027年底或终止该计划的治理投票，为期5天。目前ASR资金仅覆盖至2026年第四季度末，提案拟动用已流通的DAO热钱包资金（合计1亿枚JUP）提供支持，并将季度奖励减半至2500万枚JUP，以维持供应纪律并消除压制币价的基差交易。另据SolanaFloor披露，减半后质押收益率将从约18.00%降至约8.80%；Litterbox投票将于2027年第一季度启动。</p>"
     },
     {
-      "title": "以太坊现货 ETF 昨日总净流入 2661.57 万美元，持续 3 日净流入",
-      "url": "https://www.panewslab.com/zh/articles/01a29c24-0158-73ff-b6d9-18e6e7dcc89a",
+      "title": "Formation与DigiFT拟将SBI日本高股息股票基金代币引入Solana DeFi",
+      "url": "https://www.panewslab.com/zh/articles/01a29e66-c633-7226-a7d8-15470f7be6af",
       "source": "PANews",
-      "published": "2026-12-22T13:05:35+08:00",
-      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）以太坊现货 ETF 总净流入 2661.57 万美元。 昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "published": "2026-12-22T23:37:45+08:00",
+      "summary": "PANews 12月22日消息，据官方公告，Formation与DigiFT计划推出以SBI日本高股息股票策略代币JX为基础的封装代币fJX，设计为由JX提供1:1支持，预计成为Formation应用于2027年第一季度上线时的首批市场之一…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）以太坊现货 ETF 总净流入 2661.57 万美元。<br>\n昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流入为 1461.72 万美元，目前 ETHA 历史总净流入达 108.15 亿美元。<br>\n其次为灰度（Grayscale）以太坊迷你信托 ETF ETH，单日净流入为 616.82 万美元，目前 ETH 历史总净流入达 18.15 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 73.81 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.1%，历史累计净流入已达 106.11 亿美元。</p>"
+      "content": "<p>PANews 12月22日消息，据官方公告，Formation与DigiFT计划推出以SBI日本高股息股票策略代币JX为基础的封装代币fJX，设计为由JX提供1:1支持，预计成为Formation应用于2027年第一季度上线时的首批市场之一。JX由DigiFT在Solana发行，对应SBI资产管理公司管理的日本高股息股票基金策略，目前已通过DigiFT提供。fJX计划支持合格用户在Solana上进行交易、提供流动性及用作抵押品，具体开放范围受地区及资格限制。fJX与JX为不同代币，并非由DigiFT或SBI全球资产管理公司发行或担保。</p>"
     },
     {
-      "title": "比特币现货 ETF 昨日总净流出 2.17 亿美元，灰度 BTC 净流入 868.45 万美元居首",
-      "url": "https://www.panewslab.com/zh/articles/01a29c23-fbc5-72c0-bd9e-dcf11d19c3fb",
+      "title": "Vitalik：隐私账户抽象可隐藏账户策略，监护人无法看到用户资产",
+      "url": "https://www.panewslab.com/zh/articles/01a29e65-d1eb-733a-9887-55aefe3dcac3",
       "source": "PANews",
-      "published": "2026-12-22T13:05:33+08:00",
-      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）比特币现货 ETF 总净流出 2.17 亿美元。 昨日单日净流入最多的比特币现货 ETF 为灰度 (Grayscale) 比特币迷你信托 E…",
+      "published": "2026-12-22T23:36:42+08:00",
+      "summary": "PANews 12月22日消息，Vitalik Buterin 在 X 发帖补充隐私账户抽象（private AA）的更多优势：可以完全隐藏账户策略，包括账户是单签还是多签、哪些签名者处于活跃状态，以及采用 leanSPHINCS 还是基于…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）比特币现货 ETF 总净流出 2.17 亿美元。<br>\n昨日单日净流入最多的比特币现货 ETF 为灰度 (Grayscale) 比特币迷你信托 ETF BTC，单日净流入为 868.45 万美元，目前 BTC 历史总净流入达 28.59 亿美元。<br>\n其次为 Bitwise ETF BITB，单日净流入为 96.84 万美元，目前 BITB 历史总净流入达 18.27 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流出为 1.02 亿美元，目前 IBIT 历史总净流入达 594.55 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 511.91 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.69%，历史累计净流入已达 488.53 亿美元。</p>"
+      "content": "<p>PANews 12月22日消息，Vitalik Buterin 在 X 发帖补充隐私账户抽象（private AA）的更多优势：可以完全隐藏账户策略，包括账户是单签还是多签、哪些签名者处于活跃状态，以及采用 leanSPHINCS 还是基于格的签名方案等；支持社交恢复，且监护人无法看到用户资产；无论策略多复杂，Gas 成本都极低，使用 leanPCS 时约 2 万至 4 万，未来使用 leanSTARK 时可能降至约 5000；此外，同一密钥还有机会控制参与其中的 L2 上的账户和票据。</p> <p>Vitalik 表示，该方案能同时实现强隐私、安全与良好的用户体验，且只是对 EIP-8141 和 EIP-8288 的自然附加，体现了这两项提案的通用性；技术上只需对 recent roots 做小幅调整，将状态根存入缓冲区，以适配 EIP-8141 的内存池。</p> <p>Vitalik 今晚早些时候表示，<a href=\"https://www.panewslab.com/zh/articles/01a29e32-07d5-77ed-afc5-e8f7b08511f8\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">EIP-8288 落地后以太坊将支持隐私账户抽象</a>。</p>"
     },
     {
-      "title": "燃元科技完成两轮超3亿元融资，天使轮由蚂蚁集团领投",
-      "url": "https://www.panewslab.com/zh/articles/01a29c21-0d55-7187-8989-3f59c5a857c4",
+      "title": "过去24小时全网合约爆仓2.65亿美元，主爆多单",
+      "url": "https://www.panewslab.com/zh/articles/01a29e5f-aed0-7551-ba7e-85713008c6bd",
       "source": "PANews",
-      "published": "2026-12-22T13:02:21+08:00",
-      "summary": "PANews 12月22日消息，据蚂蚁战投消息，今年11月底，燃元科技完成超3亿元早期融资，种子轮由君联资本参与孵化并领投，君川资本、银杏谷资本、泽然资本、瑞博宇颢等机构跟投；天使轮由蚂蚁集团领投，广发瑞晨、华映资本、方广资本、三七互娱、爱…",
+      "published": "2026-12-22T23:30:00+08:00",
+      "summary": "PANews 12月22日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.65亿美元，其中多单爆仓1.72亿美元，空单爆仓9273.56万美元。BTC爆仓总金额8372.60万美元，ETH爆仓总金额6463.38万…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据蚂蚁战投消息，今年11月底，燃元科技完成超3亿元早期融资，种子轮由君联资本参与孵化并领投，君川资本、银杏谷资本、泽然资本、瑞博宇颢等机构跟投；天使轮由蚂蚁集团领投，广发瑞晨、华映资本、方广资本、三七互娱、爱朋医疗、金达源海瑞等财务及产业机构跟投及君联资本等老股东持续加注。资金将主要用于人本交互基座模型、人本数据引擎的研发及规模化训练。</p>"
+      "content": "<p>PANews 12月22日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.65亿美元，其中多单爆仓1.72亿美元，空单爆仓9273.56万美元。BTC爆仓总金额8372.60万美元，ETH爆仓总金额6463.38万美元。最大单笔爆仓单发生在HYPERLIQUID-BTC-USD，价值232.68万美元。</p>"
     },
     {
-      "title": "DeFi协议Notional宣布结束七年运营，应用将于2027年3月1日关闭",
-      "url": "https://www.panewslab.com/zh/articles/01a29c1e-6bf0-7143-946b-463c2c8b5274",
+      "title": "Kraken上线实物原油代币WTIC现货交易",
+      "url": "https://www.panewslab.com/zh/articles/01a29e5c-2770-73dc-b8bd-b07f56690047",
       "source": "PANews",
-      "published": "2026-12-22T12:59:29+08:00",
-      "summary": "PANews 12月22日消息，固定利率借贷协议Notional Finance宣布结束七年运营，其应用服务及团队支持将于2027年3月1日终止。届时，NOTE质押用户仍可通过Etherscan上的质押合约直接赎回代币；Notional V…",
+      "published": "2026-12-22T23:26:09+08:00",
+      "summary": "PANews 12月22日消息，Kraken旗下上币账号Kraken Listings在X平台发帖称，原油代币WTIC现已正式上线Kraken现货市场。WTIC由Energy Substantiation发行，每枚代币代表1桶西德克萨斯中质…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，固定利率借贷协议Notional Finance宣布结束七年运营，其应用服务及团队支持将于2027年3月1日终止。届时，NOTE质押用户仍可通过Etherscan上的质押合约直接赎回代币；Notional V1遗留余额也已开放通过旧合约申领。</p> <p>Notional联合创始人兼CEO Teddy Woodward表示，团队经过多轮产品迭代，仍未能获得足够用户以维持业务。Notional历史峰值总锁仓价值（TVL）曾超过9.5亿美元，但截至报道发布时，其产品TVL已降至约640美元。</p> <p>此前2021年消息，<a href=\"https://www.panewslab.com/zh/articles/P738995\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">固定利率借贷协议Notional 完成1000万美元A轮融资，Pantera 领投</a>。</p>"
+      "content": "<p>PANews 12月22日消息，Kraken旗下上币账号Kraken Listings在X平台发帖称，原油代币WTIC现已正式上线Kraken现货市场。WTIC由Energy Substantiation发行，每枚代币代表1桶西德克萨斯中质原油（WTI），由库存实物原油1比1背书并支持赎回，无资金费率或展期成本。</p>"
     },
     {
-      "title": "美国 SOL 现货 ETF 单日总净流出 639.03 万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a29c18-a92d-7314-926c-f78292facc94",
+      "title": "TON Strategy CFO兼COO与总法律顾问将于1月31日离任",
+      "url": "https://www.panewslab.com/zh/articles/01a29e52-5bef-76bd-a52d-71dea37e68c0",
       "source": "PANews",
-      "published": "2026-12-22T12:53:11+08:00",
-      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）SOL 现货 ETF 单日总净流出 639.03 万美元。 其中 21Shares Solana ETF(TSOL) 单日净流入 11.18…",
+      "published": "2026-12-22T23:15:27+08:00",
+      "summary": "PANews 12月22日消息，纳斯达克上市数字资产财库公司TON Strategy（TONX）宣布高管过渡计划。首席财务官兼首席运营官Sarah Olsen与总法律顾问兼公司秘书Mary Marbach预计于2027年1月31日离任。两人…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）SOL 现货 ETF 单日总净流出 639.03 万美元。<br>\n其中 21Shares Solana ETF(TSOL) 单日净流入 11.18 万美元，目前历史总净流入达 11.18 万美元。<br>\nBitwise Solana Staking ETF(BSOL) 单日净流出 650.21 万美元，目前历史总净流入达 10.77 亿美元。<br>\n截至发稿前，SOL 现货 ETF 总资产净值为 7.86 亿美元，SOL 净资产比率 2.31%，历史累计净流入已达 13.85 亿美元。</p>"
+      "content": "<p>PANews 12月22日消息，纳斯达克上市数字资产财库公司TON Strategy（TONX）宣布高管过渡计划。首席财务官兼首席运营官Sarah Olsen与总法律顾问兼公司秘书Mary Marbach预计于2027年1月31日离任。两人将在过渡期内协助交接，董事会通过下属委员会监督继任程序。公司表示将继续运营GRAM财库并支持TON生态，同时重申资本配置框架：当股价较净资产价值（NAV）明显折价时，择机回购普通股。</p>"
     },
     {
-      "title": "Gate US 通过 PCI DSS v4.0.1 合规认证，进一步夯实美国支付基础设施",
-      "url": "https://www.panewslab.com/zh/articles/01a29c13-1817-7042-89ed-0c2a7225d47d",
+      "title": "美国CFTC起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令",
+      "url": "https://www.panewslab.com/zh/articles/01a29e4d-5dc9-7546-92af-5b5fd8b54614",
       "source": "PANews",
-      "published": "2026-12-22T12:47:06+08:00",
-      "summary": "PANews 12月22日消息，据官方公告，Gate US 正式宣布经合格安全评估机构（QSA）atsec 独立评估，已于 2026 年 12 月 18 日成功通过支付卡行业数据安全标准（PCI DSS）v4.0.1 合规认证，认证范围涵盖…",
+      "published": "2026-12-22T23:10:00+08:00",
+      "summary": "PANews 12月22日消息，美国商品期货交易委员会（CFTC）起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据官方公告，Gate US 正式宣布经合格安全评估机构（QSA）atsec 独立评估，已于 2026 年 12 月 18 日成功通过支付卡行业数据安全标准（PCI DSS）v4.0.1 合规认证，认证范围涵盖基于银行卡的法币支付服务 (Gate Connect) 及 Gate Card 相关服务。</p> <p>作为全球公认的安全基准，PCI DSS 在数据保护、加密、访问控制、网络安全及持续监控等方面设有严苛要求。此次认证巩固了 Gate US 的支付安全基础，助力其连接传统金融与数字资产生态。随着新支付功能陆续推出，Gate US 将持续强化运营韧性，深化与金融机构及支付网络的互信合作。</p> <p>与此同时，Gate US 不断加速推进美国合规布局：目前已持有 37 张州级货币传输牌照（MTLs），覆盖 47 个美国司法辖区；子公司 Gate Futures LLC 亦在 CFTC 注册为介绍经纪商，并成为全国期货协会（NFA）会员。展望未来，互操作性、可靠基础设施与有效风控将主导行业规模化进程，Gate US 将持续强化支付与金融轨道整合，提升服务可及性与实用性。</p>"
+      "content": "<p>PANews 12月22日消息，美国商品期货交易委员会（CFTC）起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令。</p>"
     },
     {
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-22T11:36:21+08:00",
-      "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guida…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg",
-      "image_local": "assets/newsbot/img/017e71fdbee3512d.jpg",
-      "content": "<p></p><p>A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.</p>"
+      "published": "2026-12-22T22:04:58+08:00",
+      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an in…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png",
+      "image_local": "assets/newsbot/img/8abd581c1193a506.jpg",
+      "content": "<p></p><p>Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.</p>"
     }
   ]
 }
