@@ -1,126 +1,126 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T04:58:06.322740+08:00",
+  "generated_at": "2026-12-22T14:18:43.194707+08:00",
   "items": [
     {
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
-      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bancor LM遭闪电贷攻击，损失约1.4万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a29c5d-42e5-7408-ac67-908377a79fdd",
+      "source": "PANews",
+      "published": "2026-12-22T14:08:07+08:00",
+      "summary": "PANews 12月22日消息，据SlowMist监测，Bancor LM（FND）遭攻击，损失约13,977美元。攻击者通过Morpho闪电贷借入19,794.56枚WETH，操纵Uniswap V2交易对的即时储备价格，导致占比达99…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据SlowMist监测，Bancor LM（FND）遭攻击，损失约13,977美元。攻击者通过Morpho闪电贷借入19,794.56枚WETH，操纵Uniswap V2交易对的即时储备价格，导致占比达99.99%的代币估值大幅下跌，随后仅存入0.002枚ETH便获得大量份额，并提取合约约80%的资产。</p> <p>SlowMist指出，漏洞源于FND合约的deposit()函数通过1inch获取即时预期兑换价格计算份额，未设置时间加权平均价格（TWAP）、价格偏差或数据时效性检查，且异常处理机制可能将错误返回值设为0。</p>"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-22T04:38:35+08:00",
-      "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corpora…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
-      "image_local": "",
-      "content": "<p></p><p>The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.</p>"
+      "published": "2026-12-22T14:00:00+08:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "image_local": "assets/newsbot/img/b56a5a4179d9857e.jpg",
+      "content": "<p></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>"
     },
     {
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Eclipse基金会决定关停Eclipse主网，2027年3月31日停止处理交易",
+      "url": "https://www.panewslab.com/zh/articles/01a29c53-3c0d-741a-ba6a-6c2731b90595",
+      "source": "PANews",
+      "published": "2026-12-22T13:57:10+08:00",
+      "summary": "PANews 12月22日消息，以太坊L2网络Eclipse发文称，Eclipse基金会决定逐步关停Eclipse主网，且不再计划对该网络进行后续开发，用户需尽快将资金迁出。时间安排为：北京时间1月15日20时关闭充值，2月15日20时为通…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，以太坊L2网络Eclipse发文称，Eclipse基金会决定逐步关停Eclipse主网，且不再计划对该网络进行后续开发，用户需尽快将资金迁出。时间安排为：北京时间1月15日20时关闭充值，2月15日20时为通过Eclipse跨链桥发起ETH提现的最后一天，2月28日20时为通过该桥领取提现的最后一天，3月31日20时主网停止处理交易，此后留在Eclipse上的资产将无法再通过L2提取。</p> <p>Eclipse跨链桥最低提现0.002枚ETH，并有24小时等待期；余额较小的用户可使用桥应用中由Relay支持的即时提现选项。用户需在操作完成前预留足够的ETH支付Eclipse上的手续费，在以太坊上领取提现同样需要ETH。Eclipse Labs将继续运营并开发其他项目。</p>"
+    },
+    {
+      "title": "Zodial宣布将于12月31日前逐步关闭，暂停恢复存款及借贷业务",
+      "url": "https://www.panewslab.com/zh/articles/01a29c3a-77e7-71ab-8517-5b03e10fa06d",
+      "source": "PANews",
+      "published": "2026-12-22T13:30:07+08:00",
+      "summary": "PANews 12月22日消息，DeFi平台Zodial宣布，受12月19日安全事件影响，将于12月31日前逐步结束运营，存款及借贷业务不会恢复。目前应用处于仅允许减少风险敞口的模式，相关事件涉及的代码路径已被阻断，借款人仍可偿还贷款，利息…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，DeFi平台Zodial宣布，受12月19日安全事件影响，将于12月31日前逐步结束运营，存款及借贷业务不会恢复。目前应用处于仅允许减少风险敞口的模式，相关事件涉及的代码路径已被阻断，借款人仍可偿还贷款，利息计算及清算机制继续运行。</p> <p>Zodial表示，用户可在账户状态、流动性及账目核对条件允许的情况下提取资金，部分仓位目前尚无法退出，团队正在核对相关仓位并弥补外部资金缺口。事后分析报告预计下周发布，12月31日后如有需要将继续处理未解决的索赔，目前尚未开放索赔入口。</p>"
+    },
+    {
+      "title": "具身大脑公司中科第五纪连续完成A3及Pre-B轮融资，跻身独角兽行列",
+      "url": "https://www.panewslab.com/zh/articles/01a29c24-b538-7092-b167-8b2ce275fd7b",
+      "source": "PANews",
+      "published": "2026-12-22T13:06:21+08:00",
+      "summary": "PANews 12月22日消息，据投资界报道，具身大脑公司中科第五纪已连续完成A3及Pre-B轮融资。其中A3轮由景祥资本、中平资本、柳州星曜启航基金、优必选、某产业方联合投资，老股东卓源亚洲超额加注；Pre-B轮由中金资本、优必选联合领投…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据投资界报道，具身大脑公司中科第五纪已连续完成A3及Pre-B轮融资。其中A3轮由景祥资本、中平资本、柳州星曜启航基金、优必选、某产业方联合投资，老股东卓源亚洲超额加注；Pre-B轮由中金资本、优必选联合领投，普罗资本跟投。至此，中科第五纪正式迈入独角兽行列。</p> <p>中科第五纪成立于2024年底，由中国科学院自动化研究所博士刘年丰带队，至今已完成11轮融资。公司自主研发FAM系列具身操作大模型，FAM 2.0引入“动作光流”技术，实现跨本体数据复用与迁移。目前，中科第五纪已进入工业物流、柔性制造、能源巡操等领域，并与中石化、零跑、西门子能源等企业开展合作，获得多家海外头部企业合计数亿元订单。其轮式人形机器人“纪灵”已通过欧盟工业级CE认证与安全评估。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流入 2661.57 万美元，持续 3 日净流入",
+      "url": "https://www.panewslab.com/zh/articles/01a29c24-0158-73ff-b6d9-18e6e7dcc89a",
+      "source": "PANews",
+      "published": "2026-12-22T13:05:35+08:00",
+      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）以太坊现货 ETF 总净流入 2661.57 万美元。 昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）以太坊现货 ETF 总净流入 2661.57 万美元。<br>\n昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流入为 1461.72 万美元，目前 ETHA 历史总净流入达 108.15 亿美元。<br>\n其次为灰度（Grayscale）以太坊迷你信托 ETF ETH，单日净流入为 616.82 万美元，目前 ETH 历史总净流入达 18.15 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 73.81 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.1%，历史累计净流入已达 106.11 亿美元。</p>"
+    },
+    {
+      "title": "比特币现货 ETF 昨日总净流出 2.17 亿美元，灰度 BTC 净流入 868.45 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a29c23-fbc5-72c0-bd9e-dcf11d19c3fb",
+      "source": "PANews",
+      "published": "2026-12-22T13:05:33+08:00",
+      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）比特币现货 ETF 总净流出 2.17 亿美元。 昨日单日净流入最多的比特币现货 ETF 为灰度 (Grayscale) 比特币迷你信托 E…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）比特币现货 ETF 总净流出 2.17 亿美元。<br>\n昨日单日净流入最多的比特币现货 ETF 为灰度 (Grayscale) 比特币迷你信托 ETF BTC，单日净流入为 868.45 万美元，目前 BTC 历史总净流入达 28.59 亿美元。<br>\n其次为 Bitwise ETF BITB，单日净流入为 96.84 万美元，目前 BITB 历史总净流入达 18.27 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流出为 1.02 亿美元，目前 IBIT 历史总净流入达 594.55 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 511.91 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.69%，历史累计净流入已达 488.53 亿美元。</p>"
+    },
+    {
+      "title": "燃元科技完成两轮超3亿元融资，天使轮由蚂蚁集团领投",
+      "url": "https://www.panewslab.com/zh/articles/01a29c21-0d55-7187-8989-3f59c5a857c4",
+      "source": "PANews",
+      "published": "2026-12-22T13:02:21+08:00",
+      "summary": "PANews 12月22日消息，据蚂蚁战投消息，今年11月底，燃元科技完成超3亿元早期融资，种子轮由君联资本参与孵化并领投，君川资本、银杏谷资本、泽然资本、瑞博宇颢等机构跟投；天使轮由蚂蚁集团领投，广发瑞晨、华映资本、方广资本、三七互娱、爱…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据蚂蚁战投消息，今年11月底，燃元科技完成超3亿元早期融资，种子轮由君联资本参与孵化并领投，君川资本、银杏谷资本、泽然资本、瑞博宇颢等机构跟投；天使轮由蚂蚁集团领投，广发瑞晨、华映资本、方广资本、三七互娱、爱朋医疗、金达源海瑞等财务及产业机构跟投及君联资本等老股东持续加注。资金将主要用于人本交互基座模型、人本数据引擎的研发及规模化训练。</p>"
+    },
+    {
+      "title": "DeFi协议Notional宣布结束七年运营，应用将于2027年3月1日关闭",
+      "url": "https://www.panewslab.com/zh/articles/01a29c1e-6bf0-7143-946b-463c2c8b5274",
+      "source": "PANews",
+      "published": "2026-12-22T12:59:29+08:00",
+      "summary": "PANews 12月22日消息，固定利率借贷协议Notional Finance宣布结束七年运营，其应用服务及团队支持将于2027年3月1日终止。届时，NOTE质押用户仍可通过Etherscan上的质押合约直接赎回代币；Notional V…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，固定利率借贷协议Notional Finance宣布结束七年运营，其应用服务及团队支持将于2027年3月1日终止。届时，NOTE质押用户仍可通过Etherscan上的质押合约直接赎回代币；Notional V1遗留余额也已开放通过旧合约申领。</p> <p>Notional联合创始人兼CEO Teddy Woodward表示，团队经过多轮产品迭代，仍未能获得足够用户以维持业务。Notional历史峰值总锁仓价值（TVL）曾超过9.5亿美元，但截至报道发布时，其产品TVL已降至约640美元。</p> <p>此前2021年消息，<a href=\"https://www.panewslab.com/zh/articles/P738995\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">固定利率借贷协议Notional 完成1000万美元A轮融资，Pantera 领投</a>。</p>"
+    },
+    {
+      "title": "美国 SOL 现货 ETF 单日总净流出 639.03 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a29c18-a92d-7314-926c-f78292facc94",
+      "source": "PANews",
+      "published": "2026-12-22T12:53:11+08:00",
+      "summary": "PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）SOL 现货 ETF 单日总净流出 639.03 万美元。 其中 21Shares Solana ETF(TSOL) 单日净流入 11.18…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 21 日）SOL 现货 ETF 单日总净流出 639.03 万美元。<br>\n其中 21Shares Solana ETF(TSOL) 单日净流入 11.18 万美元，目前历史总净流入达 11.18 万美元。<br>\nBitwise Solana Staking ETF(BSOL) 单日净流出 650.21 万美元，目前历史总净流入达 10.77 亿美元。<br>\n截至发稿前，SOL 现货 ETF 总资产净值为 7.86 亿美元，SOL 净资产比率 2.31%，历史累计净流入已达 13.85 亿美元。</p>"
+    },
+    {
+      "title": "Gate US 通过 PCI DSS v4.0.1 合规认证，进一步夯实美国支付基础设施",
+      "url": "https://www.panewslab.com/zh/articles/01a29c13-1817-7042-89ed-0c2a7225d47d",
+      "source": "PANews",
+      "published": "2026-12-22T12:47:06+08:00",
+      "summary": "PANews 12月22日消息，据官方公告，Gate US 正式宣布经合格安全评估机构（QSA）atsec 独立评估，已于 2026 年 12 月 18 日成功通过支付卡行业数据安全标准（PCI DSS）v4.0.1 合规认证，认证范围涵盖…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月22日消息，据官方公告，Gate US 正式宣布经合格安全评估机构（QSA）atsec 独立评估，已于 2026 年 12 月 18 日成功通过支付卡行业数据安全标准（PCI DSS）v4.0.1 合规认证，认证范围涵盖基于银行卡的法币支付服务 (Gate Connect) 及 Gate Card 相关服务。</p> <p>作为全球公认的安全基准，PCI DSS 在数据保护、加密、访问控制、网络安全及持续监控等方面设有严苛要求。此次认证巩固了 Gate US 的支付安全基础，助力其连接传统金融与数字资产生态。随着新支付功能陆续推出，Gate US 将持续强化运营韧性，深化与金融机构及支付网络的互信合作。</p> <p>与此同时，Gate US 不断加速推进美国合规布局：目前已持有 37 张州级货币传输牌照（MTLs），覆盖 47 个美国司法辖区；子公司 Gate Futures LLC 亦在 CFTC 注册为介绍经纪商，并成为全国期货协会（NFA）会员。展望未来，互操作性、可靠基础设施与有效风控将主导行业规模化进程，Gate US 将持续强化支付与金融轨道整合，提升服务可及性与实用性。</p>"
+    },
+    {
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-22T03:25:26+08:00",
-      "summary": "lady balancing on a spikey mountain",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg",
-      "image_local": "assets/newsbot/img/68c41e8d6171c816.jpg",
-      "content": "lady balancing on a spikey mountain"
-    },
-    {
-      "title": "DOJ关闭与PO Wealth Sharing及Vantapeak相关48个域名",
-      "url": "https://www.panewslab.com/zh/articles/01a29a08-7b2e-76f1-9224-24dd56f01a40",
-      "source": "PANews",
-      "published": "2026-12-22T03:16:10+08:00",
-      "summary": "PANews 12月22日消息，据The Block报道，美国司法部负责打击海外诈骗园区的部门表示，已关闭PO Wealth Sharing与Vantapeak使用的48个网络域名，作为一项更大规模涉嫌欺诈计划的一部分。检方周一称，该骗局涉…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据The Block报道，美国司法部负责打击海外诈骗园区的部门表示，已关闭PO Wealth Sharing与Vantapeak使用的48个网络域名，作为一项更大规模涉嫌欺诈计划的一部分。检方周一称，该骗局涉嫌以加密货币交易盈利为诱饵诱骗美国人投资，实际运作方式类似金字塔式庞氏骗局。</p>"
-    },
-    {
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-22T02:26:41+08:00",
-      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png",
-      "image_local": "assets/newsbot/img/26e303e193ba3768.jpg",
-      "content": "<p></p><p>Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.</p>"
-    },
-    {
-      "title": "Circle：JCB等将在松屋银座测试Arc上USDC",
-      "url": "https://www.panewslab.com/zh/articles/01a299c4-0b7f-7634-921f-c7b8c0a51dce",
-      "source": "PANews",
-      "published": "2026-12-22T02:01:29+08:00",
-      "summary": "PANews 12月22日消息，Circle在X平台发文称，JCB、Digital Garage、Canal Payment Service与Matsuya在松屋银座部分销售楼层启动概念验证，在结账场景测试基于Arc、Base和Polygo…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，Circle在X平台发文称，JCB、Digital Garage、Canal Payment Service与Matsuya在松屋银座部分销售楼层启动概念验证，在结账场景测试基于Arc、Base和Polygon的USDC。</p>"
-    },
-    {
-      "title": "Tom Lee：Bitmine已结束持续76周的ETH买入，未实现账面亏损110亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a299bc-e265-7221-bca7-ed6aad7c3270",
-      "source": "PANews",
-      "published": "2026-12-22T01:51:06+08:00",
-      "summary": "PANews 12月22日消息，据CoinDesk报道，Bitmine董事长Tom Lee确认，该公司持续76周的以太坊买入行动已经结束。Lee表示，公司因此产生约110亿美元的未实现（账面）亏损。 此前截至12月14日，Bitmine持有…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据CoinDesk报道，Bitmine董事长Tom Lee确认，该公司持续76周的以太坊买入行动已经结束。Lee表示，公司因此产生约110亿美元的未实现（账面）亏损。</p> <p>此前截至12月14日，Bitmine持有约610.94万枚ETH，约占以太坊总供应量的4.99%，并称其加密资产与现金合计约95亿美元。</p>"
-    },
-    {
-      "title": "Stripe子公司Bridge获OCC批准设立联邦特许国民信托银行",
-      "url": "https://www.panewslab.com/zh/articles/01a299bb-b215-7738-95ce-480b57c1b3fe",
-      "source": "PANews",
-      "published": "2026-12-22T01:50:27+08:00",
-      "summary": "PANews 12月22日消息，据Crypto Briefing报道，Stripe子公司Bridge已获得美国货币监理署（OCC）的最终批准，可设立一家联邦特许国民信托银行。该特许状授权Bridge发行美元支持的稳定币，提供托管钱包，并促进…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据Crypto Briefing报道，Stripe子公司Bridge已获得美国货币监理署（OCC）的最终批准，可设立一家联邦特许国民信托银行。该特许状授权Bridge发行美元支持的稳定币，提供托管钱包，并促进法币与稳定币之间的兑换。Bridge是一家提供稳定币支付基础设施的金融科技公司。</p>"
-    },
-    {
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-22T01:42:56+08:00",
-      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg",
-      "image_local": "assets/newsbot/img/dcbd6fda2242ae62.jpg",
-      "content": "<p></p><p>Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.</p>"
-    },
-    {
-      "title": "The Block：Arch Network以3500万美元收购Velox",
-      "url": "https://www.panewslab.com/zh/articles/01a29992-05cd-72c9-b88b-cc8fce735278",
-      "source": "PANews",
-      "published": "2026-12-22T01:06:48+08:00",
-      "summary": "PANews 12月22日消息，据The Block报道，比特币原生应用平台Arch Network已收购加密量化交易公司Velox，交易金额为3500万美元。该交易对Arch Network的估值达到2亿美元。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据The Block报道，比特币原生应用平台Arch Network已收购加密量化交易公司Velox，交易金额为3500万美元。该交易对Arch Network的估值达到2亿美元。</p>"
-    },
-    {
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-22T00:48:15+08:00",
-      "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strength…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png",
-      "image_local": "assets/newsbot/img/27ccb3a0b2a91a31.jpg",
-      "content": "<p></p><p>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.</p>"
-    },
-    {
-      "title": "Aptos主网上线SLH-DSA后量子签名，账户可自愿启用",
-      "url": "https://www.panewslab.com/zh/articles/01a29957-755a-713d-aa9b-a611b167d1c7",
-      "source": "PANews",
-      "published": "2026-12-22T00:02:49+08:00",
-      "summary": "PANews12月22日消息，Aptos在X平台发文称，Aptos主网已上线后量子签名；通过AIP-137，Aptos账户现可自愿选择启用SLH-DSA这一经NIST标准化的基于哈希的签名方案。Aptos表示，账户地址与资产保持不变，现有签…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews12月22日消息，Aptos在X平台发文称，Aptos主网已上线后量子签名；通过AIP-137，Aptos账户现可自愿选择启用SLH-DSA这一经NIST标准化的基于哈希的签名方案。Aptos表示，账户地址与资产保持不变，现有签名方案继续有效。</p> <p>此前Aptos治理页面显示，AIP-137提案已获全票通过，将启用SLH-DSA-SHA2-128s签名机制，为Aptos账户提供抗量子签名认证能力。该提案获得309913791.82枚APT支持，反对票为零，达到3亿枚APT的最低通过门槛。</p>"
-    },
-    {
-      "title": "Sei通过SIP-5抗量子升级提案，将采用NIST标准ML-DSA-44签名",
-      "url": "https://www.panewslab.com/zh/articles/01a29941-a589-7253-a185-85a9f3cbbf0d",
-      "source": "PANews",
-      "published": "2026-12-21T23:39:05+08:00",
-      "summary": "PANews 12月21日消息，Sei在X平台发文表示，其抗量子安全升级正式推进。Sei已通过链上治理提案SIP-5，将在验证者和EVM账户中采用美国国家标准与技术研究院（NIST）标准化的ML-DSA-44签名方案，以应对未来量子计算带来…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月21日消息，Sei在X平台发文表示，其抗量子安全升级正式推进。Sei已通过链上治理提案SIP-5，将在验证者和EVM账户中采用美国国家标准与技术研究院（NIST）标准化的ML-DSA-44签名方案，以应对未来量子计算带来的潜在安全威胁。此次升级将保留用户现有地址，无需更换地址。</p>"
+      "published": "2026-12-22T11:36:21+08:00",
+      "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guida…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg",
+      "image_local": "assets/newsbot/img/017e71fdbee3512d.jpg",
+      "content": "<p></p><p>A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.</p>"
     }
   ]
 }
