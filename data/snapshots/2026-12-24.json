@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:53:25.440947+08:00",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Sei：Sei Labs新Rust客户端完成后量子基准测试，未批处理约8万TPS",
+      "url": "https://www.panewslab.com/zh/articles/01a2a41c-5141-7274-998b-7ed4d3f1eb61",
+      "source": "PANews",
+      "published": "2026-12-24T02:14:02+08:00",
+      "summary": "PANews 12月24日消息，Sei在X平台发文称，Sei Labs已在新Rust客户端Axion上，按当前Sei主网规模（40个验证者、5个区域）运行完整的后量子ML-DSA-44测试。Sei称，未批处理时TPS约为8万（峰值8.17万…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，Sei在X平台发文称，Sei Labs已在新Rust客户端Axion上，按当前Sei主网规模（40个验证者、5个区域）运行完整的后量子ML-DSA-44测试。Sei称，未批处理时TPS约为8万（峰值8.17万），批处理时约为26.5万。Sei还对比称，未批处理速度接近Solana 8验证者2.1万TPS原型的4倍，批处理超过12倍；Sei表示将推进后量子化。</p>"
+    },
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T02:08:28+08:00",
+      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a ta…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png",
+      "image_local": "assets/newsbot/img/aefec86b751c0122.jpg",
+      "content": "<p></p><p>The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.</p>"
+    },
+    {
+      "title": "Aave推出Stripe Bridge支持的虚拟账户，美用户可直接收发银行转账",
+      "url": "https://www.panewslab.com/zh/articles/01a2a3fe-07ef-7531-ba0c-b21005381a78",
+      "source": "PANews",
+      "published": "2026-12-24T01:40:57+08:00",
+      "summary": "PANews12月24日消息，据Crypto Briefing报道，DeFi借贷协议Aave推出由Stripe旗下Bridge支持的虚拟账户，使美国用户可通过Aave App直接收发银行转账。报道称，存入资金将自动转换为稳定币，年化收益率最…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews12月24日消息，据Crypto Briefing报道，DeFi借贷协议Aave推出由Stripe旗下Bridge支持的虚拟账户，使美国用户可通过Aave App直接收发银行转账。报道称，存入资金将自动转换为稳定币，年化收益率最高可达7.25%。</p>"
+    },
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T01:40:18+08:00",
+      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 bill…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg",
+      "image_local": "assets/newsbot/img/38efcbf4a23512b0.jpg",
+      "content": "<p></p><p>Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>"
+    },
+    {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T01:14:51+08:00",
+      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementa…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png",
+      "image_local": "assets/newsbot/img/ea9dcc2639f772b1.jpg",
+      "content": "<p></p><p>The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.</p>"
+    },
+    {
+      "title": "Sei原生USDC及Circle跨链转账协议上线",
+      "url": "https://www.panewslab.com/zh/articles/01a2a3d8-f725-7743-9433-cb0a7073abcb",
+      "source": "PANews",
+      "published": "2026-12-24T01:00:29+08:00",
+      "summary": "PANews 12月24日消息，Sei在X平台发文称，原生USDC及Circle的跨链转账协议（CCTP）已在Sei上线。用户可通过销毁与铸造机制，将原生USDC按1:1直接转移至Sei，无需封装代币。Sei表示，其交易台结算交易耗时不足一…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，Sei在X平台发文称，原生USDC及Circle的跨链转账协议（CCTP）已在Sei上线。用户可通过销毁与铸造机制，将原生USDC按1:1直接转移至Sei，无需封装代币。Sei表示，其交易台结算交易耗时不足一秒。</p>"
+    },
+    {
+      "title": "美最高法院1月8日会议将审议三项预测市场案件",
+      "url": "https://www.panewslab.com/zh/articles/01a2a3a7-aba6-75f4-9afd-e9c194459ad0",
+      "source": "PANews",
+      "published": "2026-12-24T00:06:38+08:00",
+      "summary": "PANews 12月24日消息，据Eleanor Terrett报道，美国最高法院计划在1月8日的会议上审议是否受理三起涉及Kalshi、cryptocom和RobinhoodApp的预测市场案件。争议焦点在于联邦商品法是否优先于州博彩法…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据Eleanor Terrett报道，美国最高法院计划在1月8日的会议上审议是否受理三起涉及Kalshi、cryptocom和RobinhoodApp的预测市场案件。争议焦点在于联邦商品法是否优先于州博彩法，适用于体育赛事合约。大法官将闭门会议，九人中至少四人同意才能受理案件，也可推迟至后续会议决定。</p>"
+    },
+    {
+      "title": "Coinbase接入AI代理Muse，支持查询投资组合及发起交易请求",
+      "url": "https://www.panewslab.com/zh/articles/01a2a396-6500-70f5-a61d-95cf58d0b4c2",
+      "source": "PANews",
+      "published": "2026-12-23T23:47:52+08:00",
+      "summary": "PANews 12月23日消息，Coinbase宣布已作为连接器接入AI代理Muse。美国Coinbase用户现可在聊天中查询账户投资组合、查看资产价格，并通过Muse发起Coinbase交易请求。所有交易请求均须经用户批准后才能执行，用户…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，Coinbase宣布已作为连接器接入AI代理Muse。美国Coinbase用户现可在聊天中查询账户投资组合、查看资产价格，并通过Muse发起Coinbase交易请求。所有交易请求均须经用户批准后才能执行，用户还可在Coinbase内设置仅本人有权修改的操作限制。该连接器通过Coinbase登录完成授权，用户无需向Muse提供账户密码，是Coinbase for Agents工具套件的一部分。</p>"
+    },
+    {
+      "title": "Garrett Jin过去一小时再从币安提取6800万美元稳定币，累计提币达4.73亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a392-914e-71b7-a3c8-c6780ec9c64c",
+      "source": "PANews",
+      "published": "2026-12-23T23:43:41+08:00",
+      "summary": "PANews 12月23日消息，据链上数据监测，“1011内幕巨鲸”代理人Garrett Jin过去一小时再次从币安提取5600万枚USDT和1231万枚USDC，合计约6831万美元。至此，其从币安累计提取的稳定币金额已达4.7331亿美…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据链上数据监测，“1011内幕巨鲸”代理人Garrett Jin过去一小时再次从币安提取5600万枚USDT和1231万枚USDC，合计约6831万美元。至此，其从币安累计提取的稳定币金额已达4.7331亿美元。</p>"
+    },
+    {
+      "title": "币安：部分P2P功能出现异常，团队正积极处理",
+      "url": "https://www.panewslab.com/zh/articles/01a2a38d-8a77-702c-b7ff-5ff2f2e979f2",
+      "source": "PANews",
+      "published": "2026-12-23T23:38:11+08:00",
+      "summary": "PANews 12月23日消息，币安发文表示，目前部分P2P功能受到异常影响，团队正在积极排查并解决问题，并将在有进一步进展时及时公布更新。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，币安发文表示，目前部分P2P功能受到异常影响，团队正在积极排查并解决问题，并将在有进一步进展时及时公布更新。</p>"
+    },
+    {
+      "title": "过去24小时全网合约爆仓6.17亿美元，主爆空单",
+      "url": "https://www.panewslab.com/zh/articles/01a2a386-0acb-753b-9b0e-95dd55ecb4d1",
+      "source": "PANews",
+      "published": "2026-12-23T23:30:00+08:00",
+      "summary": "PANews 12月23日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.17亿美元，其中多单爆仓2.24亿美元，空单爆仓3.92亿美元。BTC爆仓总金额3.36亿美元，ETH爆仓总金额1.08亿美元。最大单笔爆仓…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.17亿美元，其中多单爆仓2.24亿美元，空单爆仓3.92亿美元。BTC爆仓总金额3.36亿美元，ETH爆仓总金额1.08亿美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值1007.25万美元。</p>"
+    },
+    {
+      "title": "彭博分析师：标普500指数表现高度依赖英伟达，亟需其恢复上涨表现",
+      "url": "https://www.panewslab.com/zh/articles/01a2a380-681e-75db-b3c5-d3221afdb7ff",
+      "source": "PANews",
+      "published": "2026-12-23T23:23:51+08:00",
+      "summary": "PANews 12月23日消息，彭博ETF分析师Eric Balchunas发文称，标普500指数亟需英伟达恢复上涨表现。数据显示，若仅在英伟达股价上涨的交易日复合计算SPY（标普500 ETF）的收益率，累计回报约为98%；而在英伟达股价…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，彭博ETF分析师Eric Balchunas发文称，标普500指数亟需英伟达恢复上涨表现。数据显示，若仅在英伟达股价上涨的交易日复合计算SPY（标普500 ETF）的收益率，累计回报约为98%；而在英伟达股价下跌的交易日，SPY累计回报则约为亏损42%。Balchunas援引彭博ETF分析师Paul Sarofagis的最新报告称，自英伟达相关行情变化以来，市场整体氛围似乎一直不太对劲。</p>"
+    }
+  ]
+}
