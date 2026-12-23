@@ -5,15 +5,42 @@
   <meta name="google-site-verification" content="Gwnv-RsTFemPWOogYiXBF5BHaiSAZBmSvHqWObCEglo" />
   <meta name="msvalidate.01" content="0B86F96B9C27C936A8B67328825FD266" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2026 全球主流交易所官方入口与安全接入指南｜OKX / 币安 / WEEX 等</title>
-  <meta name="description" content="整理主流交易平台官方正版访问通道、实名认证流程、iOS 客户端获取方式及 C2C 出入金防风控与防钓鱼安全规范。">
+  <title>2026 欧易(OKX)/币安(Binance)注册教程与官方入口｜KYC、下载与防冻卡指南</title>
+  <meta name="description" content="整理主流交易平台官方正版访问通道、注册邀请码说明、实名认证流程、iOS 客户端获取方式及 C2C 出入金防风控与防钓鱼安全规范。">
   <meta name="keywords" content="欧易注册,币安注册,WEEX,Bybit,Bitget,Gate,HTX,C2C防冻卡,Web3安全指南">
+  <link rel="canonical" href="https://okxguide8.github.io/">
 
   <meta property="og:title" content="2026 主流交易所官方入口与安全接入指南">
   <meta property="og:description" content="官方正版访问通道归档，涵盖实名认证、iOS 客户端获取与基础安全配置。">
   <meta property="og:type" content="article">
+  <meta property="og:url" content="https://okxguide8.github.io/">
 
-  <link rel="icon" href="https://static.okx.com/cdn/assets/imgs/247/E0C93876B46114EB.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232752e7'/><text x='32' y='43' font-size='32' text-anchor='middle' fill='white' font-family='Arial'>W</text></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "邀请码必须填写吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "部分平台支持通过链接自动带出或手动补填，通常在注册阶段确认即可；注册完成后建议立即完善 2FA 与防钓鱼码。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "苹果手机（iOS）搜不到客户端怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "部分区域商店存在上架差异，建议仅在 App Store 切换对应区域账号下载官方客户端，切勿登录他人共享的 iCloud。"
+        }
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -38,7 +65,7 @@
         --green: #16c478;
       }
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg);
@@ -116,7 +143,8 @@
       font-size: 0.85rem;
       border-radius: 0;
     }
-    .dropdown:hover .dropdown-content {
+    .dropdown:hover .dropdown-content,
+    .dropdown.open .dropdown-content {
       display: block;
     }
 
@@ -196,6 +224,15 @@
       max-width: 640px;
       margin: 0 auto 24px;
     }
+    .quick-summary {
+      text-align: left;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
 
     .exchange-grid {
       display: grid;
@@ -216,6 +253,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 12px;
     }
     .ex-header {
       display: flex;
@@ -242,7 +280,6 @@
       justify-content: space-between;
       align-items: center;
       font-size: 0.88rem;
-      margin-bottom: 12px;
     }
     .code-val { font-family: monospace; font-weight: 700; color: var(--accent); font-size: 1.05rem; }
     .btn-copy {
@@ -318,15 +355,15 @@
 <body>
   <header class="header-bar">
     <a href="./index.html" class="logo">⬛ 安全接入导航</a>
-    <button class="menu-toggle" onclick="toggleMenu()" aria-label="切换导航菜单">☰</button>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="切换导航菜单" aria-expanded="false" id="menuToggleBtn">☰</button>
     <nav class="nav-links" id="navLinks">
       <a href="./index.html">首页</a>
       <a href="./news.html">币圈快讯</a>
       <a href="./article-usstock.html">美股教程</a>
       <a href="./rebate.html">返佣计算器</a>
 
-      <div class="dropdown">
-        <button class="dropdown-btn">新手指南 ▼</button>
+      <div class="dropdown" id="guideDropdown">
+        <button type="button" class="dropdown-btn" aria-expanded="false" onclick="toggleDropdown(event)">新手指南 ▼</button>
         <div class="dropdown-content">
           <a href="./article-kyc.html">KYC 认证</a>
           <a href="./article-ios.html">iOS 下载</a>
@@ -347,11 +384,43 @@
       <p class="hero-subtitle">规避搜索引擎仿冒钓鱼链接 · 核对实名认证与双端下载路径 · 注册后建议立即开启 2FA 与防钓鱼码</p>
 
       <div class="exchange-grid" id="exchange-grid">
-        <p style="text-align: center; width: 100%; color: var(--muted);">正在加载通道配置...</p>
+        <div class="ex-card">
+          <div>
+            <div class="ex-header">
+              <span class="ex-name">OKX 欧易</span>
+              <span class="ex-badge">主推通道</span>
+            </div>
+            <p class="ex-desc">支持现货、合约与 Web3 钱包，注册时请核对邀请码与居住地选项。</p>
+            <div class="code-box">
+              <span>邀请码：<span class="code-val">39388355</span></span>
+              <button type="button" class="btn-copy" data-code="39388355" data-key="okx">复制</button>
+            </div>
+          </div>
+          <a href="./article-okx.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="okx">查看 OKX 接入说明 →</a>
+        </div>
+
+        <div class="ex-card">
+          <div>
+            <div class="ex-header">
+              <span class="ex-name">Binance 币安</span>
+              <span class="ex-badge">返佣通道</span>
+            </div>
+            <p class="ex-desc">流动性与币种覆盖较全，开户后建议第一时间绑定 2FA 与防钓鱼码。</p>
+            <div class="code-box">
+              <span>邀请码：<span class="code-val">S5AG1FYG</span></span>
+              <button type="button" class="btn-copy" data-code="S5AG1FYG" data-key="binance">复制</button>
+            </div>
+          </div>
+          <a href="./article-binance.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="binance">查看币安接入说明 →</a>
+        </div>
       </div>
     </div>
 
     <article class="content">
+      <p class="quick-summary">
+        <strong>快速结论：</strong>注册主流交易所通常按「选居住地并填邮箱/手机 → 确认邀请码（部分平台注册后不可补填） → 完成 KYC 实名 → 绑定谷歌验证器与防钓鱼码」推进，首笔 C2C 入金建议小额测试且转账备注留空。
+      </p>
+
       <h2>一、 为什么接入前要先核对官方通道？</h2>
       <p>新手阶段最容易在搜索安装包或注册入口时误入仿冒页面，导致账号被劫持或资金受损：</p>
       <ul>
@@ -394,25 +463,35 @@
           <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">📄 实名认证（KYC）流程说明 ➔</h3>
           <p style="font-size: 0.88rem; margin: 0;">了解证件上传、人脸识别与常见驳回原因，减少反复提交。</p>
         </a>
-
         <a href="./article-ios.html" class="article-card">
           <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">📱 iOS 客户端获取指南 ➔</h3>
           <p style="font-size: 0.88rem; margin: 0;">梳理海外 Apple ID 切换与官方商店下载注意事项，避开危险共享账号。</p>
         </a>
-
         <a href="./article-deposit.html" class="article-card">
           <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🛡️ C2C 交易与银行卡隔离 ➔</h3>
           <p style="font-size: 0.88rem; margin: 0;">梳理商家筛选、转账备注规范及账户隔离的基本做法。</p>
+        </a>
+        <a href="./article-binance.html" class="article-card">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🟡 币安开户与安全指南 ➔</h3>
+          <p style="font-size: 0.88rem; margin: 0;">费率结构、身份认证与常见风控排查说明。</p>
+        </a>
+        <a href="./article-htx.html" class="article-card">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🔵 HTX 操作与注意事项 ➔</h3>
+          <p style="font-size: 0.88rem; margin: 0;">充提网络核对、账户安全与基础使用路径。</p>
+        </a>
+        <a href="./article-bitget.html" class="article-card">
+          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🟣 Bitget 与 Bybit 对比 ➔</h3>
+          <p style="font-size: 0.88rem; margin: 0;">结合 <a href="./article-bybit.html">Bybit 指南</a> 与 <a href="./rebate.html">返佣计算器</a> 评估手续费。</p>
         </a>
       </div>
 
       <h2>五、 常见问题（FAQ）</h2>
 
       <h3>1. 邀请码必须填写吗？</h3>
-      <p>部分平台支持选填或通过链接自动带出，按页面提示核对即可；注册完成后建议立即完善安全设置。</p>
+      <p>部分平台支持通过链接自动带出或手动补填，通常在注册阶段确认即可；注册完成后建议立即完善 2FA 与防钓鱼码。</p>
 
       <h3>2. 苹果手机（iOS）搜不到客户端怎么办？</h3>
-      <p>部分区域商店存在上架差异，建议仅在 App Store 切换对应区域账号下载官方客户端，切勿随意登录他人共享的 iCloud。</p>
+      <p>部分区域商店存在上架差异，建议仅在 App Store 切换对应区域账号下载官方客户端，切勿登录他人共享的 iCloud。</p>
     </article>
 
     <footer>
@@ -421,66 +500,173 @@
   </div>
 
   <script>
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v1';
+    const CONFIG_VERSION = '20261223';
+
     function toggleMenu() {
       const navLinks = document.getElementById('navLinks');
-      navLinks.classList.toggle('active');
+      const btn = document.getElementById('menuToggleBtn');
+      const active = navLinks.classList.toggle('active');
+      if (btn) btn.setAttribute('aria-expanded', String(active));
     }
 
-    fetch('config.json')
-      .then(res => res.json())
-      .then(data => {
-        const container = document.getElementById('exchange-grid');
-        container.innerHTML = '';
+    function toggleDropdown(e) {
+      e.stopPropagation();
+      const dd = document.getElementById('guideDropdown');
+      if (!dd) return;
+      const open = dd.classList.toggle('open');
+      const btn = dd.querySelector('.dropdown-btn');
+      if (btn) btn.setAttribute('aria-expanded', String(open));
+    }
 
-        for (const key in data) {
-          const item = data[key];
-          const card = document.createElement('div');
-          card.className = 'ex-card';
-          card.innerHTML = `
-            <div>
-              <div class="ex-header">
-                <span class="ex-name">${item.name}</span>
-                <span class="ex-badge">${item.badge}</span>
-              </div>
-              <p class="ex-desc">${item.desc}</p>
-              <div class="code-box">
-                <span>邀请码：<span class="code-val">${item.code}</span></span>
-                <button type="button" class="btn-copy" onclick="copyCode(this, '${item.code}')">复制</button>
-              </div>
-            </div>
-            <a href="${item.link}" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main">前往 ${item.name} 官方通道 →</a>
-          `;
-          container.appendChild(card);
-        }
-      })
-      .catch(err => {
-        console.error('配置加载失败:', err);
-        document.getElementById('exchange-grid').innerHTML = '<p style="color:#eb4d4b; text-align:center;">通道配置加载失败，请刷新重试</p>';
-      });
+    document.addEventListener('click', () => {
+      const dd = document.getElementById('guideDropdown');
+      if (dd) {
+        dd.classList.remove('open');
+        const btn = dd.querySelector('.dropdown-btn');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    function trackEvent(name, meta) {
+      if (typeof window.trackExchangeEvent === 'function') {
+        window.trackExchangeEvent(name, meta);
+      }
+    }
+
+    function isSafeUrl(url) {
+      if (typeof url !== 'string') return false;
+      const trimmed = url.trim();
+      return trimmed.startsWith('https://') || trimmed.startsWith('./') || trimmed.startsWith('/');
+    }
+
+    function buildCard(key, item) {
+      const card = document.createElement('div');
+      card.className = 'ex-card';
+
+      const top = document.createElement('div');
+      const header = document.createElement('div');
+      header.className = 'ex-header';
+
+      const nameEl = document.createElement('span');
+      nameEl.className = 'ex-name';
+      nameEl.textContent = item.name || key;
+
+      const badgeEl = document.createElement('span');
+      badgeEl.className = 'ex-badge';
+      badgeEl.textContent = item.badge || '官方通道';
+
+      header.append(nameEl, badgeEl);
+
+      const descEl = document.createElement('p');
+      descEl.className = 'ex-desc';
+      descEl.textContent = item.desc || '';
+
+      const codeBox = document.createElement('div');
+      codeBox.className = 'code-box';
+
+      const codeLabel = document.createElement('span');
+      codeLabel.append('邀请码：');
+      const codeVal = document.createElement('span');
+      codeVal.className = 'code-val';
+      codeVal.textContent = item.code || '';
+      codeLabel.appendChild(codeVal);
+
+      const copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'btn-copy';
+      copyBtn.dataset.code = item.code || '';
+      copyBtn.dataset.key = key;
+      copyBtn.textContent = '复制';
+
+      codeBox.append(codeLabel, copyBtn);
+      top.append(header, descEl, codeBox);
+
+      const linkEl = document.createElement('a');
+      linkEl.className = 'btn-main';
+      linkEl.href = isSafeUrl(item.link) ? item.link : './index.html';
+      linkEl.target = '_blank';
+      linkEl.rel = 'noopener noreferrer nofollow';
+      linkEl.referrerPolicy = 'no-referrer';
+      linkEl.dataset.track = key;
+      linkEl.textContent = `前往 ${item.name || key} 官方通道 →`;
+
+      card.append(top, linkEl);
+      return card;
+    }
+
+    function renderExchanges(data) {
+      if (!data || typeof data !== 'object') return;
+      const entries = Object.entries(data).filter(([, v]) => v && typeof v === 'object');
+      if (!entries.length) return;
+
+      const container = document.getElementById('exchange-grid');
+      const frag = document.createDocumentFragment();
+      entries.forEach(([key, item]) => frag.appendChild(buildCard(key, item)));
+      container.replaceChildren(frag);
+    }
+
+    document.getElementById('exchange-grid').addEventListener('click', (e) => {
+      const copyBtn = e.target.closest('.btn-copy');
+      if (copyBtn) {
+        const code = copyBtn.dataset.code || '';
+        trackEvent('copy_code', { key: copyBtn.dataset.key || '', code });
+        copyCode(copyBtn, code);
+        return;
+      }
+      const linkBtn = e.target.closest('.btn-main');
+      if (linkBtn) {
+        trackEvent('click_channel', { key: linkBtn.dataset.track || '', href: linkBtn.href });
+      }
+    });
 
     function copyCode(btn, code) {
       const originalText = btn.textContent;
-      const done = () => {
-        btn.textContent = '已复制 ✓';
+      const done = (msg = '已复制 ✓') => {
+        btn.textContent = msg;
         setTimeout(() => { btn.textContent = originalText; }, 1500);
       };
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(code).then(done).catch(() => fallbackCopy(code, done));
+        navigator.clipboard.writeText(code).then(() => done()).catch(() => fallbackCopy(code, done));
       } else {
         fallbackCopy(code, done);
       }
     }
 
     function fallbackCopy(code, done) {
-      const input = document.createElement('input');
-      input.value = code;
-      document.body.appendChild(input);
-      input.select();
-      document.execCommand('copy');
-      document.body.removeChild(input);
-      done();
+      try {
+        const input = document.createElement('textarea');
+        input.value = code;
+        input.setAttribute('readonly', '');
+        input.style.position = 'fixed';
+        input.style.opacity = '0';
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand('copy');
+        document.body.removeChild(input);
+        done();
+      } catch (err) {
+        done('复制失败');
+      }
     }
+
+    (function loadConfig() {
+      try {
+        const cached = localStorage.getItem(CONFIG_CACHE_KEY);
+        if (cached) renderExchanges(JSON.parse(cached));
+      } catch (_) {}
+
+      fetch(`./config.json?v=${CONFIG_VERSION}`, { cache: 'no-store' })
+        .then(res => res.ok ? res.json() : Promise.reject(new Error(res.status)))
+        .then(data => {
+          renderExchanges(data);
+          try { localStorage.setItem(CONFIG_CACHE_KEY, JSON.stringify(data)); } catch (_) {}
+        })
+        .catch(err => {
+          console.warn('config.json 加载失败，保留静态兜底或缓存:', err);
+        });
+    })();
   </script>
   <script src="/analytics.js" defer></script>
 </body>
