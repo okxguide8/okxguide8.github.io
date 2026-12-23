@@ -1,126 +1,126 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T03:02:20.172461+08:00",
+  "generated_at": "2026-12-23T13:39:19.659219+08:00",
   "items": [
     {
-      "title": "BTC跌破45000美元，日内下跌 1.26%",
-      "url": "https://www.panewslab.com/zh/articles/01a29ecb-6d43-730e-9f2d-0754fabc5566",
+      "title": "币安研究院：Anthropic对比特币后量子升级审查并非突破，9项要点5项已在推进",
+      "url": "https://www.panewslab.com/zh/articles/01a2a168-cbb8-731d-b718-a647987b4d5a",
       "source": "PANews",
-      "published": "2026-12-23T01:27:41+08:00",
-      "summary": "PANews 12月23日消息，欧易OKX行情显示，BTC刚刚跌破45000美元，现报44991.50美元/枚，日内下跌 1.26%。",
+      "published": "2026-12-23T13:38:49+08:00",
+      "summary": "PANews 12月23日消息，币安研究院（Binance Research）发文称，Anthropic此前发布了一系列密码学研究笔记，其中包括一份针对比特币拟议后量子升级方案的17章审查报告。币安研究院将报告提出的9项主要问题与比特币开发…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，欧易OKX行情显示，BTC刚刚跌破45000美元，现报44991.50美元/枚，日内下跌 1.26%。</p>"
+      "content": "<p>PANews 12月23日消息，币安研究院（Binance Research）发文称，Anthropic此前发布了一系列密码学研究笔记，其中包括一份针对比特币拟议后量子升级方案的17章审查报告。币安研究院将报告提出的9项主要问题与比特币开发者公开开展的工作进行对照后发现，其中3项已在最新设计中得到处理，2项已有开发工作正在推进，另外4项则提供了有价值的补充，包括安全性证明、改进测试用例及提升代码运行速度。</p> <p>币安研究认为，Anthropic的审查并非突破性发现，而是对比特币现有后量子升级工作的进一步验证，并提供了一些有助于改进方案的工具。相关研究笔记已免费公开，供比特币开发者使用。</p>"
     },
     {
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "KiloEx已完成Base网络服务关闭，相关仓位及Vault存款已结算返还",
+      "url": "https://www.panewslab.com/zh/articles/01a2a164-299a-72de-9d64-022a98b5da8d",
+      "source": "PANews",
+      "published": "2026-12-23T13:33:45+08:00",
+      "summary": "PANews 12月23日消息，去中心化永续合约交易平台KiloEx发文称，已于2026年12月19日完成Base网络服务关闭。该网络上所有未平仓交易头寸均已平仓，Vault存款已完成结算，相关资产已直接返还至用户钱包，Base网络上的交易…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，去中心化永续合约交易平台KiloEx发文称，已于2026年12月19日完成Base网络服务关闭。该网络上所有未平仓交易头寸均已平仓，Vault存款已完成结算，相关资产已直接返还至用户钱包，Base网络上的交易、存款和提现服务也已永久停止。</p> <p>此次关闭仅涉及Base网络，KiloEx在其他受支持网络上的服务不受影响。用户可通过钱包余额或交易记录确认资产返还情况，无需对已结算的仓位及Vault存款采取进一步操作。</p>"
+    },
+    {
+      "title": "星展银行向OKX存入1,900枚ETH，约合289万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a15f-6d06-72e9-9bd4-b3da4f30f734",
+      "source": "PANews",
+      "published": "2026-12-23T13:28:35+08:00",
+      "summary": "PANews 12月23日消息，据Onchain Lens监测，星展银行（DBS Bank）在21分钟前向OKX存入1,900枚ETH（289万美元）。此前该银行还向GSR转移540枚ETH（79.169万美元），并向Amber Group…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据Onchain Lens监测，星展银行（DBS Bank）在21分钟前向OKX存入1,900枚ETH（289万美元）。此前该银行还向GSR转移540枚ETH（79.169万美元），并向Amber Group转移100万枚USDC。</p>"
+    },
+    {
+      "title": "阿布扎比AI初创公司Open Innovation寻求以约30亿美元估值出售股份",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14f-718d-74cd-be3b-d8c3f165f185",
+      "source": "PANews",
+      "published": "2026-12-23T13:11:07+08:00",
+      "summary": "PANews 12月23日消息，据财联社引援外媒报道，总部位于阿联酋阿布扎比的人工智能初创公司Open Innovation AI正寻求以约30亿美元的估值出售部分股权。报道指出，若此次股权出售顺利达成，该公司将跻身海湾地区估值最高的初创企…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据财联社引援外媒报道，总部位于阿联酋阿布扎比的人工智能初创公司Open Innovation AI正寻求以约30亿美元的估值出售部分股权。报道指出，若此次股权出售顺利达成，该公司将跻身海湾地区估值最高的初创企业行列。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流出 3250.05 万美元，贝莱德 ETHA 净流出 3250.05 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14e-9e51-731d-8db2-0dd35487e16e",
+      "source": "PANews",
+      "published": "2026-12-23T13:10:13+08:00",
+      "summary": "PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）以太坊现货 ETF 总净流出 3250.05 万美元。 昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）以太坊现货 ETF 总净流出 3250.05 万美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流出为 3250.05 万美元，目前 ETHA 历史总净流入达 107.82 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 75.34 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.04%，历史累计净流入已达 105.78 亿美元。</p>"
+    },
+    {
+      "title": "比特币现货ETF昨日总净流出7738.39万美元，Bitwise BITB净流出4500.91万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14e-652b-7329-8069-28239a80bc6e",
+      "source": "PANews",
+      "published": "2026-12-23T13:09:59+08:00",
+      "summary": "PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）比特币现货 ETF 总净流出 7738.39 万美元。 昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF I…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）比特币现货 ETF 总净流出 7738.39 万美元。<br>\n昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 834.69 万美元，目前 IBIT 历史总净流入达 594.63 亿美元。<br>\n其次为 摩根士丹利 ETF MSBT，单日净流入为 716.55 万美元，目前 MSBT 历史总净流入达 8.63 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为 Bitwise ETF BITB，单日净流出为 4500.91 万美元，目前 BITB 历史总净流入达 17.82 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 530.09 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.6%，历史累计净流入已达 487.76 亿美元。</p>"
+    },
+    {
+      "title": "Garrett向Binance存入3,050枚BNB，约合138万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14b-6373-728a-9432-39b3786a507c",
+      "source": "PANews",
+      "published": "2026-12-23T13:06:42+08:00",
+      "summary": "PANews 12月23日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin刚刚向Binance存入3,050枚BNB（138万美元）。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin刚刚向Binance存入3,050枚BNB（138万美元）。</p>"
+    },
+    {
+      "title": "OpenAI的GPT-5.6 Sol和GPT-5.6 Terra将于北京时间明日退役",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14a-09ff-768b-ad23-3df37c8d5989",
+      "source": "PANews",
+      "published": "2026-12-23T13:05:13+08:00",
+      "summary": "PANews 12月23日消息，据IT之家引援OpenAI官方公告，GPT-5.6 Sol和GPT-5.6 Terra两款AI模型将于太平洋时间12月23日上午10点（北京时间12月24日凌晨2点）退休下线。GPT-5.6系列于今年7月9日…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据IT之家引援OpenAI官方公告，GPT-5.6 Sol和GPT-5.6 Terra两款AI模型将于太平洋时间12月23日上午10点（北京时间12月24日凌晨2点）退休下线。GPT-5.6系列于今年7月9日发布，包括旗舰Sol、均衡型Terra和高性价比Luna，下线时共上线约167天。</p> <p>下线后，ChatGPT聊天中的GPT-5.6 Sol将停用；ChatGPT工作和Codex中Sol与Terra停用，Luna保留；OpenAI API退役页面未标注gpt-5.6-sol和gpt-5.6-terra的日期；Daybreak Blue在23日后仍可访问GPT-5.6 Sol。此次退役引发部分用户不满，开发者社区出现请愿希望保留Sol，签名已超1600个。</p>"
+    },
+    {
+      "title": "香港证监会披露虚拟资产券商年内发生6起网络安全事故",
+      "url": "https://www.panewslab.com/zh/articles/01a2a142-0853-7688-8dbf-630251221f62",
+      "source": "PANews",
+      "published": "2026-12-23T12:56:29+08:00",
+      "summary": "PANews 12月23日消息，据南华早报报道，香港证监会中介机构部执行董事叶志衡披露，截至2026年12月21日，香港持牌机构年内共发生56宗网络安全事故，较2025年的12宗增加逾3倍，包括账户入侵20宗、勒索软件攻击11宗、信息泄露1…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据南华早报报道，香港证监会中介机构部执行董事叶志衡披露，截至2026年12月21日，香港持牌机构年内共发生56宗网络安全事故，较2025年的12宗增加逾3倍，包括账户入侵20宗、勒索软件攻击11宗、信息泄露10宗；其中持牌虚拟资产券商今年发生6宗网络安全事故，已造成客户虚拟资产损失。</p> <p>香港证监会已启动对传统后量子密码学（PQC）的内部研究与测试，以应对AI和量子计算带来的密码安全挑战。叶志衡称，近期部分事故疑似涉及微软IIS漏洞，证监会已要求金融机构立即排查并修复，最迟须于12月24日完成。受此影响，香港部分金融从业者被要求取消圣诞假期、留守监控系统防范黑客攻击。</p>"
+    },
+    {
+      "title": "Vitalik：以太坊隐私账户抽象移动端零知识证明耗时预计仅需数秒",
+      "url": "https://www.panewslab.com/zh/articles/01a2a140-bc1e-75b7-8fa8-6b65b7070927",
+      "source": "PANews",
+      "published": "2026-12-23T12:55:03+08:00",
+      "summary": "PANews 12月23日消息，以太坊联合创始人Vitalik Buterin在回应隐私账户抽象方案的移动端证明耗时问题时表示，预计仅需个位数秒，实际耗时主要取决于交易传播和上链确认。他指出，可将目前用于共识层递归证明 STARK 的相同代…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，以太坊联合创始人Vitalik Buterin在回应隐私账户抽象方案的移动端证明耗时问题时表示，预计仅需个位数秒，实际耗时主要取决于交易传播和上链确认。他指出，可将目前用于共识层递归证明 STARK 的相同代码移植至移动设备，该代码在笔记本电脑上的证明耗时为数百毫秒。</p> <p>此前消息，<a href=\"https://www.panewslab.com/zh/articles/01a29e32-07d5-77ed-afc5-e8f7b08511f8\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Vitalik表示，EIP-8288落地后以太坊将支持隐私账户抽象。</a></p>"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-23T01:15:35+08:00",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2.jpg",
-      "image_local": "assets/newsbot/img/0e8ff8d935e45ac9.jpg",
-      "content": "<p></p><p>Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.</p>"
+      "published": "2026-12-23T12:07:23+08:00",
+      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers cou…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
+      "image_local": "assets/newsbot/img/29472b74dec4fbf8.jpg",
+      "content": "<p></p><p>Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.</p>"
     },
     {
-      "title": "Lavarage公布赔偿方案：受影响质押者可全额提回被盗前余额",
-      "url": "https://www.panewslab.com/zh/articles/01a29e79-50ec-7243-985f-191ab78c410a",
-      "source": "PANews",
-      "published": "2026-12-22T23:58:00+08:00",
-      "summary": "PANews 12月22日消息，Solana生态DeFi协议Lavarage在X平台公布12月14日被盗事件的恢复方案，称借贷池重新开放后，SOL和USDC借贷池中所有受影响的外部质押者均可照常解除质押并全额（100.00%）提回12月14…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，Solana生态DeFi协议Lavarage在X平台公布12月14日被盗事件的恢复方案，称借贷池重新开放后，SOL和USDC借贷池中所有受影响的外部质押者均可照常解除质押并全额（100.00%）提回12月14日被盗前的原有余额，队列中的待处理提款也将另行全额申领，无需承担折价或等待被盗资产追回。为保障外部用户优先全额退出，Lavarage团队及同意配合的密切合作伙伴已推迟提取自有池内余额。官方同时提醒不存在恢复代币、空投或申领入口，谨防钓鱼诈骗。</p>"
-    },
-    {
-      "title": "Galaxy Digital拟就1亿美元BitGo案裁决提起上诉",
-      "url": "https://www.panewslab.com/zh/articles/01a29e78-ec86-7702-91f1-cb1d4eca47b2",
-      "source": "PANews",
-      "published": "2026-12-22T23:57:34+08:00",
-      "summary": "PANews 12月22日消息，据Cointelegraph报道，Galaxy Digital在向美国证券交易委员会（SEC）提交的Form 8-K文件中披露，其不同意特拉华州衡平法院于12月21日作出的判令其向BitGo支付1亿美元赔偿金…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据Cointelegraph报道，Galaxy Digital在向美国证券交易委员会（SEC）提交的Form 8-K文件中披露，其不同意特拉华州衡平法院于12月21日作出的判令其向BitGo支付1亿美元赔偿金及利息的裁决，并计划在法院作出最终判决后提起上诉。此前，特拉华州衡平法院裁定Galaxy Digital于2022年8月单方面终止与BitGo的12亿美元并购协议构成违约。</p>"
-    },
-    {
-      "title": "Jupiter发起ASR投票，季度奖励拟减半至2500万枚JUP",
-      "url": "https://www.panewslab.com/zh/articles/01a29e78-131c-74f5-93df-ad57bbbaac9f",
-      "source": "PANews",
-      "published": "2026-12-22T23:56:39+08:00",
-      "summary": "PANews 12月22日消息，JupiterDAO在X平台发文称，已开启将活跃质押奖励（ASR）延续至2027年底或终止该计划的治理投票，为期5天。目前ASR资金仅覆盖至2026年第四季度末，提案拟动用已流通的DAO热钱包资金（合计1亿枚…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，JupiterDAO在X平台发文称，已开启将活跃质押奖励（ASR）延续至2027年底或终止该计划的治理投票，为期5天。目前ASR资金仅覆盖至2026年第四季度末，提案拟动用已流通的DAO热钱包资金（合计1亿枚JUP）提供支持，并将季度奖励减半至2500万枚JUP，以维持供应纪律并消除压制币价的基差交易。另据SolanaFloor披露，减半后质押收益率将从约18.00%降至约8.80%；Litterbox投票将于2027年第一季度启动。</p>"
-    },
-    {
-      "title": "Formation与DigiFT拟将SBI日本高股息股票基金代币引入Solana DeFi",
-      "url": "https://www.panewslab.com/zh/articles/01a29e66-c633-7226-a7d8-15470f7be6af",
-      "source": "PANews",
-      "published": "2026-12-22T23:37:45+08:00",
-      "summary": "PANews 12月22日消息，据官方公告，Formation与DigiFT计划推出以SBI日本高股息股票策略代币JX为基础的封装代币fJX，设计为由JX提供1:1支持，预计成为Formation应用于2027年第一季度上线时的首批市场之一…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，据官方公告，Formation与DigiFT计划推出以SBI日本高股息股票策略代币JX为基础的封装代币fJX，设计为由JX提供1:1支持，预计成为Formation应用于2027年第一季度上线时的首批市场之一。JX由DigiFT在Solana发行，对应SBI资产管理公司管理的日本高股息股票基金策略，目前已通过DigiFT提供。fJX计划支持合格用户在Solana上进行交易、提供流动性及用作抵押品，具体开放范围受地区及资格限制。fJX与JX为不同代币，并非由DigiFT或SBI全球资产管理公司发行或担保。</p>"
-    },
-    {
-      "title": "Vitalik：隐私账户抽象可隐藏账户策略，监护人无法看到用户资产",
-      "url": "https://www.panewslab.com/zh/articles/01a29e65-d1eb-733a-9887-55aefe3dcac3",
-      "source": "PANews",
-      "published": "2026-12-22T23:36:42+08:00",
-      "summary": "PANews 12月22日消息，Vitalik Buterin 在 X 发帖补充隐私账户抽象（private AA）的更多优势：可以完全隐藏账户策略，包括账户是单签还是多签、哪些签名者处于活跃状态，以及采用 leanSPHINCS 还是基于…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，Vitalik Buterin 在 X 发帖补充隐私账户抽象（private AA）的更多优势：可以完全隐藏账户策略，包括账户是单签还是多签、哪些签名者处于活跃状态，以及采用 leanSPHINCS 还是基于格的签名方案等；支持社交恢复，且监护人无法看到用户资产；无论策略多复杂，Gas 成本都极低，使用 leanPCS 时约 2 万至 4 万，未来使用 leanSTARK 时可能降至约 5000；此外，同一密钥还有机会控制参与其中的 L2 上的账户和票据。</p> <p>Vitalik 表示，该方案能同时实现强隐私、安全与良好的用户体验，且只是对 EIP-8141 和 EIP-8288 的自然附加，体现了这两项提案的通用性；技术上只需对 recent roots 做小幅调整，将状态根存入缓冲区，以适配 EIP-8141 的内存池。</p> <p>Vitalik 今晚早些时候表示，<a href=\"https://www.panewslab.com/zh/articles/01a29e32-07d5-77ed-afc5-e8f7b08511f8\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">EIP-8288 落地后以太坊将支持隐私账户抽象</a>。</p>"
-    },
-    {
-      "title": "过去24小时全网合约爆仓2.65亿美元，主爆多单",
-      "url": "https://www.panewslab.com/zh/articles/01a29e5f-aed0-7551-ba7e-85713008c6bd",
-      "source": "PANews",
-      "published": "2026-12-22T23:30:00+08:00",
-      "summary": "PANews 12月22日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.65亿美元，其中多单爆仓1.72亿美元，空单爆仓9273.56万美元。BTC爆仓总金额8372.60万美元，ETH爆仓总金额6463.38万…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓2.65亿美元，其中多单爆仓1.72亿美元，空单爆仓9273.56万美元。BTC爆仓总金额8372.60万美元，ETH爆仓总金额6463.38万美元。最大单笔爆仓单发生在HYPERLIQUID-BTC-USD，价值232.68万美元。</p>"
-    },
-    {
-      "title": "Kraken上线实物原油代币WTIC现货交易",
-      "url": "https://www.panewslab.com/zh/articles/01a29e5c-2770-73dc-b8bd-b07f56690047",
-      "source": "PANews",
-      "published": "2026-12-22T23:26:09+08:00",
-      "summary": "PANews 12月22日消息，Kraken旗下上币账号Kraken Listings在X平台发帖称，原油代币WTIC现已正式上线Kraken现货市场。WTIC由Energy Substantiation发行，每枚代币代表1桶西德克萨斯中质…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，Kraken旗下上币账号Kraken Listings在X平台发帖称，原油代币WTIC现已正式上线Kraken现货市场。WTIC由Energy Substantiation发行，每枚代币代表1桶西德克萨斯中质原油（WTI），由库存实物原油1比1背书并支持赎回，无资金费率或展期成本。</p>"
-    },
-    {
-      "title": "TON Strategy CFO兼COO与总法律顾问将于1月31日离任",
-      "url": "https://www.panewslab.com/zh/articles/01a29e52-5bef-76bd-a52d-71dea37e68c0",
-      "source": "PANews",
-      "published": "2026-12-22T23:15:27+08:00",
-      "summary": "PANews 12月22日消息，纳斯达克上市数字资产财库公司TON Strategy（TONX）宣布高管过渡计划。首席财务官兼首席运营官Sarah Olsen与总法律顾问兼公司秘书Mary Marbach预计于2027年1月31日离任。两人…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，纳斯达克上市数字资产财库公司TON Strategy（TONX）宣布高管过渡计划。首席财务官兼首席运营官Sarah Olsen与总法律顾问兼公司秘书Mary Marbach预计于2027年1月31日离任。两人将在过渡期内协助交接，董事会通过下属委员会监督继任程序。公司表示将继续运营GRAM财库并支持TON生态，同时重申资本配置框架：当股价较净资产价值（NAV）明显折价时，择机回购普通股。</p>"
-    },
-    {
-      "title": "美国CFTC起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令",
-      "url": "https://www.panewslab.com/zh/articles/01a29e4d-5dc9-7546-92af-5b5fd8b54614",
-      "source": "PANews",
-      "published": "2026-12-22T23:10:00+08:00",
-      "summary": "PANews 12月22日消息，美国商品期货交易委员会（CFTC）起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月22日消息，美国商品期货交易委员会（CFTC）起诉加利福尼亚州，寻求阻止该州对Kalshi实施事件合约交易禁令。</p>"
-    },
-    {
-      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-22T22:04:58+08:00",
-      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an in…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png",
-      "image_local": "assets/newsbot/img/8abd581c1193a506.jpg",
-      "content": "<p></p><p>Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.</p>"
+      "published": "2026-12-23T08:55:18+08:00",
+      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concer…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg",
+      "image_local": "assets/newsbot/img/71444c3000d7a39d.jpg",
+      "content": "<p></p><p>The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.</p>"
     }
   ]
 }

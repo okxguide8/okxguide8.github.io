@@ -1,8 +1,128 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T03:02:21.447040+08:00",
+  "generated_at": "2026-12-23T13:39:20.596155+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "币安研究院：Anthropic对比特币后量子升级审查并非突破，9项要点5项已在推进",
+      "url": "https://www.panewslab.com/zh/articles/01a2a168-cbb8-731d-b718-a647987b4d5a",
+      "source": "PANews",
+      "published": "2026-12-23T13:38:49+08:00",
+      "summary": "PANews 12月23日消息，币安研究院（Binance Research）发文称，Anthropic此前发布了一系列密码学研究笔记，其中包括一份针对比特币拟议后量子升级方案的17章审查报告。币安研究院将报告提出的9项主要问题与比特币开发…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，币安研究院（Binance Research）发文称，Anthropic此前发布了一系列密码学研究笔记，其中包括一份针对比特币拟议后量子升级方案的17章审查报告。币安研究院将报告提出的9项主要问题与比特币开发者公开开展的工作进行对照后发现，其中3项已在最新设计中得到处理，2项已有开发工作正在推进，另外4项则提供了有价值的补充，包括安全性证明、改进测试用例及提升代码运行速度。</p> <p>币安研究认为，Anthropic的审查并非突破性发现，而是对比特币现有后量子升级工作的进一步验证，并提供了一些有助于改进方案的工具。相关研究笔记已免费公开，供比特币开发者使用。</p>"
+    },
+    {
+      "title": "KiloEx已完成Base网络服务关闭，相关仓位及Vault存款已结算返还",
+      "url": "https://www.panewslab.com/zh/articles/01a2a164-299a-72de-9d64-022a98b5da8d",
+      "source": "PANews",
+      "published": "2026-12-23T13:33:45+08:00",
+      "summary": "PANews 12月23日消息，去中心化永续合约交易平台KiloEx发文称，已于2026年12月19日完成Base网络服务关闭。该网络上所有未平仓交易头寸均已平仓，Vault存款已完成结算，相关资产已直接返还至用户钱包，Base网络上的交易…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，去中心化永续合约交易平台KiloEx发文称，已于2026年12月19日完成Base网络服务关闭。该网络上所有未平仓交易头寸均已平仓，Vault存款已完成结算，相关资产已直接返还至用户钱包，Base网络上的交易、存款和提现服务也已永久停止。</p> <p>此次关闭仅涉及Base网络，KiloEx在其他受支持网络上的服务不受影响。用户可通过钱包余额或交易记录确认资产返还情况，无需对已结算的仓位及Vault存款采取进一步操作。</p>"
+    },
+    {
+      "title": "星展银行向OKX存入1,900枚ETH，约合289万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a15f-6d06-72e9-9bd4-b3da4f30f734",
+      "source": "PANews",
+      "published": "2026-12-23T13:28:35+08:00",
+      "summary": "PANews 12月23日消息，据Onchain Lens监测，星展银行（DBS Bank）在21分钟前向OKX存入1,900枚ETH（289万美元）。此前该银行还向GSR转移540枚ETH（79.169万美元），并向Amber Group…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据Onchain Lens监测，星展银行（DBS Bank）在21分钟前向OKX存入1,900枚ETH（289万美元）。此前该银行还向GSR转移540枚ETH（79.169万美元），并向Amber Group转移100万枚USDC。</p>"
+    },
+    {
+      "title": "阿布扎比AI初创公司Open Innovation寻求以约30亿美元估值出售股份",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14f-718d-74cd-be3b-d8c3f165f185",
+      "source": "PANews",
+      "published": "2026-12-23T13:11:07+08:00",
+      "summary": "PANews 12月23日消息，据财联社引援外媒报道，总部位于阿联酋阿布扎比的人工智能初创公司Open Innovation AI正寻求以约30亿美元的估值出售部分股权。报道指出，若此次股权出售顺利达成，该公司将跻身海湾地区估值最高的初创企…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据财联社引援外媒报道，总部位于阿联酋阿布扎比的人工智能初创公司Open Innovation AI正寻求以约30亿美元的估值出售部分股权。报道指出，若此次股权出售顺利达成，该公司将跻身海湾地区估值最高的初创企业行列。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流出 3250.05 万美元，贝莱德 ETHA 净流出 3250.05 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14e-9e51-731d-8db2-0dd35487e16e",
+      "source": "PANews",
+      "published": "2026-12-23T13:10:13+08:00",
+      "summary": "PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）以太坊现货 ETF 总净流出 3250.05 万美元。 昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）以太坊现货 ETF 总净流出 3250.05 万美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流出为 3250.05 万美元，目前 ETHA 历史总净流入达 107.82 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 75.34 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.04%，历史累计净流入已达 105.78 亿美元。</p>"
+    },
+    {
+      "title": "比特币现货ETF昨日总净流出7738.39万美元，Bitwise BITB净流出4500.91万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14e-652b-7329-8069-28239a80bc6e",
+      "source": "PANews",
+      "published": "2026-12-23T13:09:59+08:00",
+      "summary": "PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）比特币现货 ETF 总净流出 7738.39 万美元。 昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF I…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 22 日）比特币现货 ETF 总净流出 7738.39 万美元。<br>\n昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 834.69 万美元，目前 IBIT 历史总净流入达 594.63 亿美元。<br>\n其次为 摩根士丹利 ETF MSBT，单日净流入为 716.55 万美元，目前 MSBT 历史总净流入达 8.63 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为 Bitwise ETF BITB，单日净流出为 4500.91 万美元，目前 BITB 历史总净流入达 17.82 亿美元。<br>\n截至发稿前，比特币现货 ETF 总资产净值为 530.09 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.6%，历史累计净流入已达 487.76 亿美元。</p>"
+    },
+    {
+      "title": "Garrett向Binance存入3,050枚BNB，约合138万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14b-6373-728a-9432-39b3786a507c",
+      "source": "PANews",
+      "published": "2026-12-23T13:06:42+08:00",
+      "summary": "PANews 12月23日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin刚刚向Binance存入3,050枚BNB（138万美元）。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin刚刚向Binance存入3,050枚BNB（138万美元）。</p>"
+    },
+    {
+      "title": "OpenAI的GPT-5.6 Sol和GPT-5.6 Terra将于北京时间明日退役",
+      "url": "https://www.panewslab.com/zh/articles/01a2a14a-09ff-768b-ad23-3df37c8d5989",
+      "source": "PANews",
+      "published": "2026-12-23T13:05:13+08:00",
+      "summary": "PANews 12月23日消息，据IT之家引援OpenAI官方公告，GPT-5.6 Sol和GPT-5.6 Terra两款AI模型将于太平洋时间12月23日上午10点（北京时间12月24日凌晨2点）退休下线。GPT-5.6系列于今年7月9日…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据IT之家引援OpenAI官方公告，GPT-5.6 Sol和GPT-5.6 Terra两款AI模型将于太平洋时间12月23日上午10点（北京时间12月24日凌晨2点）退休下线。GPT-5.6系列于今年7月9日发布，包括旗舰Sol、均衡型Terra和高性价比Luna，下线时共上线约167天。</p> <p>下线后，ChatGPT聊天中的GPT-5.6 Sol将停用；ChatGPT工作和Codex中Sol与Terra停用，Luna保留；OpenAI API退役页面未标注gpt-5.6-sol和gpt-5.6-terra的日期；Daybreak Blue在23日后仍可访问GPT-5.6 Sol。此次退役引发部分用户不满，开发者社区出现请愿希望保留Sol，签名已超1600个。</p>"
+    },
+    {
+      "title": "香港证监会披露虚拟资产券商年内发生6起网络安全事故",
+      "url": "https://www.panewslab.com/zh/articles/01a2a142-0853-7688-8dbf-630251221f62",
+      "source": "PANews",
+      "published": "2026-12-23T12:56:29+08:00",
+      "summary": "PANews 12月23日消息，据南华早报报道，香港证监会中介机构部执行董事叶志衡披露，截至2026年12月21日，香港持牌机构年内共发生56宗网络安全事故，较2025年的12宗增加逾3倍，包括账户入侵20宗、勒索软件攻击11宗、信息泄露1…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，据南华早报报道，香港证监会中介机构部执行董事叶志衡披露，截至2026年12月21日，香港持牌机构年内共发生56宗网络安全事故，较2025年的12宗增加逾3倍，包括账户入侵20宗、勒索软件攻击11宗、信息泄露10宗；其中持牌虚拟资产券商今年发生6宗网络安全事故，已造成客户虚拟资产损失。</p> <p>香港证监会已启动对传统后量子密码学（PQC）的内部研究与测试，以应对AI和量子计算带来的密码安全挑战。叶志衡称，近期部分事故疑似涉及微软IIS漏洞，证监会已要求金融机构立即排查并修复，最迟须于12月24日完成。受此影响，香港部分金融从业者被要求取消圣诞假期、留守监控系统防范黑客攻击。</p>"
+    },
+    {
+      "title": "Vitalik：以太坊隐私账户抽象移动端零知识证明耗时预计仅需数秒",
+      "url": "https://www.panewslab.com/zh/articles/01a2a140-bc1e-75b7-8fa8-6b65b7070927",
+      "source": "PANews",
+      "published": "2026-12-23T12:55:03+08:00",
+      "summary": "PANews 12月23日消息，以太坊联合创始人Vitalik Buterin在回应隐私账户抽象方案的移动端证明耗时问题时表示，预计仅需个位数秒，实际耗时主要取决于交易传播和上链确认。他指出，可将目前用于共识层递归证明 STARK 的相同代…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月23日消息，以太坊联合创始人Vitalik Buterin在回应隐私账户抽象方案的移动端证明耗时问题时表示，预计仅需个位数秒，实际耗时主要取决于交易传播和上链确认。他指出，可将目前用于共识层递归证明 STARK 的相同代码移植至移动设备，该代码在笔记本电脑上的证明耗时为数百毫秒。</p> <p>此前消息，<a href=\"https://www.panewslab.com/zh/articles/01a29e32-07d5-77ed-afc5-e8f7b08511f8\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Vitalik表示，EIP-8288落地后以太坊将支持隐私账户抽象。</a></p>"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-23T12:07:23+08:00",
+      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers cou…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
+      "image_local": "assets/newsbot/img/29472b74dec4fbf8.jpg",
+      "content": "<p></p><p>Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.</p>"
+    },
+    {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-23T08:55:18+08:00",
+      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concer…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg",
+      "image_local": "assets/newsbot/img/71444c3000d7a39d.jpg",
+      "content": "<p></p><p>The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.</p>"
+    },
     {
       "title": "BTC跌破45000美元，日内下跌 1.26%",
       "url": "https://www.panewslab.com/zh/articles/01a29ecb-6d43-730e-9f2d-0754fabc5566",
