@@ -190,14 +190,14 @@
     }
 
     .container {
-      max-width: 880px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 36px 20px 80px;
     }
     .hero-banner {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 32px 24px;
       margin-bottom: 36px;
       text-align: center;
@@ -236,7 +236,7 @@
 
     .exchange-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
       gap: 16px;
       text-align: left;
       margin-top: 15px;
@@ -245,21 +245,82 @@
       .exchange-grid { grid-template-columns: 1fr; }
       .hero-title { font-size: 1.5rem; }
     }
+
+    /* 品牌主题变量 */
     .ex-card {
+      --brand-bg: #111318;
+      --brand-fg: #ffffff;
+      --brand-glow: rgba(39, 82, 231, 0.35);
+      --brand-accent: var(--accent);
       background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
-      transition: border-color 0.2s, transform 0.2s;
+      gap: 14px;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
     }
     .ex-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
+      border-color: var(--brand-accent);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px -10px var(--brand-glow);
     }
+
+    .ex-card[data-brand="okx"],
+    .ex-card[data-brand="okx_download"] {
+      --brand-bg: #0f1115;
+      --brand-fg: #ffffff;
+      --brand-accent: #111111;
+      --brand-glow: rgba(17, 17, 17, 0.38);
+    }
+    @media (prefers-color-scheme: dark) {
+      .ex-card[data-brand="okx"],
+      .ex-card[data-brand="okx_download"] {
+        --brand-bg: #f3f5f8;
+        --brand-fg: #0b0e11;
+        --brand-accent: #e5e9f0;
+        --brand-glow: rgba(243, 245, 248, 0.28);
+      }
+    }
+    .ex-card[data-brand="binance"] {
+      --brand-bg: linear-gradient(135deg, #f3ba2f 0%, #f7cb52 100%);
+      --brand-fg: #121417;
+      --brand-accent: #f3ba2f;
+      --brand-glow: rgba(243, 186, 47, 0.45);
+    }
+    .ex-card[data-brand="bitget"] {
+      --brand-bg: linear-gradient(135deg, #00c4d4 0%, #0099ff 100%);
+      --brand-fg: #06131a;
+      --brand-accent: #00b8d9;
+      --brand-glow: rgba(0, 196, 212, 0.45);
+    }
+    .ex-card[data-brand="gate"] {
+      --brand-bg: linear-gradient(135deg, #17e6a1 0%, #2354e6 100%);
+      --brand-fg: #ffffff;
+      --brand-accent: #2354e6;
+      --brand-glow: rgba(35, 84, 230, 0.42);
+    }
+    .ex-card[data-brand="htx"] {
+      --brand-bg: linear-gradient(135deg, #1a6dff 0%, #0b3fd6 100%);
+      --brand-fg: #ffffff;
+      --brand-accent: #1a6dff;
+      --brand-glow: rgba(26, 109, 255, 0.45);
+    }
+    .ex-card[data-brand="bybit"] {
+      --brand-bg: linear-gradient(135deg, #ff9b1a 0%, #f57c00 100%);
+      --brand-fg: #14110b;
+      --brand-accent: #f7931a;
+      --brand-glow: rgba(247, 147, 26, 0.45);
+    }
+    .ex-card[data-brand="weex"] {
+      --brand-bg: linear-gradient(135deg, #7c5cff 0%, #4b32e6 100%);
+      --brand-fg: #ffffff;
+      --brand-accent: #7c5cff;
+      --brand-glow: rgba(124, 92, 255, 0.45);
+    }
+
     .ex-header {
       display: flex;
       justify-content: space-between;
@@ -267,7 +328,30 @@
       gap: 8px;
       margin-bottom: 8px;
     }
-    .ex-name { font-size: 1.1rem; font-weight: 800; color: var(--text); }
+    .ex-brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .ex-logo-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--brand-bg);
+      color: var(--brand-fg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14);
+    }
+    .ex-name {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+    }
     .ex-badge {
       font-size: 0.72rem;
       padding: 2px 8px;
@@ -281,7 +365,7 @@
     .code-box {
       background: var(--card-bg);
       border: 1px dashed var(--border);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 8px 12px;
       display: flex;
       justify-content: space-between;
@@ -293,26 +377,83 @@
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 3px 9px;
-      border-radius: 4px;
+      padding: 3px 10px;
+      border-radius: 5px;
       font-size: 0.76rem;
       cursor: pointer;
+      transition: all 0.2s ease;
     }
-    .btn-copy:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-copy:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* 高亮品牌按钮 + 悬停扫光/抬升/光晕特效 */
     .btn-main {
-      display: block;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
       width: 100%;
-      background: var(--primary);
-      color: var(--bg) !important;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 6px;
+      background: var(--brand-bg);
+      color: var(--brand-fg) !important;
+      font-weight: 800;
+      padding: 11px 16px;
+      border-radius: 9px;
       text-align: center;
       text-decoration: none !important;
-      font-size: 0.9rem;
-      transition: opacity 0.2s;
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+      box-shadow: 0 4px 14px -4px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.25);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
     }
-    .btn-main:hover { opacity: 0.85; }
+    .btn-main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 75%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.38) 50%, transparent 100%);
+      transform: skewX(-20deg);
+      transition: left 0.55s ease;
+      pointer-events: none;
+    }
+    .btn-main:hover {
+      transform: translateY(-2px) scale(1.015);
+      filter: brightness(1.06);
+      box-shadow: 0 10px 24px -4px var(--brand-glow), 0 0 0 2px color-mix(in srgb, var(--brand-accent) 45%, transparent);
+    }
+    .btn-main:hover::before {
+      left: 145%;
+    }
+    .btn-main:active {
+      transform: translateY(0) scale(0.99);
+    }
+    .btn-logo {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-arrow {
+      transition: transform 0.22s ease;
+    }
+    .btn-main:hover .btn-arrow {
+      transform: translateX(3px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ex-card, .btn-main, .btn-main::before, .btn-arrow, .btn-copy {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
 
     .content h2 {
       font-size: 1.4rem;
@@ -394,10 +535,13 @@
       <p class="hero-subtitle">规避搜索引擎仿冒钓鱼链接 · 核对实名认证与双端下载路径 · 注册后建议立即开启 2FA 与防钓鱼码</p>
 
       <div class="exchange-grid" id="exchange-grid">
-        <div class="ex-card">
+        <div class="ex-card" data-brand="okx">
           <div>
             <div class="ex-header">
-              <span class="ex-name">欧易 OKX</span>
+              <div class="ex-brand-wrap">
+                <span class="ex-logo-badge" aria-hidden="true"></span>
+                <span class="ex-name">欧易 OKX</span>
+              </div>
               <span class="ex-badge">20% 手续费返现</span>
             </div>
             <p class="ex-desc">国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。</p>
@@ -406,13 +550,20 @@
               <button type="button" class="btn-copy" data-code="39388355" data-key="okx">复制</button>
             </div>
           </div>
-          <a href="./article-okx.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="okx">查看 OKX 接入说明 →</a>
+          <a href="https://www.mitxcqvwnhj.com/join/39388355" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="okx">
+            <span class="btn-logo" aria-hidden="true"></span>
+            <span>前往 欧易 OKX 官方通道</span>
+            <span class="btn-arrow">→</span>
+          </a>
         </div>
 
-        <div class="ex-card">
+        <div class="ex-card" data-brand="binance">
           <div>
             <div class="ex-header">
-              <span class="ex-name">币安 Binance</span>
+              <div class="ex-brand-wrap">
+                <span class="ex-logo-badge" aria-hidden="true"></span>
+                <span class="ex-name">币安 Binance</span>
+              </div>
               <span class="ex-badge">全球交易量第一</span>
             </div>
             <p class="ex-desc">全球最大的加密货币交易所，深度极佳，币种最丰富。</p>
@@ -421,13 +572,20 @@
               <button type="button" class="btn-copy" data-code="S5AG1FYG" data-key="binance">复制</button>
             </div>
           </div>
-          <a href="./article-binance.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="binance">查看币安接入说明 →</a>
+          <a href="https://www.bsmkweb.net/join?ref=S5AG1FYG" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="binance">
+            <span class="btn-logo" aria-hidden="true"></span>
+            <span>前往 币安 Binance 官方通道</span>
+            <span class="btn-arrow">→</span>
+          </a>
         </div>
 
-        <div class="ex-card">
+        <div class="ex-card" data-brand="bitget">
           <div>
             <div class="ex-header">
-              <span class="ex-name">Bitget 交易所</span>
+              <div class="ex-brand-wrap">
+                <span class="ex-logo-badge" aria-hidden="true"></span>
+                <span class="ex-name">Bitget 交易所</span>
+              </div>
               <span class="ex-badge">20% 手续费返现</span>
             </div>
             <p class="ex-desc">全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。</p>
@@ -436,7 +594,11 @@
               <button type="button" class="btn-copy" data-code="71qu0451" data-key="bitget">复制</button>
             </div>
           </div>
-          <a href="./article-bitget.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="bitget">查看 Bitget 接入说明 →</a>
+          <a href="https://www.bitget.com/zh-CN/register?channelCode=71qu0451" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="bitget">
+            <span class="btn-logo" aria-hidden="true"></span>
+            <span>前往 Bitget 交易所 官方通道</span>
+            <span class="btn-arrow">→</span>
+          </a>
         </div>
       </div>
     </div>
@@ -533,8 +695,26 @@
   </div>
 
   <script>
-    const CONFIG_CACHE_KEY = 'exchange_config_cache_v2';
-    const CONFIG_VERSION = '20261224';
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v3';
+    const CONFIG_VERSION = '20261224-2';
+
+    const BRAND_SVG = {
+      okx: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="9.5" y="3" width="5" height="5" rx="1"/><rect x="16" y="3" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><rect x="9.5" y="16" width="5" height="5" rx="1"/><rect x="16" y="16" width="5" height="5" rx="1"/></svg>',
+      okx_download: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>',
+      binance: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.5 15.6 6.1 9.6 12.1 6 8.5 12 2.5Zm6 6 3.5 3.5L18 15.5 14.5 12 18 8.5ZM6 12l3.5 3.5L6 19 2.5 15.5 6 12Zm6 5.9 3.6-3.6 3.6 3.6L12 21.5l-7.2-7.2 3.6-3.6 3.6 3.6Z"/></svg>',
+      bitget: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.5 4.5h7.2l4.8 4.8-4.4 4.4 4.4 4.4-4.8 4.8H6.5l4.8-4.8-4.8-4.8 4.8-4.8-4.8-4.4Z"/></svg>',
+      gate: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="7.5"/><path d="M12 12h6.5"/></svg>',
+      htx: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.8c4.4 4.6 6.8 8.2 6.8 11.4a6.8 6.8 0 0 1-13.6 0c0-3.2 2.4-6.8 6.8-11.4Z"/></svg>',
+      bybit: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M4 5h10.5a4.5 4.5 0 0 1 1.6 8.7A4.8 4.8 0 0 1 14.8 23H4V5Zm4 3.5v4.5h6a2.25 2.25 0 0 0 0-4.5H8Zm0 7.8v3.2h6.3a2.2 2.2 0 0 0 0-4.4H8v1.2Z"/></svg>',
+      weex: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l4.2 12L12 9l4.8 9L21 6"/></svg>'
+    };
+
+    function createBrandSvg(key) {
+      const markup = BRAND_SVG[key] || BRAND_SVG.okx;
+      const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
+      const svg = doc.documentElement;
+      return svg && svg.nodeName.toLowerCase() === 'svg' ? document.importNode(svg, true) : null;
+    }
 
     function toggleMenu() {
       const navLinks = document.getElementById('navLinks');
@@ -576,20 +756,32 @@
     function buildCard(key, item) {
       const card = document.createElement('div');
       card.className = 'ex-card';
+      card.dataset.brand = key;
 
       const top = document.createElement('div');
       const header = document.createElement('div');
       header.className = 'ex-header';
 
+      const brandWrap = document.createElement('div');
+      brandWrap.className = 'ex-brand-wrap';
+
+      const logoBadge = document.createElement('span');
+      logoBadge.className = 'ex-logo-badge';
+      logoBadge.setAttribute('aria-hidden', 'true');
+      const headSvg = createBrandSvg(key);
+      if (headSvg) logoBadge.appendChild(headSvg);
+
       const nameEl = document.createElement('span');
       nameEl.className = 'ex-name';
       nameEl.textContent = item.name || key;
+
+      brandWrap.append(logoBadge, nameEl);
 
       const badgeEl = document.createElement('span');
       badgeEl.className = 'ex-badge';
       badgeEl.textContent = item.badge || '官方通道';
 
-      header.append(nameEl, badgeEl);
+      header.append(brandWrap, badgeEl);
 
       const descEl = document.createElement('p');
       descEl.className = 'ex-desc';
@@ -622,12 +814,41 @@
       linkEl.rel = 'noopener noreferrer nofollow';
       linkEl.referrerPolicy = 'no-referrer';
       linkEl.dataset.track = key;
-      linkEl.textContent = key === 'okx_download'
-        ? `立即下载 ${item.name || key} →`
-        : `前往 ${item.name || key} 官方通道 →`;
 
+      const btnLogo = document.createElement('span');
+      btnLogo.className = 'btn-logo';
+      btnLogo.setAttribute('aria-hidden', 'true');
+      const btnSvg = createBrandSvg(key);
+      if (btnSvg) btnLogo.appendChild(btnSvg);
+
+      const btnText = document.createElement('span');
+      btnText.textContent = key === 'okx_download'
+        ? `立即下载 ${item.name || key}`
+        : `前往 ${item.name || key} 官方通道`;
+
+      const btnArrow = document.createElement('span');
+      btnArrow.className = 'btn-arrow';
+      btnArrow.textContent = '→';
+
+      linkEl.append(btnLogo, btnText, btnArrow);
       card.append(top, linkEl);
       return card;
+    }
+
+    function hydrateStaticLogos() {
+      document.querySelectorAll('#exchange-grid .ex-card').forEach((card) => {
+        const key = card.dataset.brand || '';
+        const headBadge = card.querySelector('.ex-logo-badge');
+        if (headBadge && !headBadge.childElementCount) {
+          const svg = createBrandSvg(key);
+          if (svg) headBadge.appendChild(svg);
+        }
+        const btnLogo = card.querySelector('.btn-main .btn-logo');
+        if (btnLogo && !btnLogo.childElementCount) {
+          const svg = createBrandSvg(key);
+          if (svg) btnLogo.appendChild(svg);
+        }
+      });
     }
 
     function renderExchanges(data) {
@@ -687,6 +908,7 @@
     }
 
     (function loadConfig() {
+      hydrateStaticLogos();
       try {
         const cached = localStorage.getItem(CONFIG_CACHE_KEY);
         if (cached) renderExchanges(JSON.parse(cached));
