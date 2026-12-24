@@ -1,126 +1,126 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T02:53:23.913688+08:00",
+  "generated_at": "2026-12-24T13:42:11.034669+08:00",
   "items": [
     {
-      "title": "Sei：Sei Labs新Rust客户端完成后量子基准测试，未批处理约8万TPS",
-      "url": "https://www.panewslab.com/zh/articles/01a2a41c-5141-7274-998b-7ed4d3f1eb61",
+      "title": "分析师：XRP近30日交易所流出量约41.58亿枚，低于11月水平",
+      "url": "https://www.panewslab.com/zh/articles/01a2a691-47da-7133-bff6-8ca7c69b190f",
       "source": "PANews",
-      "published": "2026-12-24T02:14:02+08:00",
-      "summary": "PANews 12月24日消息，Sei在X平台发文称，Sei Labs已在新Rust客户端Axion上，按当前Sei主网规模（40个验证者、5个区域）运行完整的后量子ML-DSA-44测试。Sei称，未批处理时TPS约为8万（峰值8.17万…",
+      "published": "2026-12-24T13:41:08+08:00",
+      "summary": "PANews 12月24日消息，CryptoQuant分析师Arab Chain发文称，过去30天XRP从加密货币交易所流出约41.58亿枚，低于11月的约50亿枚，表明近期交易所提现活动有所放缓。 分交易所来看，OKX流出量约7.84亿枚…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月24日消息，Sei在X平台发文称，Sei Labs已在新Rust客户端Axion上，按当前Sei主网规模（40个验证者、5个区域）运行完整的后量子ML-DSA-44测试。Sei称，未批处理时TPS约为8万（峰值8.17万），批处理时约为26.5万。Sei还对比称，未批处理速度接近Solana 8验证者2.1万TPS原型的4倍，批处理超过12倍；Sei表示将推进后量子化。</p>"
+      "content": "<p>PANews 12月24日消息，CryptoQuant分析师Arab Chain发文称，过去30天XRP从加密货币交易所流出约41.58亿枚，低于11月的约50亿枚，表明近期交易所提现活动有所放缓。</p> <p>分交易所来看，OKX流出量约7.84亿枚，排名第一；币安约7.455亿枚，Bybit约6.076亿枚，位列第二、第三。Bitget、Upbit、Gate和KuCoin流出量分别约为1.136亿枚、8640万枚、8300万枚和6760万枚。持续流出意味着部分XRP持有者可能正将资产转至交易所外部钱包，但仅凭流出数据无法确认其具体持有或交易意图。</p>"
     },
     {
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "GoPlus：Apple设备证书校验漏洞CVE-2026-114015已修复，建议尽快更新",
+      "url": "https://www.panewslab.com/zh/articles/01a2a68f-43f3-729a-b3d3-36865e53f524",
+      "source": "PANews",
+      "published": "2026-12-24T13:38:56+08:00",
+      "summary": "PANews 12月24日消息，据GoPlus警报，Apple于12月21日修复了CVE-2026-114015，这是一个设备证书校验漏洞。处于流量路径上的攻击者可利用该漏洞拦截设备的网络流量，无需受害者点击或设备权限，只需位于受害者的网络…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据GoPlus警报，Apple于12月21日修复了CVE-2026-114015，这是一个设备证书校验漏洞。处于流量路径上的攻击者可利用该漏洞拦截设备的网络流量，无需受害者点击或设备权限，只需位于受害者的网络路径上；问题源于Apple对BoringSSL的集成，BoringSSL项目表示库本身不受影响。</p> <p>受影响设备包括iPhone、iPad、Mac、Apple Watch、Apple TV、Vision Pro和HomePod。目前尚未见在野利用报告，但公开验证代码已经出现。GoPlus建议不要连接不可信的公共Wi-Fi或陌生热点，并尽快更新至指定版本，包括iPhone/iPad的27.3.1、Mac的27.3.1等版本。</p>"
+    },
+    {
+      "title": "SOL Strategies自9月以来已出售约35%的SOL持仓，用于偿还债务",
+      "url": "https://www.panewslab.com/zh/articles/01a2a689-582f-77bc-b57f-452d43c5db49",
+      "source": "PANews",
+      "published": "2026-12-24T13:32:28+08:00",
+      "summary": "PANews 12月24日消息，据CoinDesk报道，纳斯达克上市的Solana财库公司SOL Strategies自9月底以来已出售约35%的SOL持仓以偿还债务。公司最新年报显示，其截至本财年末的年度亏损约1.02亿加元（约7100万…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据CoinDesk报道，纳斯达克上市的Solana财库公司SOL Strategies自9月底以来已出售约35%的SOL持仓以偿还债务。公司最新年报显示，其截至本财年末的年度亏损约1.02亿加元（约7100万美元），高于上一财年的约2400万美元；营运资金单独不足以满足当前资金需求，缺口接近2300万美元。</p> <p>SOL Strategies于12月4日出售约2.3万枚SOL，12月9日至16日出售约6.9万枚，并于12月21日再出售7万枚，套现约400万美元。目前公司持有约30.2万枚SOL，低于9月底的46.46万枚。此外，公司还以约20.8万枚SOL作为抵押，在Solana借贷平台Kamino借款约740万美元，抵押品面临清算风险。公司CEO Michael Hubbard称，债务将通过财库资金而非增发股票偿还。</p>"
+    },
+    {
+      "title": "分析师：比特币矿工收入指标Puell Multiple降至2022年12月以来最低",
+      "url": "https://www.panewslab.com/zh/articles/01a2a686-15f5-7160-a747-e6bec8ce81af",
+      "source": "PANews",
+      "published": "2026-12-24T13:28:55+08:00",
+      "summary": "PANews 12月24日消息，CryptoQuant分析师CryptoOnchain发文称，截至12月22日的比特币7日平均矿工收入指标Puell Multiple降至0.5679，低于前一周的0.6375，为2022年12月30日以来最…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，CryptoQuant分析师CryptoOnchain发文称，截至12月22日的比特币7日平均矿工收入指标Puell Multiple降至0.5679，低于前一周的0.6375，为2022年12月30日以来最低水平，较此前30日均值低23.8%。该指标通过每日新增比特币发行额（美元计价）与过去365日平均发行额的比值，衡量矿工收入水平。</p> <p>同期，币安BTC净流入约6140枚，日均约877枚；所有受追踪交易所合计净流出约1.38万枚BTC，日均净流出约1972枚。币安净流入主要集中在12月16日，当日流入5285枚，占当周净流入约86%。文章指出，目前矿工收入水平偏低，而币安资金流向与其他交易所整体净流出趋势相反。</p>"
+    },
+    {
+      "title": "比特币现货ETF昨日总净流入1982.42万美元，贝莱德IBIT净流入5865.20万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2a673-be86-7673-a59f-86964c29a575",
+      "source": "PANews",
+      "published": "2026-12-24T13:08:52+08:00",
+      "summary": "PANews 12月24日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 23 日）比特币现货 ETF 总净流入 1982.42 万美元。 昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF I…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 23 日）比特币现货 ETF 总净流入 1982.42 万美元。</p> <p>昨日单日净流入最多的比特币现货 ETF 为贝莱德 (Blackrock） ETF IBIT，单日净流入为 5865.20 万美元，目前 IBIT 历史总净流入达 595.22 亿美元。<br>\n其次为灰度 (Grayscale) 比特币迷你信托 ETF BTC，单日净流入为 520.81 万美元，目前 BTC 历史总净流入达 28.64 亿美元。<br>\n昨日单日净流出最多的比特币现货 ETF 为灰度（Grayscale）ETF GBTC，单日净流出为 3920.58 万美元，目前 GBTC 历史总净流出达 285.48 亿美元。</p> <p>截至发稿前，比特币现货 ETF 总资产净值为 539.84 亿美元，ETF 净资产比率（市值较比特币总市值占比）达 5.68%，历史累计净流入已达 487.95 亿美元。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流出 1372.80 万美元，仅贝莱德 ETHA净流出",
+      "url": "https://www.panewslab.com/zh/articles/01a2a674-23c5-73a9-9480-c6d7641a8760",
+      "source": "PANews",
+      "published": "2026-12-24T13:08:00+08:00",
+      "summary": "PANews 12月24日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 23 日）以太坊现货 ETF 总净流出 1372.80 万美元。 昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 23 日）以太坊现货 ETF 总净流出 1372.80 万美元。</p> <p>昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流出为 1372.80 万美元，目前 ETHA 历史总净流入达 107.69 亿美元。</p> <p>截至发稿前，以太坊现货 ETF 总资产净值为 75.86 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.07%，历史累计净流入已达 105.65 亿美元。</p>"
+    },
+    {
+      "title": "一新钱包12小时前从FalconX提取39.28万枚UNI，约合168万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2a670-70d2-71bf-9561-1ff618641724",
+      "source": "PANews",
+      "published": "2026-12-24T13:05:16+08:00",
+      "summary": "PANews 12月24日消息，据Lookonchain监测，一个新建钱包在12小时前从FalconX提取392,821枚UNI（168万美元）。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据Lookonchain监测，一个新建钱包在12小时前从FalconX提取392,821枚UNI（168万美元）。</p>"
+    },
+    {
+      "title": "土耳其加密交易所Paribu恢复提现，承诺承担1360万美元被盗损失",
+      "url": "https://www.panewslab.com/zh/articles/01a2a66b-9dfb-70bb-bcb0-aae76062d969",
+      "source": "PANews",
+      "published": "2026-12-24T13:00:00+08:00",
+      "summary": "PANews 12月24日消息，据The Defiant报道，土耳其加密货币交易所Paribu于12月23日恢复法币及加密货币提现。该平台12月22日晚遭遇热钱包攻击，39笔未经授权的转账导致约1360万美元资产被盗。Paribu表示将承担…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据The Defiant报道，土耳其加密货币交易所Paribu于12月23日恢复法币及加密货币提现。该平台12月22日晚遭遇热钱包攻击，39笔未经授权的转账导致约1360万美元资产被盗。Paribu表示将承担全部损失，用户账户余额不受影响。</p> <p>Paribu称，攻击发生期间交易业务未中断，仅暂时暂停充提服务。链上分析平台Bitquery追踪了其中18笔转账，涉及约910万美元资产；Paribu CEO Yasin Oral称，约990万美元被盗资产已追踪至17个以太坊地址。截至12月23日的链上监测，这些地址持有约6718枚ETH，尚未转出。</p>"
+    },
+    {
+      "title": "腾讯混元正式发布并开源Hy4.1 flash",
+      "url": "https://www.panewslab.com/zh/articles/01a2a669-5cf3-7268-87f2-2d6e349c469f",
+      "source": "PANews",
+      "published": "2026-12-24T12:57:32+08:00",
+      "summary": "PANews 12月24日消息，据财联社报道，腾讯混元正式发布并开源Hy4.1 flash。公测显示该版本相比Hy4 flash提速25%，同时总Token消耗减少30%以上。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据财联社报道，腾讯混元正式发布并开源Hy4.1 flash。公测显示该版本相比Hy4 flash提速25%，同时总Token消耗减少30%以上。</p>"
+    },
+    {
+      "title": "币安将为BB、JOE、MANTRA、RVN、SAGA、STRAX、TNSR和WAXP添加观察标签",
+      "url": "https://www.panewslab.com/zh/articles/01a2a665-caf9-70f8-a24c-c21259913d4c",
+      "source": "PANews",
+      "published": "2026-12-24T12:53:38+08:00",
+      "summary": "PANews 12月24日消息，据官方公告，根据最近的审核，币安将于2026年12月24日为以下代币添加观察标签：BounceBit（BB）、JOE（JOE）、MANTRA（MANTRA）、Ravencoin（RVN）、Saga（SAGA）…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月24日消息，据官方公告，根据最近的审核，币安将于2026年12月24日为以下代币添加观察标签：BounceBit（BB）、JOE（JOE）、MANTRA（MANTRA）、Ravencoin（RVN）、Saga（SAGA）、Xertra（STRAX）、Tensor（TNSR）、WAX（WAXP）。观察标签代币相较于其他上市代币可能有更高的波动性和风险，币安将密切观测并持续审查。交易这些带有观察标签的代币存在风险，这些代币可能已不再符合上币标准，有被下架的可能性。</p>"
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-24T02:08:28+08:00",
-      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a ta…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png",
-      "image_local": "assets/newsbot/img/aefec86b751c0122.jpg",
-      "content": "<p></p><p>The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.</p>"
+      "published": "2026-12-24T12:27:05+08:00",
+      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg",
+      "image_local": "assets/newsbot/img/e0c0d2dd69635d1f.jpg",
+      "content": "<p></p><p>A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.</p>"
     },
     {
-      "title": "Aave推出Stripe Bridge支持的虚拟账户，美用户可直接收发银行转账",
-      "url": "https://www.panewslab.com/zh/articles/01a2a3fe-07ef-7531-ba0c-b21005381a78",
-      "source": "PANews",
-      "published": "2026-12-24T01:40:57+08:00",
-      "summary": "PANews12月24日消息，据Crypto Briefing报道，DeFi借贷协议Aave推出由Stripe旗下Bridge支持的虚拟账户，使美国用户可通过Aave App直接收发银行转账。报道称，存入资金将自动转换为稳定币，年化收益率最…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews12月24日消息，据Crypto Briefing报道，DeFi借贷协议Aave推出由Stripe旗下Bridge支持的虚拟账户，使美国用户可通过Aave App直接收发银行转账。报道称，存入资金将自动转换为稳定币，年化收益率最高可达7.25%。</p>"
-    },
-    {
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-24T01:40:18+08:00",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 bill…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg",
-      "image_local": "assets/newsbot/img/38efcbf4a23512b0.jpg",
-      "content": "<p></p><p>Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.</p>"
-    },
-    {
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T01:14:51+08:00",
-      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementa…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png",
-      "image_local": "assets/newsbot/img/ea9dcc2639f772b1.jpg",
-      "content": "<p></p><p>The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.</p>"
-    },
-    {
-      "title": "Sei原生USDC及Circle跨链转账协议上线",
-      "url": "https://www.panewslab.com/zh/articles/01a2a3d8-f725-7743-9433-cb0a7073abcb",
-      "source": "PANews",
-      "published": "2026-12-24T01:00:29+08:00",
-      "summary": "PANews 12月24日消息，Sei在X平台发文称，原生USDC及Circle的跨链转账协议（CCTP）已在Sei上线。用户可通过销毁与铸造机制，将原生USDC按1:1直接转移至Sei，无需封装代币。Sei表示，其交易台结算交易耗时不足一…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月24日消息，Sei在X平台发文称，原生USDC及Circle的跨链转账协议（CCTP）已在Sei上线。用户可通过销毁与铸造机制，将原生USDC按1:1直接转移至Sei，无需封装代币。Sei表示，其交易台结算交易耗时不足一秒。</p>"
-    },
-    {
-      "title": "美最高法院1月8日会议将审议三项预测市场案件",
-      "url": "https://www.panewslab.com/zh/articles/01a2a3a7-aba6-75f4-9afd-e9c194459ad0",
-      "source": "PANews",
-      "published": "2026-12-24T00:06:38+08:00",
-      "summary": "PANews 12月24日消息，据Eleanor Terrett报道，美国最高法院计划在1月8日的会议上审议是否受理三起涉及Kalshi、cryptocom和RobinhoodApp的预测市场案件。争议焦点在于联邦商品法是否优先于州博彩法…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月24日消息，据Eleanor Terrett报道，美国最高法院计划在1月8日的会议上审议是否受理三起涉及Kalshi、cryptocom和RobinhoodApp的预测市场案件。争议焦点在于联邦商品法是否优先于州博彩法，适用于体育赛事合约。大法官将闭门会议，九人中至少四人同意才能受理案件，也可推迟至后续会议决定。</p>"
-    },
-    {
-      "title": "Coinbase接入AI代理Muse，支持查询投资组合及发起交易请求",
-      "url": "https://www.panewslab.com/zh/articles/01a2a396-6500-70f5-a61d-95cf58d0b4c2",
-      "source": "PANews",
-      "published": "2026-12-23T23:47:52+08:00",
-      "summary": "PANews 12月23日消息，Coinbase宣布已作为连接器接入AI代理Muse。美国Coinbase用户现可在聊天中查询账户投资组合、查看资产价格，并通过Muse发起Coinbase交易请求。所有交易请求均须经用户批准后才能执行，用户…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，Coinbase宣布已作为连接器接入AI代理Muse。美国Coinbase用户现可在聊天中查询账户投资组合、查看资产价格，并通过Muse发起Coinbase交易请求。所有交易请求均须经用户批准后才能执行，用户还可在Coinbase内设置仅本人有权修改的操作限制。该连接器通过Coinbase登录完成授权，用户无需向Muse提供账户密码，是Coinbase for Agents工具套件的一部分。</p>"
-    },
-    {
-      "title": "Garrett Jin过去一小时再从币安提取6800万美元稳定币，累计提币达4.73亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2a392-914e-71b7-a3c8-c6780ec9c64c",
-      "source": "PANews",
-      "published": "2026-12-23T23:43:41+08:00",
-      "summary": "PANews 12月23日消息，据链上数据监测，“1011内幕巨鲸”代理人Garrett Jin过去一小时再次从币安提取5600万枚USDT和1231万枚USDC，合计约6831万美元。至此，其从币安累计提取的稳定币金额已达4.7331亿美…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，据链上数据监测，“1011内幕巨鲸”代理人Garrett Jin过去一小时再次从币安提取5600万枚USDT和1231万枚USDC，合计约6831万美元。至此，其从币安累计提取的稳定币金额已达4.7331亿美元。</p>"
-    },
-    {
-      "title": "币安：部分P2P功能出现异常，团队正积极处理",
-      "url": "https://www.panewslab.com/zh/articles/01a2a38d-8a77-702c-b7ff-5ff2f2e979f2",
-      "source": "PANews",
-      "published": "2026-12-23T23:38:11+08:00",
-      "summary": "PANews 12月23日消息，币安发文表示，目前部分P2P功能受到异常影响，团队正在积极排查并解决问题，并将在有进一步进展时及时公布更新。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，币安发文表示，目前部分P2P功能受到异常影响，团队正在积极排查并解决问题，并将在有进一步进展时及时公布更新。</p>"
-    },
-    {
-      "title": "过去24小时全网合约爆仓6.17亿美元，主爆空单",
-      "url": "https://www.panewslab.com/zh/articles/01a2a386-0acb-753b-9b0e-95dd55ecb4d1",
-      "source": "PANews",
-      "published": "2026-12-23T23:30:00+08:00",
-      "summary": "PANews 12月23日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.17亿美元，其中多单爆仓2.24亿美元，空单爆仓3.92亿美元。BTC爆仓总金额3.36亿美元，ETH爆仓总金额1.08亿美元。最大单笔爆仓…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓6.17亿美元，其中多单爆仓2.24亿美元，空单爆仓3.92亿美元。BTC爆仓总金额3.36亿美元，ETH爆仓总金额1.08亿美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值1007.25万美元。</p>"
-    },
-    {
-      "title": "彭博分析师：标普500指数表现高度依赖英伟达，亟需其恢复上涨表现",
-      "url": "https://www.panewslab.com/zh/articles/01a2a380-681e-75db-b3c5-d3221afdb7ff",
-      "source": "PANews",
-      "published": "2026-12-23T23:23:51+08:00",
-      "summary": "PANews 12月23日消息，彭博ETF分析师Eric Balchunas发文称，标普500指数亟需英伟达恢复上涨表现。数据显示，若仅在英伟达股价上涨的交易日复合计算SPY（标普500 ETF）的收益率，累计回报约为98%；而在英伟达股价…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月23日消息，彭博ETF分析师Eric Balchunas发文称，标普500指数亟需英伟达恢复上涨表现。数据显示，若仅在英伟达股价上涨的交易日复合计算SPY（标普500 ETF）的收益率，累计回报约为98%；而在英伟达股价下跌的交易日，SPY累计回报则约为亏损42%。Balchunas援引彭博ETF分析师Paul Sarofagis的最新报告称，自英伟达相关行情变化以来，市场整体氛围似乎一直不太对劲。</p>"
+      "published": "2026-12-24T10:53:07+08:00",
+      "summary": "Singapore",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg",
+      "image_local": "assets/newsbot/img/314be5d7a5ea2acc.jpg",
+      "content": "Singapore"
     }
   ]
 }
