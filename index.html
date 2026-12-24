@@ -15,7 +15,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://okxguide8.github.io/">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%232752e7'/><stop offset='100%' stop-color='%2300c4d4'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='32' y='43' font-size='32' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'>W</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23111827'/><text x='32' y='42' font-size='26' font-weight='800' text-anchor='middle' fill='%23a3e635' font-family='Arial'>W</text></svg>">
 
   <script type="application/ld+json">
   {
@@ -44,45 +44,29 @@
 
   <style>
     :root {
-      --bg: #f6f8fc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #5b667a;
-      --border: rgba(15, 23, 42, 0.09);
-      --card-bg: #f1f5fb;
-      --accent: #2752e7;
-      --green: #059669;
-      --glow-top: rgba(39, 82, 231, 0.12);
-      --glow-side: rgba(0, 196, 212, 0.10);
-      --shadow-soft: 0 10px 30px -15px rgba(15, 23, 42, 0.12);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #090c10;
-        --surface: #11161d;
-        --text: #eef2f7;
-        --muted: #9aa6b8;
-        --border: rgba(255, 255, 255, 0.09);
-        --card-bg: #171d26;
-        --accent: #5b82ff;
-        --green: #16c478;
-        --glow-top: rgba(91, 130, 255, 0.16);
-        --glow-side: rgba(0, 196, 212, 0.12);
-        --shadow-soft: 0 14px 34px -16px rgba(0, 0, 0, 0.55);
-      }
+      --bg: #070a0f;
+      --surface: #0e131b;
+      --surface-2: #141b26;
+      --text: #f3f6fa;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.16);
+      --accent: #a3e635;
+      --accent-blue: #5b82ff;
+      --green: #22c55e;
+      --shadow-soft: 0 18px 42px -20px rgba(0, 0, 0, 0.75);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background:
-        radial-gradient(900px 420px at 50% -60px, var(--glow-top), transparent 70%),
-        radial-gradient(600px 360px at 88% 12%, var(--glow-side), transparent 65%),
+        radial-gradient(960px 420px at 50% -80px, rgba(163, 230, 53, 0.10), transparent 68%),
+        radial-gradient(700px 420px at 85% 15%, rgba(56, 189, 248, 0.08), transparent 65%),
         var(--bg);
       color: var(--text);
       line-height: 1.75;
       min-height: 100vh;
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--accent-blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     .header-bar {
@@ -91,9 +75,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: color-mix(in srgb, var(--surface) 82%, transparent);
+      background: rgba(7, 10, 15, 0.82);
       backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
       position: sticky;
       top: 0;
       z-index: 100;
@@ -111,27 +94,17 @@
       width: 10px;
       height: 10px;
       border-radius: 3px;
-      background: linear-gradient(135deg, var(--accent), #00c4d4);
-      box-shadow: 0 0 12px rgba(39, 82, 231, 0.5);
+      background: var(--accent);
+      box-shadow: 0 0 14px rgba(163, 230, 53, 0.65);
     }
-    .nav-links {
-      display: flex;
-      gap: 10px;
-      font-size: 0.9rem;
-      align-items: center;
-    }
+    .nav-links { display: flex; gap: 8px; font-size: 0.9rem; align-items: center; }
     .nav-links a {
       color: var(--text);
-      text-decoration: none;
       padding: 6px 12px;
       border-radius: 8px;
       transition: background 0.2s, color 0.2s;
     }
-    .nav-links a:hover {
-      background: var(--card-bg);
-      color: var(--accent);
-      text-decoration: none;
-    }
+    .nav-links a:hover { background: var(--surface-2); color: var(--accent); text-decoration: none; }
 
     .dropdown { position: relative; display: inline-block; }
     .dropdown-btn {
@@ -144,13 +117,13 @@
       font-family: inherit;
       border-radius: 8px;
     }
-    .dropdown-btn:hover { background: var(--card-bg); color: var(--accent); }
+    .dropdown-btn:hover { background: var(--surface-2); color: var(--accent); }
     .dropdown-content {
       display: none;
       position: absolute;
       top: calc(100% + 6px);
       left: 0;
-      background-color: var(--surface);
+      background: var(--surface);
       min-width: 170px;
       box-shadow: var(--shadow-soft);
       border: 1px solid var(--border);
@@ -158,14 +131,8 @@
       padding: 6px;
       z-index: 101;
     }
-    .dropdown-content a {
-      display: block;
-      padding: 8px 12px;
-      font-size: 0.85rem;
-      border-radius: 6px;
-    }
-    .dropdown:hover .dropdown-content,
-    .dropdown.open .dropdown-content { display: block; }
+    .dropdown-content a { display: block; padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; }
+    .dropdown:hover .dropdown-content, .dropdown.open .dropdown-content { display: block; }
 
     .menu-toggle {
       display: none;
@@ -177,7 +144,6 @@
       border-radius: 8px;
       cursor: pointer;
     }
-
     @media (max-width: 860px) {
       .menu-toggle { display: block; }
       .nav-links {
@@ -190,100 +156,58 @@
         left: 0;
         border-bottom: 1px solid var(--border);
         padding: 15px 20px;
-        box-shadow: var(--shadow-soft);
         align-items: flex-start;
       }
       .nav-links.active { display: flex; }
       .nav-links a, .dropdown { width: 100%; }
-      .dropdown-content {
-        position: static;
-        box-shadow: none;
-        border: none;
-        padding-left: 12px;
-        display: block;
-        background: var(--card-bg);
-        border-radius: 8px;
-        margin-top: 4px;
-      }
+      .dropdown-content { position: static; box-shadow: none; border: none; padding-left: 12px; display: block; background: var(--surface-2); margin-top: 4px; }
       .dropdown-btn { display: none; }
     }
 
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 36px 20px 84px;
-    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 34px 20px 84px; }
 
     .hero-banner {
-      background: var(--surface);
+      background: linear-gradient(180deg, rgba(20, 27, 38, 0.92) 0%, rgba(14, 19, 27, 0.96) 100%);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 34px 26px 28px;
-      margin-bottom: 36px;
-      text-align: center;
+      border-radius: 22px;
+      padding: 34px 24px 28px;
+      margin-bottom: 34px;
       box-shadow: var(--shadow-soft);
     }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(5, 150, 105, 0.12);
-      color: var(--green);
-      font-weight: 700;
-      font-size: 0.82rem;
-      padding: 5px 14px;
-      border-radius: 999px;
-      margin-bottom: 14px;
+    .hero-top { text-align: center; margin-bottom: 24px; }
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
     }
     .hero-title {
       font-size: 1.95rem;
       font-weight: 850;
       letter-spacing: -0.02em;
-      line-height: 1.3;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
-    .hero-subtitle {
-      color: var(--muted);
-      font-size: 0.96rem;
-      max-width: 680px;
-      margin: 0 auto 18px;
-    }
-    .hero-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-    .hero-pill {
-      font-size: 0.8rem;
-      color: var(--muted);
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
+    .hero-subtitle { color: var(--muted); font-size: 0.95rem; max-width: 680px; margin: 0 auto; }
 
     .exchange-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 16px;
-      text-align: left;
     }
     @media (max-width: 480px) {
       .exchange-grid { grid-template-columns: 1fr; }
-      .hero-title { font-size: 1.52rem; }
-      .hero-banner { padding: 24px 16px; border-radius: 16px; }
+      .hero-title { font-size: 1.5rem; }
     }
 
-    /* 品牌色变量 */
+    /* 同行同款：深色卡片 + 白底圆角 Logo 徽章位 */
     .ex-card {
-      --brand-bg: linear-gradient(135deg, #2752e7 0%, #00c4d4 100%);
-      --brand-fg: #ffffff;
-      --brand-glow: rgba(39, 82, 231, 0.35);
-      --brand-accent: var(--accent);
-      position: relative;
-      background: var(--surface);
+      --btn-bg: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      --btn-fg: #0b0f17;
+      --btn-glow: rgba(248, 250, 252, 0.35);
+      background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 18px;
@@ -291,114 +215,106 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
     }
     .ex-card:hover {
-      border-color: color-mix(in srgb, var(--brand-accent) 55%, var(--border));
       transform: translateY(-4px);
-      box-shadow: 0 16px 32px -14px var(--brand-glow);
-    }
-    .ex-card[data-brand="okx"] {
-      --brand-bg: linear-gradient(135deg, #0d1015 0%, #262c36 100%);
-      --brand-fg: #ffffff;
-      --brand-accent: #1d222b;
-      --brand-glow: rgba(13, 16, 21, 0.38);
-    }
-    .ex-card[data-brand="okx_download"] {
-      --brand-bg: linear-gradient(135deg, #059669 0%, #0f172a 100%);
-      --brand-fg: #ffffff;
-      --brand-accent: #059669;
-      --brand-glow: rgba(5, 150, 105, 0.38);
-    }
-    @media (prefers-color-scheme: dark) {
-      .ex-card[data-brand="okx"] {
-        --brand-bg: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
-        --brand-fg: #0b0e11;
-        --brand-accent: #e2e8f0;
-        --brand-glow: rgba(248, 250, 252, 0.26);
-      }
+      border-color: rgba(163, 230, 53, 0.55);
+      box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.85);
     }
     .ex-card[data-brand="binance"] {
-      --brand-bg: linear-gradient(135deg, #f3ba2f 0%, #ffd454 100%);
-      --brand-fg: #121417;
-      --brand-accent: #f3ba2f;
-      --brand-glow: rgba(243, 186, 47, 0.45);
+      --btn-bg: linear-gradient(135deg, #f3ba2f 0%, #ffd65c 100%);
+      --btn-fg: #111317;
+      --btn-glow: rgba(243, 186, 47, 0.42);
     }
     .ex-card[data-brand="bitget"] {
-      --brand-bg: linear-gradient(135deg, #00d2e0 0%, #0088ff 100%);
-      --brand-fg: #06141c;
-      --brand-accent: #00b8d9;
-      --brand-glow: rgba(0, 196, 212, 0.45);
+      --btn-bg: linear-gradient(135deg, #00d2e0 0%, #0088ff 100%);
+      --btn-fg: #05131b;
+      --btn-glow: rgba(0, 196, 212, 0.42);
     }
     .ex-card[data-brand="gate"] {
-      --brand-bg: linear-gradient(135deg, #17e6a1 0%, #2354e6 100%);
-      --brand-fg: #ffffff;
-      --brand-accent: #2354e6;
-      --brand-glow: rgba(35, 84, 230, 0.42);
+      --btn-bg: linear-gradient(135deg, #17e6a1 0%, #2354e6 100%);
+      --btn-fg: #ffffff;
+      --btn-glow: rgba(35, 84, 230, 0.42);
     }
     .ex-card[data-brand="htx"] {
-      --brand-bg: linear-gradient(135deg, #2475ff 0%, #0b3fd6 100%);
-      --brand-fg: #ffffff;
-      --brand-accent: #2475ff;
-      --brand-glow: rgba(36, 117, 255, 0.45);
+      --btn-bg: linear-gradient(135deg, #2475ff 0%, #0b3fd6 100%);
+      --btn-fg: #ffffff;
+      --btn-glow: rgba(36, 117, 255, 0.42);
     }
     .ex-card[data-brand="bybit"] {
-      --brand-bg: linear-gradient(135deg, #17181c 0%, #2b2d34 100%);
-      --brand-fg: #f7a600;
-      --brand-accent: #f7a600;
-      --brand-glow: rgba(247, 166, 0, 0.42);
+      --btn-bg: linear-gradient(135deg, #ffaa2b 0%, #f57c00 100%);
+      --btn-fg: #12100c;
+      --btn-glow: rgba(247, 147, 26, 0.42);
     }
     .ex-card[data-brand="weex"] {
-      --brand-bg: linear-gradient(135deg, #8b6eff 0%, #4b32e6 100%);
-      --brand-fg: #ffffff;
-      --brand-accent: #7c5cff;
-      --brand-glow: rgba(124, 92, 255, 0.45);
+      --btn-bg: linear-gradient(135deg, #8b6eff 0%, #4b32e6 100%);
+      --btn-fg: #ffffff;
+      --btn-glow: rgba(124, 92, 255, 0.42);
+    }
+    .ex-card[data-brand="okx_download"] {
+      --btn-bg: linear-gradient(135deg, #a3e635 0%, #22c55e 100%);
+      --btn-fg: #071108;
+      --btn-glow: rgba(163, 230, 53, 0.38);
     }
 
     .ex-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .ex-brand-wrap {
-      display: flex;
-      align-items: center;
       gap: 10px;
-      min-width: 0;
+      margin-bottom: 10px;
     }
-    .ex-logo-badge {
-      width: 36px;
-      height: 36px;
+    .ex-brand-wrap { display: flex; align-items: center; gap: 12px; min-width: 0; }
+
+    /* 白底圆角徽章框（对齐参考图） */
+    .logo-plate {
+      height: 38px;
+      min-width: 84px;
+      padding: 0 10px;
       border-radius: 10px;
-      background: var(--brand-bg);
-      color: var(--brand-fg);
+      background: #ffffff;
+      color: #0b0f17;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 6px;
       flex-shrink: 0;
-      box-shadow: 0 6px 14px -6px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.28);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+      overflow: hidden;
     }
-    .ex-name {
-      font-size: 1.06rem;
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.25;
+    .logo-plate img {
+      height: 22px;
+      width: auto;
+      max-width: 96px;
+      object-fit: contain;
+      display: block;
     }
+    .logo-fallback {
+      font-weight: 900;
+      font-size: 0.86rem;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .ex-name { font-size: 1.05rem; font-weight: 800; color: var(--text); white-space: nowrap; }
     .ex-badge {
       font-size: 0.72rem;
       padding: 3px 9px;
       border-radius: 999px;
       font-weight: 700;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
+      background: rgba(163, 230, 53, 0.12);
+      border: 1px solid rgba(163, 230, 53, 0.28);
       color: var(--accent);
       white-space: nowrap;
     }
     .ex-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6; }
+
     .code-box {
-      background: var(--card-bg);
+      background: rgba(7, 10, 15, 0.65);
       border: 1px dashed var(--border);
       border-radius: 10px;
       padding: 8px 12px;
@@ -407,30 +323,22 @@
       align-items: center;
       font-size: 0.86rem;
     }
-    .code-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; color: var(--accent); font-size: 1.02rem; }
+    .code-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; color: var(--accent); font-size: 1rem; }
     .btn-copy {
-      background: var(--surface);
+      background: var(--surface-2);
       border: 1px solid var(--border);
       color: var(--text);
       padding: 4px 11px;
       border-radius: 7px;
       font-size: 0.76rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .btn-copy:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      transform: translateY(-1px);
-    }
-    .btn-copy.copied {
-      background: rgba(5, 150, 105, 0.14);
-      border-color: var(--green);
-      color: var(--green);
-    }
+    .btn-copy:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-copy.copied { background: rgba(34, 197, 94, 0.16); border-color: var(--green); color: var(--green); }
 
-    /* 高亮品牌按钮 + 悬停流光扫光/抬升/光晕特效 */
+    /* 按钮强制单行 + 悬停流光与光晕 */
     .btn-main {
       position: relative;
       overflow: hidden;
@@ -439,54 +347,37 @@
       justify-content: center;
       gap: 8px;
       width: 100%;
-      background: var(--brand-bg);
-      color: var(--brand-fg) !important;
+      white-space: nowrap;
+      background: var(--btn-bg);
+      color: var(--btn-fg) !important;
       font-weight: 800;
       padding: 12px 16px;
       border-radius: 11px;
-      text-align: center;
       text-decoration: none !important;
       font-size: 0.92rem;
-      letter-spacing: 0.01em;
-      box-shadow: 0 6px 18px -6px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.34);
-      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
+      box-shadow: 0 8px 20px -8px var(--btn-glow);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
     }
     .btn-main::before {
       content: "";
       position: absolute;
       top: 0;
-      left: -125%;
-      width: 72%;
+      left: -120%;
+      width: 70%;
       height: 100%;
-      background: linear-gradient(115deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+      background: linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.45) 50%, transparent 100%);
       transform: skewX(-22deg);
-      transition: left 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: left 0.55s ease;
       pointer-events: none;
     }
     .btn-main:hover {
-      transform: translateY(-2px) scale(1.015);
-      filter: brightness(1.07);
-      box-shadow: 0 12px 26px -6px var(--brand-glow), 0 0 0 2px color-mix(in srgb, var(--brand-accent) 45%, transparent);
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 14px 28px -6px var(--btn-glow);
     }
-    .btn-main:hover::before { left: 145%; }
-    .btn-main:active { transform: translateY(0) scale(0.99); }
-    .btn-logo {
-      width: 20px;
-      height: 20px;
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
+    .btn-main:hover::before { left: 140%; }
     .btn-arrow { transition: transform 0.22s ease; }
     .btn-main:hover .btn-arrow { transform: translateX(3px); }
-
-    @media (prefers-reduced-motion: reduce) {
-      .ex-card, .btn-main, .btn-main::before, .btn-arrow, .btn-copy {
-        transition: none !important;
-        animation: none !important;
-      }
-    }
 
     .content {
       background: var(--surface);
@@ -495,9 +386,8 @@
       padding: 30px 28px;
       box-shadow: var(--shadow-soft);
     }
-    @media (max-width: 480px) { .content { padding: 22px 16px; border-radius: 16px; } }
     .quick-summary {
-      background: var(--card-bg);
+      background: var(--surface-2);
       border: 1px solid var(--border);
       border-left: 4px solid var(--accent);
       border-radius: 12px;
@@ -505,58 +395,33 @@
       margin-bottom: 24px;
       font-size: 0.95rem;
     }
-    .content h2 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      margin: 34px 0 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-    .content h2:first-of-type { margin-top: 8px; }
-    .content h3 { font-size: 1.1rem; margin: 20px 0 8px; }
-    .content p { margin-bottom: 14px; color: var(--text); }
+    .content h2 { font-size: 1.32rem; font-weight: 800; margin: 32px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    .content h3 { font-size: 1.08rem; margin: 20px 0 8px; }
     .content ul, .content ol { margin-bottom: 18px; padding-left: 22px; }
-    .content li { margin-bottom: 8px; }
+    .content li { margin-bottom: 8px; color: var(--muted); }
+    .content li strong { color: var(--text); }
     .danger-box {
-      background: rgba(235, 77, 75, 0.08);
-      border: 1px solid rgba(235, 77, 75, 0.22);
-      border-left: 4px solid #eb4d4b;
+      background: rgba(239, 68, 68, 0.10);
+      border: 1px solid rgba(239, 68, 68, 0.28);
+      border-left: 4px solid #ef4444;
       padding: 14px 18px;
       border-radius: 12px;
       margin: 20px 0;
     }
-    .article-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 14px;
-      margin: 18px 0;
-    }
+    .article-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 18px 0; }
     .article-card {
-      background: var(--card-bg);
+      background: var(--surface-2);
       border: 1px solid var(--border);
       padding: 18px;
       border-radius: 14px;
       color: inherit;
-      text-decoration: none;
       display: block;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .article-card:hover {
-      transform: translateY(-3px);
-      border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
-      box-shadow: var(--shadow-soft);
-      text-decoration: none;
-    }
-    .article-card h3 { margin: 0 0 6px 0; font-size: 1.02rem; color: var(--accent); }
-    .article-card p { font-size: 0.86rem; margin: 0; color: var(--muted) !important; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 42px;
-    }
+    .article-card:hover { transform: translateY(-3px); border-color: rgba(163, 230, 53, 0.5); text-decoration: none; }
+    .article-card h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--accent); }
+    .article-card p { font-size: 0.86rem; margin: 0; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 24px 0; text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: 42px; }
   </style>
 </head>
 <body>
@@ -568,7 +433,6 @@
       <a href="./news.html">币圈快讯</a>
       <a href="./article-usstock.html">美股教程</a>
       <a href="./rebate.html">返佣计算器</a>
-
       <div class="dropdown" id="guideDropdown">
         <button type="button" class="dropdown-btn" aria-expanded="false" onclick="toggleDropdown(event)">新手指南 ▼</button>
         <div class="dropdown-content">
@@ -587,83 +451,12 @@
 
   <div class="container">
     <div class="hero-banner" id="exchanges">
-      <div class="badge">🛡️ 官方正版通道与安全接入指引</div>
-      <h1 class="hero-title">主流交易平台官方入口归档</h1>
-      <p class="hero-subtitle">规避搜索引擎仿冒钓鱼链接 · 核对实名认证与双端下载路径 · 注册后建议立即开启 2FA 与防钓鱼码</p>
-      <div class="hero-pills" aria-hidden="true">
-        <span class="hero-pill">内嵌矢量 Logo</span>
-        <span class="hero-pill">邀请码一键复制</span>
-        <span class="hero-pill">品牌色高亮按钮</span>
-        <span class="hero-pill">C2C 防风控基线</span>
+      <div class="hero-top">
+        <div class="eyebrow">OFFICIAL CHANNELS</div>
+        <h1 class="hero-title">主流交易平台官方入口归档</h1>
+        <p class="hero-subtitle">白底圆角品牌徽章 · 一键复制邀请码 · 规避仿冒钓鱼链接与错误安装包</p>
       </div>
-
-      <div class="exchange-grid" id="exchange-grid">
-        <div class="ex-card" data-brand="okx">
-          <div>
-            <div class="ex-header">
-              <div class="ex-brand-wrap">
-                <span class="ex-logo-badge" aria-hidden="true"></span>
-                <span class="ex-name">欧易 OKX</span>
-              </div>
-              <span class="ex-badge">20% 手续费返现</span>
-            </div>
-            <p class="ex-desc">国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。</p>
-            <div class="code-box">
-              <span>邀请码：<span class="code-val">39388355</span></span>
-              <button type="button" class="btn-copy" data-code="39388355" data-key="okx">复制</button>
-            </div>
-          </div>
-          <a href="https://www.mitxcqvwnhj.com/join/39388355" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="okx">
-            <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往欧易 OKX 官方通道</span>
-            <span class="btn-arrow">→</span>
-          </a>
-        </div>
-
-        <div class="ex-card" data-brand="binance">
-          <div>
-            <div class="ex-header">
-              <div class="ex-brand-wrap">
-                <span class="ex-logo-badge" aria-hidden="true"></span>
-                <span class="ex-name">币安 Binance</span>
-              </div>
-              <span class="ex-badge">全球交易量第一</span>
-            </div>
-            <p class="ex-desc">全球最大的加密货币交易所，深度极佳，币种最丰富。</p>
-            <div class="code-box">
-              <span>邀请码：<span class="code-val">S5AG1FYG</span></span>
-              <button type="button" class="btn-copy" data-code="S5AG1FYG" data-key="binance">复制</button>
-            </div>
-          </div>
-          <a href="https://www.bsmkweb.net/join?ref=S5AG1FYG" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="binance">
-            <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往币安 Binance 官方通道</span>
-            <span class="btn-arrow">→</span>
-          </a>
-        </div>
-
-        <div class="ex-card" data-brand="bitget">
-          <div>
-            <div class="ex-header">
-              <div class="ex-brand-wrap">
-                <span class="ex-logo-badge" aria-hidden="true"></span>
-                <span class="ex-name">Bitget 交易所</span>
-              </div>
-              <span class="ex-badge">20% 手续费返现</span>
-            </div>
-            <p class="ex-desc">全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。</p>
-            <div class="code-box">
-              <span>邀请码：<span class="code-val">71qu0451</span></span>
-              <button type="button" class="btn-copy" data-code="71qu0451" data-key="bitget">复制</button>
-            </div>
-          </div>
-          <a href="https://www.bitget.com/zh-CN/register?channelCode=71qu0451" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="bitget">
-            <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往 Bitget 官方通道</span>
-            <span class="btn-arrow">→</span>
-          </a>
-        </div>
-      </div>
+      <div class="exchange-grid" id="exchange-grid"></div>
     </div>
 
     <article class="content">
@@ -672,72 +465,46 @@
       </p>
 
       <h2>一、 为什么接入前要先核对官方通道？</h2>
-      <p>新手阶段最容易在搜索安装包或注册入口时误入仿冒页面，导致账号被劫持或资金受损：</p>
       <ul>
         <li><strong>降低仿冒风险</strong>：直接走归档入口，减少在搜索结果中误点高仿广告或假冒域名的概率。</li>
-        <li><strong>身份与风控合规</strong>：按要求完成实名认证（KYC）并保持账户信息真实一致，有助于后续正常使用各项基础功能。</li>
-        <li><strong>安全基线完整</strong>：提前配置二次验证（2FA）与防钓鱼码，能挡住绝大多数假冒通知与异常登录风险。</li>
+        <li><strong>身份与风控合规</strong>：按要求完成实名认证（KYC）并保持账户信息真实一致。</li>
+        <li><strong>安全基线完整</strong>：提前配置二次验证（2FA）与防钓鱼码，降低异常登录风险。</li>
       </ul>
 
       <h2>二、 基础接入与安全配置步骤</h2>
       <ol>
-        <li><strong>确认入口与邀请码</strong>：通过上方卡片进入对应平台页面，如页面未自动填入邀请码，可点击“复制”手动填入对应代码。</li>
-        <li><strong>完成实名认证（KYC）</strong>：按平台提示提交证件信息与人脸核验，确保本人操作且信息准确。</li>
-        <li><strong>配置安全三件套与 C2C 规范</strong>：第一时间绑定谷歌验证器/安全密钥、设置防钓鱼码；涉及 C2C 交易时，选择高成交量、高完成率商家，转账备注保持留空。</li>
+        <li><strong>确认入口与邀请码</strong>：点击卡片“复制”邀请码后前往对应通道注册。</li>
+        <li><strong>完成实名认证（KYC）</strong>：按平台提示提交证件信息与人脸核验。</li>
+        <li><strong>配置安全三件套与 C2C 规范</strong>：绑定谷歌验证器、设置防钓鱼码；C2C 转账备注留空。</li>
       </ol>
 
       <div class="danger-box">
         <strong>⚠️ 安全红线提示：</strong><br>
-        向卖家转账时，<strong>备注/附言必须留空</strong>；不要在私聊群组中向陌生人私下转账，也不要在外部链接中随意输入账号密码与验证码。
+        向卖家转账时，<strong>备注/附言必须留空</strong>；不要在私聊群组中向陌生人私下转账。
       </div>
 
       <h2>三、 出入金与资金隔离习惯</h2>
       <ul>
-        <li><strong>专卡专用</strong>：使用独立银行卡处理交易相关资金，与日常消费、房贷等主力账户分开。</li>
-        <li><strong>冷热分离</strong>：高频交易账户只保留操作所需资金，长期不动的资产注意做好独立保管与备份。</li>
-        <li><strong>资金沉淀</strong>：资金到账后避免立刻高频快进快出，合理安排流转节奏。</li>
+        <li><strong>专卡专用</strong>：使用独立银行卡处理交易相关资金。</li>
+        <li><strong>冷热分离</strong>：高频交易账户只保留操作所需资金。</li>
+        <li><strong>资金沉淀</strong>：资金到账后避免立刻高频快进快出。</li>
       </ul>
 
       <h2>四、 📚 进阶安全与操作指南</h2>
       <div class="article-grid">
-        <a href="./article-kyc.html" class="article-card">
-          <h3>📄 实名认证（KYC）流程说明 ➔</h3>
-          <p>了解证件上传、人脸识别与常见驳回原因，减少反复提交。</p>
-        </a>
-        <a href="./article-ios.html" class="article-card">
-          <h3>📱 iOS 客户端获取指南 ➔</h3>
-          <p>梳理海外 Apple ID 切换与官方商店下载注意事项，避开危险共享账号。</p>
-        </a>
-        <a href="./article-deposit.html" class="article-card">
-          <h3>🛡️ C2C 交易与银行卡隔离 ➔</h3>
-          <p>梳理商家筛选、转账备注规范及账户隔离的基本做法。</p>
-        </a>
-        <a href="./article-binance.html" class="article-card">
-          <h3>🟡 币安开户与安全指南 ➔</h3>
-          <p>费率结构、身份认证与常见风控排查说明。</p>
-        </a>
-        <a href="./article-bitget.html" class="article-card">
-          <h3>🟣 Bitget 注册与跟单指南 ➔</h3>
-          <p>了解 Bitget 合约、一键跟单功能与安全设置要点。</p>
-        </a>
-        <a href="./article-bybit.html" class="article-card">
-          <h3>🟠 Bybit 开户与操作指南 ➔</h3>
-          <p>衍生品交易、Launchpad 参与规则及账户安全配置。</p>
-        </a>
-        <a href="./article-htx.html" class="article-card">
-          <h3>🔵 HTX 操作与注意事项 ➔</h3>
-          <p>充提网络核对、账户安全与基础使用路径。</p>
-        </a>
-        <a href="./rebate.html" class="article-card">
-          <h3>🧮 现货/合约返佣计算器 ➔</h3>
-          <p>输入交易量与费率比例，快速测算手续费返现收益。</p>
-        </a>
+        <a href="./article-kyc.html" class="article-card"><h3>📄 实名认证（KYC）流程说明 ➔</h3><p>了解证件上传、人脸识别与常见驳回原因。</p></a>
+        <a href="./article-ios.html" class="article-card"><h3>📱 iOS 客户端获取指南 ➔</h3><p>海外 Apple ID 切换与官方商店下载注意事项。</p></a>
+        <a href="./article-deposit.html" class="article-card"><h3>🛡️ C2C 交易与银行卡隔离 ➔</h3><p>商家筛选、转账备注规范及账户隔离做法。</p></a>
+        <a href="./article-binance.html" class="article-card"><h3>🟡 币安开户与安全指南 ➔</h3><p>费率结构、身份认证与常见风控排查说明。</p></a>
+        <a href="./article-bitget.html" class="article-card"><h3>🟣 Bitget 注册与跟单指南 ➔</h3><p>了解 Bitget 合约、一键跟单功能与安全设置。</p></a>
+        <a href="./article-bybit.html" class="article-card"><h3>🟠 Bybit 开户与操作指南 ➔</h3><p>衍生品交易、Launchpad 参与规则及账户配置。</p></a>
+        <a href="./article-htx.html" class="article-card"><h3>🔵 HTX 操作与注意事项 ➔</h3><p>充提网络核对、账户安全与基础使用路径。</p></a>
+        <a href="./rebate.html" class="article-card"><h3>🧮 现货/合约返佣计算器 ➔</h3><p>输入交易量与费率比例，快速测算返现收益。</p></a>
       </div>
 
       <h2>五、 常见问题（FAQ）</h2>
       <h3>1. 邀请码必须填写吗？</h3>
       <p>部分平台支持通过链接自动带出或手动补填，通常在注册阶段确认即可；注册完成后建议立即完善 2FA 与防钓鱼码。</p>
-
       <h3>2. 苹果手机（iOS）搜不到客户端怎么办？</h3>
       <p>部分区域商店存在上架差异，建议仅在 App Store 切换对应区域账号下载官方客户端，切勿登录他人共享的 iCloud。</p>
     </article>
@@ -748,26 +515,26 @@
   </div>
 
   <script>
-    const CONFIG_CACHE_KEY = 'exchange_config_cache_v6';
-    const CONFIG_VERSION = '20261224-6';
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v7';
+    const CONFIG_VERSION = '20261224-7';
 
-    const BRAND_SVG = {
-      okx: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><rect x="3" y="3" width="5.2" height="5.2" rx="1"/><rect x="15.8" y="3" width="5.2" height="5.2" rx="1"/><rect x="9.4" y="9.4" width="5.2" height="5.2" rx="1"/><rect x="3" y="15.8" width="5.2" height="5.2" rx="1"/><rect x="15.8" y="15.8" width="5.2" height="5.2" rx="1"/></svg>',
-      okx_download: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>',
-      binance: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.2 15.8 6 12 9.8 8.2 6 12 2.2Zm6.1 6.1L21.8 12l-3.7 3.7-3.7-3.7 3.7-3.7ZM5.9 8.3 9.6 12l-3.7 3.7L2.2 12l3.7-3.7ZM12 14.2 15.8 18 12 21.8 8.2 18l3.8-3.8Zm0-3.9 1.7 1.7-1.7 1.7-1.7-1.7L12 10.3Z"/></svg>',
-      bitget: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M10.4 3.5h4.2l4.8 4.8-4.2 4.2-4.8-4.8L10.4 3.5Zm3.2 17H9.4l-4.8-4.8 4.2-4.2 4.8 4.8v4.2Z"/></svg>',
-      gate: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M12 12h7.5"/></svg>',
-      htx: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.6 2.5c.8 3.2-.6 5.8-2.4 7.7-1.5 1.6-2.8 3.3-2.4 5.8.2 1.6 1.2 3.1 2.7 3.9-2.8-.2-5.5-2.3-5.9-5.7-.4-3.3 1.8-6.4 4.2-8.8 1.2-1.2 2.5-2.2 3.8-2.9Zm2.3 5.2c1.8 2 3.1 4.4 2.7 7.1-.4 2.8-2.5 5-5.3 5.6 1.5-1 2.3-2.7 2-4.6-.3-2.1-1.6-3.7-1.2-5.9.2-1 .8-1.7 1.8-2.2Z"/></svg>',
-      bybit: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><text x="12" y="16.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11.5" letter-spacing="-0.5">BYB</text><rect x="15.2" y="5.5" width="2.8" height="4.2" rx="0.5"/></svg>',
-      weex: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 6.2 7 17.8l5-9.2 5 9.2 4.2-11.6"/></svg>'
+    // 放上你的官方 Logo 文件路径即可自动显示；若未上传，自动回退到高对比度品牌字标
+    const LOGO_ASSETS = {
+      okx: { src: './assets/logos/okx.png', text: 'OKX', color: '#0b0f17' },
+      okx_download: { src: './assets/logos/okx.png', text: 'APK', color: '#059669' },
+      binance: { src: './assets/logos/binance.png', text: 'Binance', color: '#d99b00' },
+      bitget: { src: './assets/logos/bitget.png', text: 'Bitget', color: '#00a3c4' },
+      gate: { src: './assets/logos/gate.png', text: 'Gate', color: '#1769ff' },
+      htx: { src: './assets/logos/htx.png', text: 'HTX', color: '#1d4ed8' },
+      bybit: { src: './assets/logos/bybit.png', text: 'Bybit', color: '#ea580c' },
+      weex: { src: './assets/logos/weex.png', text: 'WEEX', color: '#5b3df5' }
     };
 
-    function createSvgNode(key) {
-      const markup = BRAND_SVG[key] || BRAND_SVG.okx;
-      const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
-      const svg = doc.documentElement;
-      return svg && svg.nodeName.toLowerCase() === 'svg' ? document.importNode(svg, true) : document.createTextNode('');
-    }
+    const FALLBACK_DATA = {
+      okx: { name: '欧易 OKX', badge: '20% 手续费返现', desc: '国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。', code: '39388355', link: 'https://www.mitxcqvwnhj.com/join/39388355' },
+      binance: { name: '币安 Binance', badge: '全球交易量第一', desc: '全球最大的加密货币交易所，深度极佳，币种最丰富。', code: 'S5AG1FYG', link: 'https://www.bsmkweb.net/join?ref=S5AG1FYG' },
+      bitget: { name: 'Bitget 交易所', badge: '20% 手续费返现', desc: '全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。', code: '71qu0451', link: 'https://www.bitget.com/zh-CN/register?channelCode=71qu0451' }
+    };
 
     function toggleMenu() {
       const navLinks = document.getElementById('navLinks');
@@ -794,16 +561,38 @@
       }
     });
 
-    function trackEvent(name, meta) {
-      if (typeof window.trackExchangeEvent === 'function') {
-        window.trackExchangeEvent(name, meta);
-      }
-    }
-
     function isSafeUrl(url) {
       if (typeof url !== 'string') return false;
       const trimmed = url.trim();
       return trimmed.startsWith('https://') || trimmed.startsWith('./') || trimmed.startsWith('/');
+    }
+
+    function createLogoPlate(key, item) {
+      const meta = LOGO_ASSETS[key] || { src: '', text: key.toUpperCase(), color: '#0b0f17' };
+      const plate = document.createElement('span');
+      plate.className = 'logo-plate';
+
+      const fallback = document.createElement('span');
+      fallback.className = 'logo-fallback';
+      fallback.style.color = meta.color;
+      fallback.textContent = meta.text;
+
+      const customSrc = isSafeUrl(item.icon) ? item.icon.trim() : meta.src;
+      if (!customSrc) {
+        plate.appendChild(fallback);
+        return plate;
+      }
+
+      const img = document.createElement('img');
+      img.src = customSrc;
+      img.alt = item.name || key;
+      img.loading = 'lazy';
+      img.addEventListener('error', () => {
+        img.replaceWith(fallback);
+      }, { once: true });
+
+      plate.appendChild(img);
+      return plate;
     }
 
     function buildCard(key, item) {
@@ -818,21 +607,15 @@
       const brandWrap = document.createElement('div');
       brandWrap.className = 'ex-brand-wrap';
 
-      const logoBadge = document.createElement('span');
-      logoBadge.className = 'ex-logo-badge';
-      logoBadge.setAttribute('aria-hidden', 'true');
-      logoBadge.appendChild(createSvgNode(key));
-
       const nameEl = document.createElement('span');
       nameEl.className = 'ex-name';
       nameEl.textContent = item.name || key;
 
-      brandWrap.append(logoBadge, nameEl);
+      brandWrap.append(createLogoPlate(key, item), nameEl);
 
       const badgeEl = document.createElement('span');
       badgeEl.className = 'ex-badge';
       badgeEl.textContent = item.badge || '官方通道';
-
       header.append(brandWrap, badgeEl);
 
       const descEl = document.createElement('p');
@@ -855,8 +638,8 @@
       copyBtn.dataset.code = item.code || '';
       copyBtn.dataset.key = key;
       copyBtn.textContent = '复制';
-
       codeBox.append(codeLabel, copyBtn);
+
       top.append(header, descEl, codeBox);
 
       const linkEl = document.createElement('a');
@@ -867,44 +650,21 @@
       linkEl.referrerPolicy = 'no-referrer';
       linkEl.dataset.track = key;
 
-      const btnLogo = document.createElement('span');
-      btnLogo.className = 'btn-logo';
-      btnLogo.setAttribute('aria-hidden', 'true');
-      btnLogo.appendChild(createSvgNode(key));
-
       const btnText = document.createElement('span');
-      btnText.textContent = key === 'okx_download'
-        ? '立即下载欧易安卓包'
-        : `前往 ${item.name || key} 官方通道`;
-
+      btnText.textContent = key === 'okx_download' ? '立即下载欧易安卓包' : `前往 ${item.name || key} 官方通道`;
       const btnArrow = document.createElement('span');
       btnArrow.className = 'btn-arrow';
       btnArrow.textContent = '→';
+      linkEl.append(btnText, btnArrow);
 
-      linkEl.append(btnLogo, btnText, btnArrow);
       card.append(top, linkEl);
       return card;
-    }
-
-    function hydrateStaticLogos() {
-      document.querySelectorAll('#exchange-grid .ex-card').forEach((card) => {
-        const key = card.dataset.brand || '';
-        const headBadge = card.querySelector('.ex-logo-badge');
-        if (headBadge && !headBadge.childElementCount) {
-          headBadge.appendChild(createSvgNode(key));
-        }
-        const btnLogo = card.querySelector('.btn-main .btn-logo');
-        if (btnLogo && !btnLogo.childElementCount) {
-          btnLogo.appendChild(createSvgNode(key));
-        }
-      });
     }
 
     function renderExchanges(data) {
       if (!data || typeof data !== 'object') return;
       const entries = Object.entries(data).filter(([, v]) => v && typeof v === 'object');
       if (!entries.length) return;
-
       const container = document.getElementById('exchange-grid');
       const frag = document.createDocumentFragment();
       entries.forEach(([key, item]) => frag.appendChild(buildCard(key, item)));
@@ -915,13 +675,15 @@
       const copyBtn = e.target.closest('.btn-copy');
       if (copyBtn) {
         const code = copyBtn.dataset.code || '';
-        trackEvent('copy_code', { key: copyBtn.dataset.key || '', code });
+        if (typeof window.trackExchangeEvent === 'function') {
+          window.trackExchangeEvent('copy_code', { key: copyBtn.dataset.key || '', code });
+        }
         copyCode(copyBtn, code);
         return;
       }
       const linkBtn = e.target.closest('.btn-main');
-      if (linkBtn) {
-        trackEvent('click_channel', { key: linkBtn.dataset.track || '', href: linkBtn.href });
+      if (linkBtn && typeof window.trackExchangeEvent === 'function') {
+        window.trackExchangeEvent('click_channel', { key: linkBtn.dataset.track || '', href: linkBtn.href });
       }
     });
 
@@ -930,12 +692,8 @@
       const done = (msg = '已复制 ✓') => {
         btn.textContent = msg;
         btn.classList.add('copied');
-        setTimeout(() => {
-          btn.textContent = originalText;
-          btn.classList.remove('copied');
-        }, 1500);
+        setTimeout(() => { btn.textContent = originalText; btn.classList.remove('copied'); }, 1500);
       };
-
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(code).then(() => done()).catch(() => fallbackCopy(code, done));
       } else {
@@ -961,7 +719,7 @@
     }
 
     (function loadConfig() {
-      hydrateStaticLogos();
+      renderExchanges(FALLBACK_DATA);
       try {
         const cached = localStorage.getItem(CONFIG_CACHE_KEY);
         if (cached) renderExchanges(JSON.parse(cached));
@@ -973,9 +731,7 @@
           renderExchanges(data);
           try { localStorage.setItem(CONFIG_CACHE_KEY, JSON.stringify(data)); } catch (_) {}
         })
-        .catch(err => {
-          console.warn('config.json 加载失败，保留静态兜底或缓存:', err);
-        });
+        .catch(() => {});
     })();
   </script>
   <script src="/analytics.js" defer></script>
