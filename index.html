@@ -15,7 +15,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://okxguide8.github.io/">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232752e7'/><text x='32' y='43' font-size='32' text-anchor='middle' fill='white' font-family='Arial'>W</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%232752e7'/><stop offset='100%' stop-color='%2300c4d4'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='32' y='43' font-size='32' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'>W</text></svg>">
 
   <script type="application/ld+json">
   {
@@ -44,65 +44,87 @@
 
   <style>
     :root {
-      --bg: #ffffff;
-      --text: #121212;
-      --muted: #5c6570;
-      --border: #e6e8eb;
-      --card-bg: #f7f9fa;
-      --primary: #000000;
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #5b667a;
+      --border: rgba(15, 23, 42, 0.09);
+      --card-bg: #f1f5fb;
       --accent: #2752e7;
-      --green: #009e58;
+      --green: #059669;
+      --glow-top: rgba(39, 82, 231, 0.12);
+      --glow-side: rgba(0, 196, 212, 0.10);
+      --shadow-soft: 0 10px 30px -15px rgba(15, 23, 42, 0.12);
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b0e11;
-        --text: #eaecef;
-        --muted: #9aa4b2;
-        --border: #262930;
-        --card-bg: #161a1f;
-        --primary: #ffffff;
+        --bg: #090c10;
+        --surface: #11161d;
+        --text: #eef2f7;
+        --muted: #9aa6b8;
+        --border: rgba(255, 255, 255, 0.09);
+        --card-bg: #171d26;
         --accent: #5b82ff;
         --green: #16c478;
+        --glow-top: rgba(91, 130, 255, 0.16);
+        --glow-side: rgba(0, 196, 212, 0.12);
+        --shadow-soft: 0 14px 34px -16px rgba(0, 0, 0, 0.55);
       }
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(900px 420px at 50% -60px, var(--glow-top), transparent 70%),
+        radial-gradient(600px 360px at 88% 12%, var(--glow-side), transparent 65%),
+        var(--bg);
       color: var(--text);
       line-height: 1.75;
+      min-height: 100vh;
     }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
     .header-bar {
       border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
+      padding: 12px 22px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: var(--bg);
+      background: color-mix(in srgb, var(--surface) 82%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       position: sticky;
       top: 0;
       z-index: 100;
     }
     .logo {
       font-weight: 800;
-      color: var(--accent);
+      color: var(--text);
       text-decoration: none;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: linear-gradient(135deg, var(--accent), #00c4d4);
+      box-shadow: 0 0 12px rgba(39, 82, 231, 0.5);
     }
     .nav-links {
       display: flex;
-      gap: 15px;
+      gap: 10px;
       font-size: 0.9rem;
       align-items: center;
     }
     .nav-links a {
       color: var(--text);
       text-decoration: none;
-      padding: 6px 10px;
-      border-radius: 4px;
+      padding: 6px 12px;
+      border-radius: 8px;
       transition: background 0.2s, color 0.2s;
     }
     .nav-links a:hover {
@@ -111,51 +133,48 @@
       text-decoration: none;
     }
 
-    .dropdown {
-      position: relative;
-      display: inline-block;
-    }
+    .dropdown { position: relative; display: inline-block; }
     .dropdown-btn {
       color: var(--text);
-      padding: 6px 10px;
+      padding: 6px 12px;
       border: none;
       background: transparent;
       font-size: 0.9rem;
       cursor: pointer;
       font-family: inherit;
+      border-radius: 8px;
     }
+    .dropdown-btn:hover { background: var(--card-bg); color: var(--accent); }
     .dropdown-content {
       display: none;
       position: absolute;
-      top: 100%;
+      top: calc(100% + 6px);
       left: 0;
-      background-color: var(--bg);
-      min-width: 160px;
-      box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+      background-color: var(--surface);
+      min-width: 170px;
+      box-shadow: var(--shadow-soft);
       border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 6px 0;
+      border-radius: 10px;
+      padding: 6px;
       z-index: 101;
     }
     .dropdown-content a {
       display: block;
-      padding: 8px 16px;
+      padding: 8px 12px;
       font-size: 0.85rem;
-      border-radius: 0;
+      border-radius: 6px;
     }
     .dropdown:hover .dropdown-content,
-    .dropdown.open .dropdown-content {
-      display: block;
-    }
+    .dropdown.open .dropdown-content { display: block; }
 
     .menu-toggle {
       display: none;
-      background: transparent;
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       padding: 4px 10px;
-      border-radius: 6px;
+      border-radius: 8px;
       cursor: pointer;
     }
 
@@ -165,13 +184,13 @@
         display: none;
         flex-direction: column;
         width: 100%;
-        background: var(--bg);
+        background: var(--surface);
         position: absolute;
         top: 100%;
         left: 0;
         border-bottom: 1px solid var(--border);
         padding: 15px 20px;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        box-shadow: var(--shadow-soft);
         align-items: flex-start;
       }
       .nav-links.active { display: flex; }
@@ -180,119 +199,134 @@
         position: static;
         box-shadow: none;
         border: none;
-        padding-left: 15px;
+        padding-left: 12px;
         display: block;
         background: var(--card-bg);
-        border-radius: 4px;
+        border-radius: 8px;
         margin-top: 4px;
       }
       .dropdown-btn { display: none; }
     }
 
     .container {
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 36px 20px 80px;
+      padding: 36px 20px 84px;
     }
+
     .hero-banner {
-      background: var(--card-bg);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 32px 24px;
+      border-radius: 20px;
+      padding: 34px 26px 28px;
       margin-bottom: 36px;
       text-align: center;
+      box-shadow: var(--shadow-soft);
     }
     .badge {
-      display: inline-block;
-      background: rgba(0, 158, 88, 0.12);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(5, 150, 105, 0.12);
       color: var(--green);
       font-weight: 700;
       font-size: 0.82rem;
-      padding: 4px 12px;
-      border-radius: 20px;
+      padding: 5px 14px;
+      border-radius: 999px;
       margin-bottom: 14px;
     }
     .hero-title {
-      font-size: 1.85rem;
-      font-weight: 800;
-      line-height: 1.35;
+      font-size: 1.95rem;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
       margin-bottom: 12px;
     }
     .hero-subtitle {
       color: var(--muted);
-      font-size: 0.95rem;
-      max-width: 660px;
-      margin: 0 auto 24px;
+      font-size: 0.96rem;
+      max-width: 680px;
+      margin: 0 auto 18px;
     }
-    .quick-summary {
-      text-align: left;
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .hero-pill {
+      font-size: 0.8rem;
+      color: var(--muted);
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 18px;
-      margin-bottom: 24px;
-      font-size: 0.95rem;
+      padding: 5px 12px;
+      border-radius: 999px;
     }
 
     .exchange-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
       gap: 16px;
       text-align: left;
-      margin-top: 15px;
     }
     @media (max-width: 480px) {
       .exchange-grid { grid-template-columns: 1fr; }
-      .hero-title { font-size: 1.5rem; }
+      .hero-title { font-size: 1.52rem; }
+      .hero-banner { padding: 24px 16px; border-radius: 16px; }
     }
 
-    /* 品牌主题变量 */
+    /* 品牌色变量 */
     .ex-card {
-      --brand-bg: #111318;
+      --brand-bg: linear-gradient(135deg, #2752e7 0%, #00c4d4 100%);
       --brand-fg: #ffffff;
       --brand-glow: rgba(39, 82, 231, 0.35);
       --brand-accent: var(--accent);
-      background: var(--bg);
+      position: relative;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 16px;
       padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
-      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .ex-card:hover {
-      border-color: var(--brand-accent);
-      transform: translateY(-3px);
-      box-shadow: 0 12px 28px -10px var(--brand-glow);
+      border-color: color-mix(in srgb, var(--brand-accent) 55%, var(--border));
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -14px var(--brand-glow);
     }
-
-    .ex-card[data-brand="okx"],
-    .ex-card[data-brand="okx_download"] {
-      --brand-bg: #0f1115;
+    .ex-card[data-brand="okx"] {
+      --brand-bg: linear-gradient(135deg, #0d1015 0%, #262c36 100%);
       --brand-fg: #ffffff;
-      --brand-accent: #111111;
-      --brand-glow: rgba(17, 17, 17, 0.38);
+      --brand-accent: #1d222b;
+      --brand-glow: rgba(13, 16, 21, 0.38);
+    }
+    .ex-card[data-brand="okx_download"] {
+      --brand-bg: linear-gradient(135deg, #059669 0%, #0f172a 100%);
+      --brand-fg: #ffffff;
+      --brand-accent: #059669;
+      --brand-glow: rgba(5, 150, 105, 0.38);
     }
     @media (prefers-color-scheme: dark) {
-      .ex-card[data-brand="okx"],
-      .ex-card[data-brand="okx_download"] {
-        --brand-bg: #f3f5f8;
+      .ex-card[data-brand="okx"] {
+        --brand-bg: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
         --brand-fg: #0b0e11;
-        --brand-accent: #e5e9f0;
-        --brand-glow: rgba(243, 245, 248, 0.28);
+        --brand-accent: #e2e8f0;
+        --brand-glow: rgba(248, 250, 252, 0.26);
       }
     }
     .ex-card[data-brand="binance"] {
-      --brand-bg: linear-gradient(135deg, #f3ba2f 0%, #f7cb52 100%);
+      --brand-bg: linear-gradient(135deg, #f3ba2f 0%, #ffd454 100%);
       --brand-fg: #121417;
       --brand-accent: #f3ba2f;
       --brand-glow: rgba(243, 186, 47, 0.45);
     }
     .ex-card[data-brand="bitget"] {
-      --brand-bg: linear-gradient(135deg, #00c4d4 0%, #0099ff 100%);
-      --brand-fg: #06131a;
+      --brand-bg: linear-gradient(135deg, #00d2e0 0%, #0088ff 100%);
+      --brand-fg: #06141c;
       --brand-accent: #00b8d9;
       --brand-glow: rgba(0, 196, 212, 0.45);
     }
@@ -303,19 +337,19 @@
       --brand-glow: rgba(35, 84, 230, 0.42);
     }
     .ex-card[data-brand="htx"] {
-      --brand-bg: linear-gradient(135deg, #1a6dff 0%, #0b3fd6 100%);
+      --brand-bg: linear-gradient(135deg, #2475ff 0%, #0b3fd6 100%);
       --brand-fg: #ffffff;
-      --brand-accent: #1a6dff;
-      --brand-glow: rgba(26, 109, 255, 0.45);
+      --brand-accent: #2475ff;
+      --brand-glow: rgba(36, 117, 255, 0.45);
     }
     .ex-card[data-brand="bybit"] {
-      --brand-bg: linear-gradient(135deg, #ff9b1a 0%, #f57c00 100%);
-      --brand-fg: #14110b;
-      --brand-accent: #f7931a;
-      --brand-glow: rgba(247, 147, 26, 0.45);
+      --brand-bg: linear-gradient(135deg, #17181c 0%, #2b2d34 100%);
+      --brand-fg: #f7a600;
+      --brand-accent: #f7a600;
+      --brand-glow: rgba(247, 166, 0, 0.42);
     }
     .ex-card[data-brand="weex"] {
-      --brand-bg: linear-gradient(135deg, #7c5cff 0%, #4b32e6 100%);
+      --brand-bg: linear-gradient(135deg, #8b6eff 0%, #4b32e6 100%);
       --brand-fg: #ffffff;
       --brand-accent: #7c5cff;
       --brand-glow: rgba(124, 92, 255, 0.45);
@@ -335,16 +369,16 @@
       min-width: 0;
     }
     .ex-logo-badge {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
       background: var(--brand-bg);
       color: var(--brand-fg);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.14);
+      box-shadow: 0 6px 14px -6px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.28);
     }
     .ex-name {
       font-size: 1.06rem;
@@ -354,10 +388,11 @@
     }
     .ex-badge {
       font-size: 0.72rem;
-      padding: 2px 8px;
-      border-radius: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
       font-weight: 700;
-      background: rgba(39, 82, 231, 0.12);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
       color: var(--accent);
       white-space: nowrap;
     }
@@ -365,21 +400,22 @@
     .code-box {
       background: var(--card-bg);
       border: 1px dashed var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       padding: 8px 12px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-size: 0.86rem;
     }
-    .code-val { font-family: monospace; font-weight: 700; color: var(--accent); font-size: 1.02rem; }
+    .code-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; color: var(--accent); font-size: 1.02rem; }
     .btn-copy {
-      background: var(--bg);
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 3px 10px;
-      border-radius: 5px;
+      padding: 4px 11px;
+      border-radius: 7px;
       font-size: 0.76rem;
+      font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -388,8 +424,13 @@
       color: var(--accent);
       transform: translateY(-1px);
     }
+    .btn-copy.copied {
+      background: rgba(5, 150, 105, 0.14);
+      border-color: var(--green);
+      color: var(--green);
+    }
 
-    /* 高亮品牌按钮 + 悬停扫光/抬升/光晕特效 */
+    /* 高亮品牌按钮 + 悬停流光扫光/抬升/光晕特效 */
     .btn-main {
       position: relative;
       overflow: hidden;
@@ -401,52 +442,44 @@
       background: var(--brand-bg);
       color: var(--brand-fg) !important;
       font-weight: 800;
-      padding: 11px 16px;
-      border-radius: 9px;
+      padding: 12px 16px;
+      border-radius: 11px;
       text-align: center;
       text-decoration: none !important;
       font-size: 0.92rem;
       letter-spacing: 0.01em;
-      box-shadow: 0 4px 14px -4px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.25);
+      box-shadow: 0 6px 18px -6px var(--brand-glow), inset 0 1px 0 rgba(255,255,255,0.34);
       transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
     }
     .btn-main::before {
       content: "";
       position: absolute;
       top: 0;
-      left: -120%;
-      width: 75%;
+      left: -125%;
+      width: 72%;
       height: 100%;
-      background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.38) 50%, transparent 100%);
-      transform: skewX(-20deg);
-      transition: left 0.55s ease;
+      background: linear-gradient(115deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+      transform: skewX(-22deg);
+      transition: left 0.58s cubic-bezier(0.22, 1, 0.36, 1);
       pointer-events: none;
     }
     .btn-main:hover {
       transform: translateY(-2px) scale(1.015);
-      filter: brightness(1.06);
-      box-shadow: 0 10px 24px -4px var(--brand-glow), 0 0 0 2px color-mix(in srgb, var(--brand-accent) 45%, transparent);
+      filter: brightness(1.07);
+      box-shadow: 0 12px 26px -6px var(--brand-glow), 0 0 0 2px color-mix(in srgb, var(--brand-accent) 45%, transparent);
     }
-    .btn-main:hover::before {
-      left: 145%;
-    }
-    .btn-main:active {
-      transform: translateY(0) scale(0.99);
-    }
+    .btn-main:hover::before { left: 145%; }
+    .btn-main:active { transform: translateY(0) scale(0.99); }
     .btn-logo {
-      width: 18px;
-      height: 18px;
+      width: 20px;
+      height: 20px;
       flex-shrink: 0;
       display: inline-flex;
       align-items: center;
       justify-content: center;
     }
-    .btn-arrow {
-      transition: transform 0.22s ease;
-    }
-    .btn-main:hover .btn-arrow {
-      transform: translateX(3px);
-    }
+    .btn-arrow { transition: transform 0.22s ease; }
+    .btn-main:hover .btn-arrow { transform: translateX(3px); }
 
     @media (prefers-reduced-motion: reduce) {
       .ex-card, .btn-main, .btn-main::before, .btn-arrow, .btn-copy {
@@ -455,56 +488,80 @@
       }
     }
 
+    .content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow-soft);
+    }
+    @media (max-width: 480px) { .content { padding: 22px 16px; border-radius: 16px; } }
+    .quick-summary {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
     .content h2 {
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin: 36px 0 16px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin: 34px 0 14px;
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
     }
-    .content h3 { font-size: 1.15rem; margin: 22px 0 10px; }
-    .content p { margin-bottom: 16px; }
-    .content ul, .content ol { margin-bottom: 20px; padding-left: 22px; }
+    .content h2:first-of-type { margin-top: 8px; }
+    .content h3 { font-size: 1.1rem; margin: 20px 0 8px; }
+    .content p { margin-bottom: 14px; color: var(--text); }
+    .content ul, .content ol { margin-bottom: 18px; padding-left: 22px; }
     .content li { margin-bottom: 8px; }
     .danger-box {
       background: rgba(235, 77, 75, 0.08);
+      border: 1px solid rgba(235, 77, 75, 0.22);
       border-left: 4px solid #eb4d4b;
       padding: 14px 18px;
-      border-radius: 0 8px 8px 0;
+      border-radius: 12px;
       margin: 20px 0;
     }
     .article-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin: 20px 0;
+      gap: 14px;
+      margin: 18px 0;
     }
     .article-card {
       background: var(--card-bg);
       border: 1px solid var(--border);
       padding: 18px;
-      border-radius: 8px;
+      border-radius: 14px;
       color: inherit;
       text-decoration: none;
       display: block;
-      transition: transform 0.2s, border-color 0.2s;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .article-card:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
-    .article-card h3 { margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent); }
-    .article-card p { font-size: 0.88rem; margin: 0; color: var(--muted) !important; }
+    .article-card:hover {
+      transform: translateY(-3px);
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+      box-shadow: var(--shadow-soft);
+      text-decoration: none;
+    }
+    .article-card h3 { margin: 0 0 6px 0; font-size: 1.02rem; color: var(--accent); }
+    .article-card p { font-size: 0.86rem; margin: 0; color: var(--muted) !important; }
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 0;
       text-align: center;
       font-size: 0.85rem;
       color: var(--muted);
-      margin-top: 50px;
+      margin-top: 42px;
     }
   </style>
 </head>
 <body>
   <header class="header-bar">
-    <a href="./index.html" class="logo">⬛ 安全接入导航</a>
+    <a href="./index.html" class="logo"><span class="logo-dot" aria-hidden="true"></span>安全接入导航</a>
     <button class="menu-toggle" onclick="toggleMenu()" aria-label="切换导航菜单" aria-expanded="false" id="menuToggleBtn">☰</button>
     <nav class="nav-links" id="navLinks">
       <a href="./index.html">首页</a>
@@ -533,6 +590,12 @@
       <div class="badge">🛡️ 官方正版通道与安全接入指引</div>
       <h1 class="hero-title">主流交易平台官方入口归档</h1>
       <p class="hero-subtitle">规避搜索引擎仿冒钓鱼链接 · 核对实名认证与双端下载路径 · 注册后建议立即开启 2FA 与防钓鱼码</p>
+      <div class="hero-pills" aria-hidden="true">
+        <span class="hero-pill">内嵌矢量 Logo</span>
+        <span class="hero-pill">邀请码一键复制</span>
+        <span class="hero-pill">品牌色高亮按钮</span>
+        <span class="hero-pill">C2C 防风控基线</span>
+      </div>
 
       <div class="exchange-grid" id="exchange-grid">
         <div class="ex-card" data-brand="okx">
@@ -552,7 +615,7 @@
           </div>
           <a href="https://www.mitxcqvwnhj.com/join/39388355" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="okx">
             <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往 欧易 OKX 官方通道</span>
+            <span>前往欧易 OKX 官方通道</span>
             <span class="btn-arrow">→</span>
           </a>
         </div>
@@ -574,7 +637,7 @@
           </div>
           <a href="https://www.bsmkweb.net/join?ref=S5AG1FYG" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="binance">
             <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往 币安 Binance 官方通道</span>
+            <span>前往币安 Binance 官方通道</span>
             <span class="btn-arrow">→</span>
           </a>
         </div>
@@ -596,7 +659,7 @@
           </div>
           <a href="https://www.bitget.com/zh-CN/register?channelCode=71qu0451" target="_blank" rel="noopener noreferrer nofollow" referrerpolicy="no-referrer" class="btn-main" data-track="bitget">
             <span class="btn-logo" aria-hidden="true"></span>
-            <span>前往 Bitget 交易所 官方通道</span>
+            <span>前往 Bitget 官方通道</span>
             <span class="btn-arrow">→</span>
           </a>
         </div>
@@ -618,18 +681,9 @@
 
       <h2>二、 基础接入与安全配置步骤</h2>
       <ol>
-        <li>
-          <strong>确认入口与邀请码</strong>：<br>
-          通过上方卡片进入对应平台页面，如页面未自动填入邀请码，可点击“复制”手动填入对应代码。
-        </li>
-        <li>
-          <strong>完成实名认证（KYC）</strong>：<br>
-          按平台提示提交证件信息与人脸核验，确保本人操作且信息准确。
-        </li>
-        <li>
-          <strong>配置安全三件套与 C2C 规范</strong>：<br>
-          第一时间绑定谷歌验证器/安全密钥、设置防钓鱼码；涉及 C2C 交易时，选择高成交量、高完成率商家，转账备注保持留空。
-        </li>
+        <li><strong>确认入口与邀请码</strong>：通过上方卡片进入对应平台页面，如页面未自动填入邀请码，可点击“复制”手动填入对应代码。</li>
+        <li><strong>完成实名认证（KYC）</strong>：按平台提示提交证件信息与人脸核验，确保本人操作且信息准确。</li>
+        <li><strong>配置安全三件套与 C2C 规范</strong>：第一时间绑定谷歌验证器/安全密钥、设置防钓鱼码；涉及 C2C 交易时，选择高成交量、高完成率商家，转账备注保持留空。</li>
       </ol>
 
       <div class="danger-box">
@@ -681,7 +735,6 @@
       </div>
 
       <h2>五、 常见问题（FAQ）</h2>
-
       <h3>1. 邀请码必须填写吗？</h3>
       <p>部分平台支持通过链接自动带出或手动补填，通常在注册阶段确认即可；注册完成后建议立即完善 2FA 与防钓鱼码。</p>
 
@@ -695,25 +748,25 @@
   </div>
 
   <script>
-    const CONFIG_CACHE_KEY = 'exchange_config_cache_v3';
-    const CONFIG_VERSION = '20261224-2';
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v6';
+    const CONFIG_VERSION = '20261224-6';
 
     const BRAND_SVG = {
-      okx: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="9.5" y="3" width="5" height="5" rx="1"/><rect x="16" y="3" width="5" height="5" rx="1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><rect x="3" y="16" width="5" height="5" rx="1"/><rect x="9.5" y="16" width="5" height="5" rx="1"/><rect x="16" y="16" width="5" height="5" rx="1"/></svg>',
-      okx_download: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>',
-      binance: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.5 15.6 6.1 9.6 12.1 6 8.5 12 2.5Zm6 6 3.5 3.5L18 15.5 14.5 12 18 8.5ZM6 12l3.5 3.5L6 19 2.5 15.5 6 12Zm6 5.9 3.6-3.6 3.6 3.6L12 21.5l-7.2-7.2 3.6-3.6 3.6 3.6Z"/></svg>',
-      bitget: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.5 4.5h7.2l4.8 4.8-4.4 4.4 4.4 4.4-4.8 4.8H6.5l4.8-4.8-4.8-4.8 4.8-4.8-4.8-4.4Z"/></svg>',
-      gate: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="12" cy="12" r="7.5"/><path d="M12 12h6.5"/></svg>',
-      htx: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.8c4.4 4.6 6.8 8.2 6.8 11.4a6.8 6.8 0 0 1-13.6 0c0-3.2 2.4-6.8 6.8-11.4Z"/></svg>',
-      bybit: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M4 5h10.5a4.5 4.5 0 0 1 1.6 8.7A4.8 4.8 0 0 1 14.8 23H4V5Zm4 3.5v4.5h6a2.25 2.25 0 0 0 0-4.5H8Zm0 7.8v3.2h6.3a2.2 2.2 0 0 0 0-4.4H8v1.2Z"/></svg>',
-      weex: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l4.2 12L12 9l4.8 9L21 6"/></svg>'
+      okx: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><rect x="3" y="3" width="5.2" height="5.2" rx="1"/><rect x="15.8" y="3" width="5.2" height="5.2" rx="1"/><rect x="9.4" y="9.4" width="5.2" height="5.2" rx="1"/><rect x="3" y="15.8" width="5.2" height="5.2" rx="1"/><rect x="15.8" y="15.8" width="5.2" height="5.2" rx="1"/></svg>',
+      okx_download: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>',
+      binance: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.2 15.8 6 12 9.8 8.2 6 12 2.2Zm6.1 6.1L21.8 12l-3.7 3.7-3.7-3.7 3.7-3.7ZM5.9 8.3 9.6 12l-3.7 3.7L2.2 12l3.7-3.7ZM12 14.2 15.8 18 12 21.8 8.2 18l3.8-3.8Zm0-3.9 1.7 1.7-1.7 1.7-1.7-1.7L12 10.3Z"/></svg>',
+      bitget: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M10.4 3.5h4.2l4.8 4.8-4.2 4.2-4.8-4.8L10.4 3.5Zm3.2 17H9.4l-4.8-4.8 4.2-4.2 4.8 4.8v4.2Z"/></svg>',
+      gate: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M12 12h7.5"/></svg>',
+      htx: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.6 2.5c.8 3.2-.6 5.8-2.4 7.7-1.5 1.6-2.8 3.3-2.4 5.8.2 1.6 1.2 3.1 2.7 3.9-2.8-.2-5.5-2.3-5.9-5.7-.4-3.3 1.8-6.4 4.2-8.8 1.2-1.2 2.5-2.2 3.8-2.9Zm2.3 5.2c1.8 2 3.1 4.4 2.7 7.1-.4 2.8-2.5 5-5.3 5.6 1.5-1 2.3-2.7 2-4.6-.3-2.1-1.6-3.7-1.2-5.9.2-1 .8-1.7 1.8-2.2Z"/></svg>',
+      bybit: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><text x="12" y="16.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11.5" letter-spacing="-0.5">BYB</text><rect x="15.2" y="5.5" width="2.8" height="4.2" rx="0.5"/></svg>',
+      weex: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 6.2 7 17.8l5-9.2 5 9.2 4.2-11.6"/></svg>'
     };
 
-    function createBrandSvg(key) {
+    function createSvgNode(key) {
       const markup = BRAND_SVG[key] || BRAND_SVG.okx;
       const doc = new DOMParser().parseFromString(markup, 'image/svg+xml');
       const svg = doc.documentElement;
-      return svg && svg.nodeName.toLowerCase() === 'svg' ? document.importNode(svg, true) : null;
+      return svg && svg.nodeName.toLowerCase() === 'svg' ? document.importNode(svg, true) : document.createTextNode('');
     }
 
     function toggleMenu() {
@@ -768,8 +821,7 @@
       const logoBadge = document.createElement('span');
       logoBadge.className = 'ex-logo-badge';
       logoBadge.setAttribute('aria-hidden', 'true');
-      const headSvg = createBrandSvg(key);
-      if (headSvg) logoBadge.appendChild(headSvg);
+      logoBadge.appendChild(createSvgNode(key));
 
       const nameEl = document.createElement('span');
       nameEl.className = 'ex-name';
@@ -818,12 +870,11 @@
       const btnLogo = document.createElement('span');
       btnLogo.className = 'btn-logo';
       btnLogo.setAttribute('aria-hidden', 'true');
-      const btnSvg = createBrandSvg(key);
-      if (btnSvg) btnLogo.appendChild(btnSvg);
+      btnLogo.appendChild(createSvgNode(key));
 
       const btnText = document.createElement('span');
       btnText.textContent = key === 'okx_download'
-        ? `立即下载 ${item.name || key}`
+        ? '立即下载欧易安卓包'
         : `前往 ${item.name || key} 官方通道`;
 
       const btnArrow = document.createElement('span');
@@ -840,13 +891,11 @@
         const key = card.dataset.brand || '';
         const headBadge = card.querySelector('.ex-logo-badge');
         if (headBadge && !headBadge.childElementCount) {
-          const svg = createBrandSvg(key);
-          if (svg) headBadge.appendChild(svg);
+          headBadge.appendChild(createSvgNode(key));
         }
         const btnLogo = card.querySelector('.btn-main .btn-logo');
         if (btnLogo && !btnLogo.childElementCount) {
-          const svg = createBrandSvg(key);
-          if (svg) btnLogo.appendChild(svg);
+          btnLogo.appendChild(createSvgNode(key));
         }
       });
     }
@@ -880,7 +929,11 @@
       const originalText = btn.textContent;
       const done = (msg = '已复制 ✓') => {
         btn.textContent = msg;
-        setTimeout(() => { btn.textContent = originalText; }, 1500);
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove('copied');
+        }, 1500);
       };
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
