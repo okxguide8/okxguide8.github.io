@@ -5,13 +5,13 @@
   <meta name="google-site-verification" content="Gwnv-RsTFemPWOogYiXBF5BHaiSAZBmSvHqWObCEglo" />
   <meta name="msvalidate.01" content="0B86F96B9C27C936A8B67328825FD266" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2026 欧易(OKX)/币安(Binance)注册教程与官方入口｜KYC、下载与防冻卡指南</title>
-  <meta name="description" content="整理主流交易平台官方正版访问通道、注册邀请码说明、实名认证流程、iOS 客户端获取方式及 C2C 出入金防风控与防钓鱼安全规范。">
-  <meta name="keywords" content="欧易注册,币安注册,WEEX,Bybit,Bitget,Gate,HTX,C2C防冻卡,Web3安全指南">
+  <title>2026 欧易(OKX)/币安(Binance)/Bitget注册教程与官方入口｜KYC、下载与防冻卡指南</title>
+  <meta name="description" content="整理欧易 OKX、币安 Binance、Bitget、Gate.io、HTX、Bybit、WEEX 官方正版访问通道、注册邀请码与返佣说明、实名认证流程、iOS 客户端获取方式及 C2C 防冻卡安全规范。">
+  <meta name="keywords" content="欧易注册,币安注册,Bitget注册,WEEX,Bybit,Gate,HTX,手续费返现,C2C防冻卡,Web3安全指南">
   <link rel="canonical" href="https://okxguide8.github.io/">
 
   <meta property="og:title" content="2026 主流交易所官方入口与安全接入指南">
-  <meta property="og:description" content="官方正版访问通道归档，涵盖实名认证、iOS 客户端获取与基础安全配置。">
+  <meta property="og:description" content="官方正版访问通道归档，涵盖 OKX、币安、Bitget 等平台实名认证、iOS 客户端获取与基础安全配置。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://okxguide8.github.io/">
 
@@ -190,7 +190,7 @@
     }
 
     .container {
-      max-width: 860px;
+      max-width: 880px;
       margin: 0 auto;
       padding: 36px 20px 80px;
     }
@@ -221,7 +221,7 @@
     .hero-subtitle {
       color: var(--muted);
       font-size: 0.95rem;
-      max-width: 640px;
+      max-width: 660px;
       margin: 0 auto 24px;
     }
     .quick-summary {
@@ -236,7 +236,7 @@
 
     .exchange-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 16px;
       text-align: left;
       margin-top: 15px;
@@ -254,23 +254,30 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 12px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .ex-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
     }
     .ex-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       margin-bottom: 8px;
     }
-    .ex-name { font-size: 1.15rem; font-weight: 800; color: var(--text); }
+    .ex-name { font-size: 1.1rem; font-weight: 800; color: var(--text); }
     .ex-badge {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       padding: 2px 8px;
       border-radius: 4px;
       font-weight: 700;
       background: rgba(39, 82, 231, 0.12);
       color: var(--accent);
+      white-space: nowrap;
     }
-    .ex-desc { font-size: 0.86rem; color: var(--muted); margin-bottom: 12px; }
+    .ex-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6; }
     .code-box {
       background: var(--card-bg);
       border: 1px dashed var(--border);
@@ -279,9 +286,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
-    .code-val { font-family: monospace; font-weight: 700; color: var(--accent); font-size: 1.05rem; }
+    .code-val { font-family: monospace; font-weight: 700; color: var(--accent); font-size: 1.02rem; }
     .btn-copy {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -291,6 +298,7 @@
       font-size: 0.76rem;
       cursor: pointer;
     }
+    .btn-copy:hover { border-color: var(--accent); color: var(--accent); }
     .btn-main {
       display: block;
       width: 100%;
@@ -301,7 +309,7 @@
       border-radius: 6px;
       text-align: center;
       text-decoration: none !important;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       transition: opacity 0.2s;
     }
     .btn-main:hover { opacity: 0.85; }
@@ -338,10 +346,11 @@
       color: inherit;
       text-decoration: none;
       display: block;
-      transition: transform 0.2s;
+      transition: transform 0.2s, border-color 0.2s;
     }
-    .article-card:hover { transform: translateY(-2px); text-decoration: none; }
-    .article-card p { color: var(--muted) !important; }
+    .article-card:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+    .article-card h3 { margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent); }
+    .article-card p { font-size: 0.88rem; margin: 0; color: var(--muted) !important; }
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 0;
@@ -368,9 +377,10 @@
           <a href="./article-kyc.html">KYC 认证</a>
           <a href="./article-ios.html">iOS 下载</a>
           <a href="./article-deposit.html">防冻卡教程</a>
+          <a href="./article-okx.html">OKX 指南</a>
           <a href="./article-binance.html">币安指南</a>
-          <a href="./article-htx.html">HTX 指南</a>
           <a href="./article-bitget.html">Bitget 指南</a>
+          <a href="./article-htx.html">HTX 指南</a>
           <a href="./article-bybit.html">Bybit 指南</a>
         </div>
       </div>
@@ -387,10 +397,10 @@
         <div class="ex-card">
           <div>
             <div class="ex-header">
-              <span class="ex-name">OKX 欧易</span>
-              <span class="ex-badge">主推通道</span>
+              <span class="ex-name">欧易 OKX</span>
+              <span class="ex-badge">20% 手续费返现</span>
             </div>
-            <p class="ex-desc">支持现货、合约与 Web3 钱包，注册时请核对邀请码与居住地选项。</p>
+            <p class="ex-desc">国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。</p>
             <div class="code-box">
               <span>邀请码：<span class="code-val">39388355</span></span>
               <button type="button" class="btn-copy" data-code="39388355" data-key="okx">复制</button>
@@ -402,16 +412,31 @@
         <div class="ex-card">
           <div>
             <div class="ex-header">
-              <span class="ex-name">Binance 币安</span>
-              <span class="ex-badge">返佣通道</span>
+              <span class="ex-name">币安 Binance</span>
+              <span class="ex-badge">全球交易量第一</span>
             </div>
-            <p class="ex-desc">流动性与币种覆盖较全，开户后建议第一时间绑定 2FA 与防钓鱼码。</p>
+            <p class="ex-desc">全球最大的加密货币交易所，深度极佳，币种最丰富。</p>
             <div class="code-box">
               <span>邀请码：<span class="code-val">S5AG1FYG</span></span>
               <button type="button" class="btn-copy" data-code="S5AG1FYG" data-key="binance">复制</button>
             </div>
           </div>
           <a href="./article-binance.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="binance">查看币安接入说明 →</a>
+        </div>
+
+        <div class="ex-card">
+          <div>
+            <div class="ex-header">
+              <span class="ex-name">Bitget 交易所</span>
+              <span class="ex-badge">20% 手续费返现</span>
+            </div>
+            <p class="ex-desc">全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。</p>
+            <div class="code-box">
+              <span>邀请码：<span class="code-val">71qu0451</span></span>
+              <button type="button" class="btn-copy" data-code="71qu0451" data-key="bitget">复制</button>
+            </div>
+          </div>
+          <a href="./article-bitget.html" rel="noopener noreferrer nofollow" class="btn-main" data-track="bitget">查看 Bitget 接入说明 →</a>
         </div>
       </div>
     </div>
@@ -460,28 +485,36 @@
       <h2>四、 📚 进阶安全与操作指南</h2>
       <div class="article-grid">
         <a href="./article-kyc.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">📄 实名认证（KYC）流程说明 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">了解证件上传、人脸识别与常见驳回原因，减少反复提交。</p>
+          <h3>📄 实名认证（KYC）流程说明 ➔</h3>
+          <p>了解证件上传、人脸识别与常见驳回原因，减少反复提交。</p>
         </a>
         <a href="./article-ios.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">📱 iOS 客户端获取指南 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">梳理海外 Apple ID 切换与官方商店下载注意事项，避开危险共享账号。</p>
+          <h3>📱 iOS 客户端获取指南 ➔</h3>
+          <p>梳理海外 Apple ID 切换与官方商店下载注意事项，避开危险共享账号。</p>
         </a>
         <a href="./article-deposit.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🛡️ C2C 交易与银行卡隔离 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">梳理商家筛选、转账备注规范及账户隔离的基本做法。</p>
+          <h3>🛡️ C2C 交易与银行卡隔离 ➔</h3>
+          <p>梳理商家筛选、转账备注规范及账户隔离的基本做法。</p>
         </a>
         <a href="./article-binance.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🟡 币安开户与安全指南 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">费率结构、身份认证与常见风控排查说明。</p>
-        </a>
-        <a href="./article-htx.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🔵 HTX 操作与注意事项 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">充提网络核对、账户安全与基础使用路径。</p>
+          <h3>🟡 币安开户与安全指南 ➔</h3>
+          <p>费率结构、身份认证与常见风控排查说明。</p>
         </a>
         <a href="./article-bitget.html" class="article-card">
-          <h3 style="margin: 0 0 8px 0; font-size: 1.05rem; color: var(--accent);">🟣 Bitget 与 Bybit 对比 ➔</h3>
-          <p style="font-size: 0.88rem; margin: 0;">结合 <a href="./article-bybit.html">Bybit 指南</a> 与 <a href="./rebate.html">返佣计算器</a> 评估手续费。</p>
+          <h3>🟣 Bitget 注册与跟单指南 ➔</h3>
+          <p>了解 Bitget 合约、一键跟单功能与安全设置要点。</p>
+        </a>
+        <a href="./article-bybit.html" class="article-card">
+          <h3>🟠 Bybit 开户与操作指南 ➔</h3>
+          <p>衍生品交易、Launchpad 参与规则及账户安全配置。</p>
+        </a>
+        <a href="./article-htx.html" class="article-card">
+          <h3>🔵 HTX 操作与注意事项 ➔</h3>
+          <p>充提网络核对、账户安全与基础使用路径。</p>
+        </a>
+        <a href="./rebate.html" class="article-card">
+          <h3>🧮 现货/合约返佣计算器 ➔</h3>
+          <p>输入交易量与费率比例，快速测算手续费返现收益。</p>
         </a>
       </div>
 
@@ -500,8 +533,8 @@
   </div>
 
   <script>
-    const CONFIG_CACHE_KEY = 'exchange_config_cache_v1';
-    const CONFIG_VERSION = '20261223';
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v2';
+    const CONFIG_VERSION = '20261224';
 
     function toggleMenu() {
       const navLinks = document.getElementById('navLinks');
@@ -589,7 +622,9 @@
       linkEl.rel = 'noopener noreferrer nofollow';
       linkEl.referrerPolicy = 'no-referrer';
       linkEl.dataset.track = key;
-      linkEl.textContent = `前往 ${item.name || key} 官方通道 →`;
+      linkEl.textContent = key === 'okx_download'
+        ? `立即下载 ${item.name || key} →`
+        : `前往 ${item.name || key} 官方通道 →`;
 
       card.append(top, linkEl);
       return card;
