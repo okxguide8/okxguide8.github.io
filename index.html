@@ -164,7 +164,7 @@
       .dropdown-btn { display: none; }
     }
 
-    .container { max-width: 1040px; margin: 0 auto; padding: 34px 20px 84px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 34px 20px 84px; }
 
     .hero-banner {
       background: linear-gradient(180deg, rgba(20, 27, 38, 0.92) 0%, rgba(14, 19, 27, 0.96) 100%);
@@ -194,7 +194,7 @@
 
     .exchange-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(315px, 1fr));
       gap: 16px;
     }
     @media (max-width: 480px) {
@@ -202,7 +202,6 @@
       .hero-title { font-size: 1.5rem; }
     }
 
-    /* 同行同款：深色卡片 + 白底圆角 Logo 徽章位 */
     .ex-card {
       --btn-bg: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
       --btn-fg: #0b0f17;
@@ -215,6 +214,7 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
+      min-width: 0;
       transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
     }
     .ex-card:hover {
@@ -258,58 +258,69 @@
       --btn-glow: rgba(163, 230, 53, 0.38);
     }
 
+    /* 修复头部重疊與擠壓 */
     .ex-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       margin-bottom: 10px;
     }
-    .ex-brand-wrap { display: flex; align-items: center; gap: 12px; min-width: 0; }
-
-    /* 白底圆角徽章框（对齐参考图） */
+    .ex-brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
     .logo-plate {
-      height: 38px;
-      min-width: 84px;
-      padding: 0 10px;
-      border-radius: 10px;
+      height: 34px;
+      width: 56px;
+      min-width: 56px;
+      padding: 0 6px;
+      border-radius: 9px;
       background: #ffffff;
       color: #0b0f17;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
       flex-shrink: 0;
       box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
       overflow: hidden;
     }
     .logo-plate img {
-      height: 22px;
+      max-height: 22px;
+      max-width: 44px;
       width: auto;
-      max-width: 96px;
+      height: auto;
       object-fit: contain;
       display: block;
     }
     .logo-fallback {
       font-weight: 900;
-      font-size: 0.86rem;
+      font-size: 0.78rem;
       letter-spacing: -0.02em;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
       white-space: nowrap;
     }
-
-    .ex-name { font-size: 1.05rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+    .ex-name {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
     .ex-badge {
-      font-size: 0.72rem;
-      padding: 3px 9px;
+      font-size: 0.7rem;
+      padding: 2px 8px;
       border-radius: 999px;
       font-weight: 700;
       background: rgba(163, 230, 53, 0.12);
       border: 1px solid rgba(163, 230, 53, 0.28);
       color: var(--accent);
       white-space: nowrap;
+      flex-shrink: 0;
     }
     .ex-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6; }
 
@@ -338,7 +349,6 @@
     .btn-copy:hover { border-color: var(--accent); color: var(--accent); }
     .btn-copy.copied { background: rgba(34, 197, 94, 0.16); border-color: var(--green); color: var(--green); }
 
-    /* 按钮强制单行 + 悬停流光与光晕 */
     .btn-main {
       position: relative;
       overflow: hidden;
@@ -515,25 +525,24 @@
   </div>
 
   <script>
-    const CONFIG_CACHE_KEY = 'exchange_config_cache_v7';
-    const CONFIG_VERSION = '20261224-7';
+    const CONFIG_CACHE_KEY = 'exchange_config_cache_v8';
+    const CONFIG_VERSION = '20261224-8';
 
-    // 放上你的官方 Logo 文件路径即可自动显示；若未上传，自动回退到高对比度品牌字标
     const LOGO_ASSETS = {
-  okx: { src: './okx.png', text: 'OKX', color: '#0b0f17' },
-  okx_download: { src: './okx.png', text: 'APK', color: '#059669' },
-  binance: { src: './binance.png', text: 'Binance', color: '#d99b00' },
-  bitget: { src: './bitget.png', text: 'Bitget', color: '#00a3c4' },
-  gate: { src: './gate.png', text: 'Gate', color: '#1769ff' },
-  htx: { src: './htx.png', text: 'HTX', color: '#1d4ed8' },
-  bybit: { src: './bybit.png', text: 'Bybit', color: '#ea580c' },
-  weex: { src: './weex.png', text: 'WEEX', color: '#5b3df5' }
-};
+      okx: { src: './okx.png', text: 'OKX', color: '#0b0f17' },
+      okx_download: { src: './okx.png', text: 'APK', color: '#059669' },
+      binance: { src: './binance.png', text: 'Binance', color: '#d99b00' },
+      bitget: { src: './bitget.png', text: 'Bitget', color: '#00a3c4' },
+      gate: { src: './gate.png', text: 'Gate', color: '#1769ff' },
+      htx: { src: './htx.png', text: 'HTX', color: '#1d4ed8' },
+      bybit: { src: './bybit.png', text: 'Bybit', color: '#ea580c' },
+      weex: { src: './weex.png', text: 'WEEX', color: '#5b3df5' }
+    };
 
     const FALLBACK_DATA = {
-      okx: { name: '欧易 OKX', badge: '20% 手续费返现', desc: '国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。', code: '39388355', link: 'https://www.mitxcqvwnhj.com/join/39388355' },
-      binance: { name: '币安 Binance', badge: '全球交易量第一', desc: '全球最大的加密货币交易所，深度极佳，币种最丰富。', code: 'S5AG1FYG', link: 'https://www.bsmkweb.net/join?ref=S5AG1FYG' },
-      bitget: { name: 'Bitget 交易所', badge: '20% 手续费返现', desc: '全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。', code: '71qu0451', link: 'https://www.bitget.com/zh-CN/register?channelCode=71qu0451' }
+      okx: { name: '欧易 OKX', badge: '20% 返现', desc: '国内免翻墙直连，C2C防冻卡机制成熟，Web3生态最强。', code: '39388355', link: 'https://www.mitxcqvwnhj.com/join/39388355' },
+      binance: { name: '币安 Binance', badge: '交易量第一', desc: '全球最大的加密货币交易所，深度极佳，币种最丰富。', code: 'S5AG1FYG', link: 'https://www.bsmkweb.net/join?ref=S5AG1FYG' },
+      bitget: { name: 'Bitget 交易所', badge: '20% 返现', desc: '全球知名合约与一键跟单平台，流动性充足，新人福利活动丰富。', code: '71qu0451', link: 'https://www.bitget.com/zh-CN/register?channelCode=71qu0451' }
     };
 
     function toggleMenu() {
@@ -610,6 +619,7 @@
       const nameEl = document.createElement('span');
       nameEl.className = 'ex-name';
       nameEl.textContent = item.name || key;
+      nameEl.title = item.name || key;
 
       brandWrap.append(createLogoPlate(key, item), nameEl);
 
