@@ -1621,12 +1621,78 @@ def build(cfg: Dict[str, Any], out_dir: Path, dry_run: bool, latest_only: bool) 
         retention = int(cfg["images"].get("retention_days", 0))
         prune_images(data_dir, out_dir, assets_rel, retention, now)
         prune_articles(data_dir, out_dir, retention, now)
+        # 历史快讯页不会被日常构建重写。若旧邀请码再次出现，按当前 config.json 清掉，
+        # 避免后续自动任务把过期 OKX / 币安 / HTX 入口留在旧页面上。
+        refresh_legacy_invite_codes(out_dir)
 
     if degraded:
         log.error("降级完成：页面已生成，但内容不是实时数据")
         return 1
     log.info("构建完成，输出目录: %s", out_dir)
     return 0
+
+
+_LEGACY_INVITE_URL_RE = (
+    (re.compile(r'https?://[^\s"\'<>]*N4LJDJWM[^\s"\'<>]*'), "okx"),
+    (re.compile(r'https?://[^\s"\'<>]*ZV2BH3A6[^\s"\'<>]*'), "binance"),
+    (re.compile(r'https?://[^\s"\'<>]*pyb3e223[^\s"\'<>]*'), "htx"),
+)
+_LEGACY_INVITE_CODES = (
+    ("N4LJDJWM", "okx"),
+    ("ZV2BH3A6", "binance"),
+    ("pyb3e223", "htx"),
+)
+
+
+def refresh_legacy_invite_codes(out_dir: Path) -> int:
+    """把站点里残留的旧 OKX/币安/HTX 邀请码替换为 config.json 当前值。
+
+    日常构建只重写当天 news.html / 当日归档 / 当日详情页，不会回写历史
+    news-YYYY-MM-DD.html 与旧 article/*.html。这里做一次兜底扫描，防止旧码回流。
+    不改动 Bitget、Gate、Bybit、WEEX。
+    """
+    config_path = BASE_DIR / "config.json"
+    if not config_path.exists():
+        return 0
+    try:
+        raw = json.loads(config_path.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        log.warning("读取 config.json 失败，跳过旧邀请码清理: %s", exc)
+        return 0
+    if not isinstance(raw, dict):
+        return 0
+
+    current = {}
+    for key in ("okx", "binance", "htx"):
+        item = raw.get(key)
+        if isinstance(item, dict) and item.get("code") and item.get("link"):
+            current[key] = {"code": str(item["code"]), "link": str(item["link"])}
+    if len(current) != 3:
+        log.warning("config.json 缺少 okx/binance/htx 当前邀请码，跳过旧邀请码清理")
+        return 0
+
+    changed = 0
+    skip_dirs = {".git", "assets", "data", "logs", "__pycache__"}
+    for path in out_dir.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in {".html", ".json", ".js"}:
+            continue
+        if any(part in skip_dirs for part in path.parts):
+            continue
+        try:
+            original = path.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        text = original
+        for pattern, key in _LEGACY_INVITE_URL_RE:
+            text = pattern.sub(current[key]["link"], text)
+        for old_code, key in _LEGACY_INVITE_CODES:
+            text = text.replace(old_code, current[key]["code"])
+        if text != original:
+            atomic_write(path, text)
+            changed += 1
+    if changed:
+        log.info("已清理 %d 个文件中的旧邀请码", changed)
+    return changed
 
 
 def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:

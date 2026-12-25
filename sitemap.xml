@@ -28,6 +28,12 @@
 
   <!-- 固定文章頁面 -->
   <url>
+    <loc>https://okxguide8.github.io/article-okx.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://okxguide8.github.io/article-binance.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
