@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T01:34:25.391183+08:00",
+  "degraded": false,
+  "items": [
+    {
+      "title": "Aptos：ML-DSA-44已在devnet上线",
+      "url": "https://www.panewslab.com/zh/articles/01a2b34d-cebd-7755-9d11-7b94835c7d58",
+      "source": "PANews",
+      "published": "2026-12-27T01:02:26+08:00",
+      "summary": "PANews12月27日消息，Aptos发文称，ML-DSA-44现已在Aptos devnet上线，作为NIST基于格的抗量子签名标准（FIPS 204），为用户账户提供抗量子签名选项。该方案与已通过AIP-137在主网运行的SLH-DS…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews12月27日消息，Aptos发文称，ML-DSA-44现已在Aptos devnet上线，作为NIST基于格的抗量子签名标准（FIPS 204），为用户账户提供抗量子签名选项。该方案与已通过AIP-137在主网运行的SLH-DSA哈希方案互为补充，相关代码来自AptosLabs。</p>"
+    },
+    {
+      "title": "Curve：已修复旧版资金池安全问题，FPI/FRAX池此前损失约5.5万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2b317-7a91-7098-8aa8-e6bdf9aa9b10",
+      "source": "PANews",
+      "published": "2026-12-27T00:03:10+08:00",
+      "summary": "PANews 12月27日消息，Curve Finance官方发文称，近期发现并处理了数项安全问题。其中，曾受2023年旧版Vyper编译器漏洞影响并遭清空的CRV/ETH资金池，原本被认为已无法使用，受影响流动性提供者当时已获得赔偿，但池…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月27日消息，Curve Finance官方发文称，近期发现并处理了数项安全问题。其中，曾受2023年旧版Vyper编译器漏洞影响并遭清空的CRV/ETH资金池，原本被认为已无法使用，受影响流动性提供者当时已获得赔偿，但池内剩余的少量ETH仍可被提取。相关资产共计约33 ETH，现已转入DAO金库，按当前价格约合5.2万美元。</p> <p>此外，部分使用2023年前代码的旧版加密资产资金池存在安全问题，可通过快速与资金池交互进行防护。Curve称，相关防护措施已部署，但FPI/FRAX资金池在措施部署前仍被提取约5.5万美元。目前其余相关资金池及资金均已受到保护，此后攻击者继续尝试攻击，但均未成功。</p>"
+    },
+    {
+      "title": "Kyle Samani向FalconX再次存入18万枚SOL，本月累计卖出191万枚",
+      "url": "https://www.panewslab.com/zh/articles/01a2b315-3a9d-7408-93fc-1ee7af56ff76",
+      "source": "PANews",
+      "published": "2026-12-27T00:00:42+08:00",
+      "summary": "PANews 12月26日消息，据Onchain Lens监测，Forward Industries董事长Kyle Samani刚刚从两个钱包向FalconX再次存入180,509枚SOL（1086万美元）。过去两天，其已向FalconX存…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Onchain Lens监测，Forward Industries董事长Kyle Samani刚刚从两个钱包向FalconX再次存入180,509枚SOL（1086万美元）。过去两天，其已向FalconX存入451,060枚SOL（2741万美元）。本月其SOL卖出总量已达191万枚（1.1886亿美元）。</p>"
+    },
+    {
+      "title": "BitMart创始人指责清算人延误资产转移导致近期被盗，称其应负全责",
+      "url": "https://www.panewslab.com/zh/articles/01a2b2fa-5d08-762f-890f-edf3a7c65e79",
+      "source": "PANews",
+      "published": "2026-12-26T23:31:21+08:00",
+      "summary": "PANews 12月26日消息，已宣布关停并正推进重组清算的加密交易平台BitMart创始人Sheldon Xia发文称：“BitMart在12月8日就发布了公告，要进行资产转移保全，也明确说了会保留记录。明确了现在系统的不稳定和风险。本来…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，已宣布关停并正推进重组清算的加密交易平台BitMart创始人Sheldon Xia发文称：“BitMart在12月8日就发布了公告，要进行资产转移保全，也明确说了会保留记录。明确了现在系统的不稳定和风险。本来应该在上周就已经完成了，可以完全避免最近的一次黑客攻击。但是因为GBM Cayman这家公司被任命的联合临时清算人（JPL）的部分不专业行为导致了这次转移的延误。由于不懂和没有专业知识背景，错误的沟通方式，和没有责任的决定，和用户不同的目标，为了律师费的不同动机。让这次被盗事件发生。JPL是要负全部责任的。好在技术团队及时加速，避免了更大的损失，保全了资产。”</p> <p>此前，代币化基础设施Brickken与Web3娱乐生态系统Decentrawood分别称，其存放于BitMart内的项目代币（BKN及DEOD）疑似遭未经授权转出并在市场出售。</p>"
+    },
+    {
+      "title": "过去24小时全网合约爆仓1.25亿美元，多空双爆",
+      "url": "https://www.panewslab.com/zh/articles/01a2b2f9-1efa-751e-9524-51893aa96ea1",
+      "source": "PANews",
+      "published": "2026-12-26T23:30:00+08:00",
+      "summary": "PANews 12月26日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.25亿美元，其中多单爆仓7024.42万美元，空单爆仓5427.93万美元。BTC爆仓总金额6344.14万美元，ETH爆仓总金额2253…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.25亿美元，其中多单爆仓7024.42万美元，空单爆仓5427.93万美元。BTC爆仓总金额6344.14万美元，ETH爆仓总金额2253.21万美元。最大单笔爆仓单发生在Binance-BTCUSDT，价值190.89万美元。</p>"
+    },
+    {
+      "title": "Adam Back提议比特币后量子升级引入可选签名切换机制",
+      "url": "https://www.panewslab.com/zh/articles/01a2b2c5-7603-70eb-9da4-a1e2a5dea318",
+      "source": "PANews",
+      "published": "2026-12-26T22:33:34+08:00",
+      "summary": "PANews 12月26日消息，Blockstream联合创始人Adam Back针对比特币抗量子升级争议提出折中方案表示，部分用户希望采用secp256k1与SHRINCS组合，但他认为，这种方案需要额外增加17 vB（60 WU）的交易…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，Blockstream联合创始人Adam Back针对比特币抗量子升级争议提出折中方案表示，部分用户希望采用secp256k1与SHRINCS组合，但他认为，这种方案需要额外增加17 vB（60 WU）的交易数据空间，考虑到其复杂性和安全性，这一成本并不划算。不过，他认为可以通过P2WSH、P2TR等输出格式兼容Schnorr和SHRINCS，也可以在P2MR中支持secp256k1。</p> <p>Adam Back建议引入可选标志位，允许用户主动选择弃用secp256k1，并在必要时提前切换至SHRINCS或后续签名方案。他认为，这能让重视安全性的用户提前做好准备，也有助于通过Leaf-OR等方式节省交易空间，而不必始终采用更保守的签名方案。他还建议制定相应的安全工程最佳实践指南。</p>"
+    },
+    {
+      "title": "黑客借助AI攻击多家银企直联支付账户，有企业被盗划数百万元",
+      "url": "https://www.panewslab.com/zh/articles/01a2b2c3-1dce-76ee-8d02-c831ddaa2186",
+      "source": "PANews",
+      "published": "2026-12-26T22:31:01+08:00",
+      "summary": "PANews 12月26日消息，据财新报道，近日有支付行业人士反映，超过50家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生于12月24日夜间。财新称，这是自2026年9月末…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据财新报道，近日有支付行业人士反映，超过50家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生于12月24日夜间。财新称，这是自2026年9月末全球金融系统遭遇AI密集攻击以来，首个发生在中国大陆的相关案例。</p> <p>据支付行业人士透露，攻击者利用金蝶、用友等ERP系统及企业OA系统的漏洞进入企业内部系统，修改代码后向银行发送划款指令，部分攻击还涉及第三方支付机构提供的银企直连接口。两名业内人士证实，有企业通过上海一家第三方支付机构的代理商（即第四方机构）提供的接口遭到攻击，资金损失达数百万元。银联人士也确认有第四方机构接口被攻破，并指出银企直连通道由银行与企业直接连接，不经过银联。</p>"
+    },
+    {
+      "title": "分析：比特币突破两周收窄震荡区间，若持续站上5.1万美元或重回看涨趋势",
+      "url": "https://www.panewslab.com/zh/articles/01a2b2ae-c146-7416-a2dd-ef899608e225",
+      "source": "PANews",
+      "published": "2026-12-26T22:08:46+08:00",
+      "summary": "PANews 12月26日消息，链上数据分析平台Glassnode发文称，比特币目前处于近期震荡区间上沿。在经历两周波动范围持续收窄后，价格向上突破，并在圣诞节期间保持强势。Glassnode指出，若比特币能够持续站上5.1万美元，市场走势…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，链上数据分析平台Glassnode发文称，比特币目前处于近期震荡区间上沿。在经历两周波动范围持续收窄后，价格向上突破，并在圣诞节期间保持强势。Glassnode指出，若比特币能够持续站上5.1万美元，市场走势将重新转向看涨。</p>"
+    },
+    {
+      "title": "彭博分析师：比特币下行势头正在增强，目前价格较50周均线低约35%",
+      "url": "https://www.panewslab.com/zh/articles/01a2b297-4221-77eb-862a-3c3cab30fd93",
+      "source": "PANews",
+      "published": "2026-12-26T21:43:07+08:00",
+      "summary": "PANews 12月26日消息，彭博情报高级大宗商品策略师Mike McGlone发文称，比特币下行势头正在增强，若供应持续扩张、其他加密资产竞争加剧，以及美国国债收益率维持高位等因素继续发挥作用，跌势可能延续。他指出，截至12月26日，比…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，彭博情报高级大宗商品策略师Mike McGlone发文称，比特币下行势头正在增强，若供应持续扩张、其他加密资产竞争加剧，以及美国国债收益率维持高位等因素继续发挥作用，跌势可能延续。他指出，截至12月26日，比特币价格约为4.9万美元，远低于约7万美元的50周移动均线，折价幅度约35%。</p> <p>McGlone认为，比特币目前的走势与多数加密资产相似，均呈现持续走弱态势。随着加密资产从2009年的比特币发展至如今数百万种，市场竞争加剧，而美国10年期国债收益率有望创2001年以来最高年末水平，可能进一步增加加密资产的压力。他还指出，约96%的NFT价格已跌至零。尽管比特币较50周均线折价约35%，可能具备反弹条件，但如果美股跟随比特币下跌，市场整体走弱或将影响各类风险资产。此外，比特币与MVDA中盘及小盘数字资产指数在50日、50周和50个月周期内的相关系数均约为0.70，显示不同加密资产之间存在较强的同向走势。</p>"
+    },
+    {
+      "title": "贝莱德质押型以太坊ETF ETHB年内净流入6.19亿美元，现货ETF ETHA净流出17.7亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2b275-cdc6-7191-8110-0e1f2eabbc37",
+      "source": "PANews",
+      "published": "2026-12-26T21:06:34+08:00",
+      "summary": "PANews 12月26日消息，据Cryptopolitan报道，贝莱德质押型以太坊ETF ETHB自2026年3月12日推出以来，截至12月24日累计净流入约6.19亿美元；其较早推出的以太坊现货ETF ETHA年内净流出约17.7亿美元…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Cryptopolitan报道，贝莱德质押型以太坊ETF ETHB自2026年3月12日推出以来，截至12月24日累计净流入约6.19亿美元；其较早推出的以太坊现货ETF ETHA年内净流出约17.7亿美元，截至12月18日的数据。同期，美国以太坊现货ETF整体净流出约17.4亿美元。</p> <p>截至12月24日，ETHA净资产规模为39.2亿美元，ETHB为4.56亿美元。ETHB通常将70%至95%的持仓用于质押，约82%的质押收益按月分配给投资者，其余部分由基金管理方和执行代理商分享。此外，ETHB目前享有的0.12%优惠管理费率将于2027年3月到期，之后恢复至0.25%的标准年费率。</p>"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T20:00:00+08:00",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the r…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png",
+      "image_local": "",
+      "content": "<p></p><p>ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.</p>"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T05:50:46+08:00",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days bef…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+      "image_local": "assets/newsbot/img/d8f9f0838fa8d989.jpg",
+      "content": "<p></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>"
+    }
+  ]
+}
