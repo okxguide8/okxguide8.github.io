@@ -445,12 +445,7 @@ def is_weak_blurb(text: str, title: str = "") -> bool:
         return True
     if len(s) <= 12 and s.strip().lower() != (title or "").strip().lower():
         return True
-    if (
-        not has_cjk(s)
-        and s == s.lower()
-        and not re.search(r"[.!?]", s)
-        and len(s) < 80
-    ):
+    if not has_cjk(s) and not re.search(r"[.!?]", s) and len(s) < 100:
         return True
     return False
 
@@ -515,7 +510,7 @@ def ensure_meta_description(
         else [
             "详情见本页全文与原文链接。",
             "本页收录该条快讯全文，并附原文出处链接。",
-            "本页收录该条快讯全文，并提供原文出处链接，便于核对来源。",
+            "本页收录该条快讯全文，并提供原文出处链接，便于核对新闻来源。",
         ]
     )
 
@@ -553,11 +548,18 @@ def ensure_meta_description(
         if english
         else "读者可在本页继续阅读全文并打开原文出处。"
     )
-    text = add_suffix(text, extra)
-    if len(text) < min_len:
-        text = add_suffix(text, suffixes[-1])
+    if extra.strip() not in text:
+        text = add_suffix(text, extra)
     if len(text) < min_len and title and title not in text:
         text = f"{title}. {text}" if english else f"{title}。{text}"
+    if len(text) < min_len:
+        filler = (
+            " This page includes the item and a link to the original report."
+            if english
+            else "本页提供该条快讯全文与原文出处，便于核对来源信息。"
+        )
+        if filler.strip() not in text:
+            text = add_suffix(text, filler)
     return clip_meta_description(text, max_len) if len(text) > max_len else text
 
 
