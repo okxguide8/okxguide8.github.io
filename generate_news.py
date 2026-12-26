@@ -428,6 +428,206 @@ def clean_text(raw: Any, limit: Optional[int] = None) -> str:
     return text
 
 
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+_IMAGE_CAPTION_RE = re.compile(r"\.(?:jpe?g|png|gif|webp|svg)$", re.I)
+
+
+def has_cjk(text: str) -> bool:
+    return bool(_CJK_RE.search(text or ""))
+
+
+def is_weak_blurb(text: str, title: str = "") -> bool:
+    """识别过短摘要、图片说明或无法当作页面描述的残片。"""
+    s = (text or "").strip()
+    if not s:
+        return True
+    if _IMAGE_CAPTION_RE.search(s):
+        return True
+    if len(s) <= 12 and s.strip().lower() != (title or "").strip().lower():
+        return True
+    if not has_cjk(s) and not re.search(r"[.!?]", s) and len(s) < 100:
+        return True
+    return False
+
+
+def clip_meta_description(text: str, max_len: int = 160) -> str:
+    text = clean_text(text)
+    if len(text) <= max_len:
+        return text
+    window = text[:max_len]
+    for sep in ("。", "！", "？", ". ", "; ", ", ", "，", " "):
+        idx = window.rfind(sep)
+        if idx >= int(max_len * 0.6):
+            clipped = window[: idx + (0 if sep == " " else len(sep.rstrip()))].rstrip(" ，,、;；:：")
+            if len(clipped) >= 70:
+                return clipped
+            break
+    window = text[: max_len - 1]
+    for sep in ("。", "！", "？", ". ", "; ", ", ", "，", " "):
+        idx = window.rfind(sep)
+        if idx >= int(max_len * 0.6):
+            window = window[: idx + (0 if sep == " " else len(sep.rstrip()))]
+            break
+    return window.rstrip(" ，,。.、;；:：") + "…"
+
+
+def ensure_meta_description(
+    text: str,
+    *,
+    english: bool,
+    title: str = "",
+    source: str = "",
+) -> str:
+    """把描述补到中文约 70–160 字、英文约 120–160 字，且不编造正文没有的事实。"""
+    min_len = 120 if english else 70
+    max_len = 160
+    text = clean_text(text)
+    title = clean_text(title)
+    source = clean_text(source)
+
+    if not text or is_weak_blurb(text, title):
+        if english:
+            src = source or "original"
+            text = (
+                f"{title}. This page republishes the {src} report "
+                "and links to the original article."
+            )
+        else:
+            text = f"{title}。本页收录该条快讯全文，并附原文出处链接。"
+
+    if min_len <= len(text) <= max_len:
+        return text
+    if len(text) > max_len:
+        return clip_meta_description(text, max_len)
+
+    suffixes = (
+        [
+            " Source link is on this page.",
+            " The original source is linked on this page.",
+            " Read the full item here and follow the original source link.",
+        ]
+        if english
+        else [
+            "详情见本页全文与原文链接。",
+            "本页收录该条快讯全文，并附原文出处链接。",
+            "本页收录该条快讯全文，并提供原文出处链接，便于核对新闻来源。",
+        ]
+    )
+
+    def add_suffix(base: str, suffix: str) -> str:
+        candidate = base
+        if english:
+            if candidate and candidate[-1] not in ".!?":
+                candidate += "."
+            if suffix.strip() not in candidate:
+                candidate = candidate.rstrip() + suffix
+        else:
+            if candidate and candidate[-1] not in "。！？":
+                candidate += "。"
+            if suffix not in candidate:
+                candidate += suffix
+        return candidate
+
+    for suffix in suffixes:
+        candidate = add_suffix(text, suffix)
+        if min_len <= len(candidate) <= max_len:
+            return candidate
+
+    if title and title not in text:
+        titled = f"{title}. {text}" if english else f"{title}。{text}"
+        if min_len <= len(titled) <= max_len:
+            return titled
+        for suffix in suffixes:
+            candidate = add_suffix(titled, suffix)
+            if min_len <= len(candidate) <= max_len:
+                return candidate
+        text = titled
+
+    extra = (
+        " Readers can open the original source from this page."
+        if english
+        else "读者可在本页继续阅读全文并打开原文出处。"
+    )
+    if extra.strip() not in text:
+        text = add_suffix(text, extra)
+    if len(text) < min_len and title and title not in text:
+        text = f"{title}. {text}" if english else f"{title}。{text}"
+    if len(text) < min_len:
+        filler = (
+            " This page includes the item and a link to the original report."
+            if english
+            else "本页提供该条快讯全文与原文出处，便于核对来源信息。"
+        )
+        if filler.strip() not in text:
+            text = add_suffix(text, filler)
+    return clip_meta_description(text, max_len) if len(text) > max_len else text
+
+
+def build_article_meta_description(item: "NewsItem") -> str:
+    title = clean_text(item.title)
+    summary = clean_text(item.summary)
+    content = clean_text(item.content)
+    english = not has_cjk(title) and not has_cjk(summary or content)
+    base = summary or content
+    if content and not is_weak_blurb(content, title):
+        if (not base) or is_weak_blurb(base, title) or (
+            len(content) > len(base)
+            and (len(base) < (120 if english else 70) or base.endswith(("…", "...")))
+        ):
+            base = content
+    if not base:
+        base = f"{item.source} 于 {item.time_text} 发布的快讯。" if not english else (
+            f"{item.source} published this item at {item.time_text}."
+        )
+    return ensure_meta_description(
+        base, english=english, title=title, source=item.source
+    )
+
+
+def build_daily_meta_description(today: str, items: Sequence["NewsItem"]) -> str:
+    titles = [clean_text(i.title) for i in items if clean_text(i.title)]
+    count = len(items)
+    if titles:
+        head = "、".join(titles[:2])
+        text = (
+            f"{today} 币圈快讯共 {count} 条，包括{head}等，"
+            "汇总当日政策风向、项目进展与加密市场行情观察。"
+        )
+        if len(text) > 160:
+            text = (
+                f"{today} 币圈快讯共 {count} 条：{titles[0]}。"
+                "汇总当日政策风向、项目进展与行情观察，可查看各条全文。"
+            )
+        if len(text) > 160:
+            text = (
+                f"{today} 加密货币市场快讯共 {count} 条，"
+                "汇总当日政策风向、项目进展与行情观察，可按条目阅读全文。"
+            )
+    else:
+        text = (
+            f"{today} 加密货币市场核心动态汇总，共 {count} 条，"
+            "涵盖政策风向、项目进展与行情观察，可按条目阅读全文与原文出处。"
+        )
+    return ensure_meta_description(text, english=False)
+
+
+def build_archive_meta_description(entries: Sequence[Dict[str, Any]]) -> str:
+    count = len(entries)
+    dates = [str(e.get("date") or "") for e in entries if e.get("date")]
+    if dates:
+        newest, oldest = dates[0], dates[-1]
+        text = (
+            f"本站币圈快讯往期归档，收录 {oldest} 至 {newest} 共 {count} 期每日行业动态，"
+            "可按日期回看政策风向、项目进展与行情观察。"
+        )
+    else:
+        text = (
+            f"本站币圈快讯往期归档，共 {count} 期每日行业动态，"
+            "可按日期回看政策风向、项目进展与行情观察，并进入各期全文。"
+        )
+    return ensure_meta_description(text, english=False)
+
+
 def is_similar(a: str, b: str, threshold: float) -> bool:
     if not a or not b:
         return False
@@ -1394,9 +1594,7 @@ def render_articles(
     for idx, item in enumerate(items):
         # 相关推荐：同批次的其它条目，避开自己
         related = [x for x in items if x.slug != item.slug][:3]
-        meta_description = clean_text(
-            item.summary or item.content, limit=150
-        ) or f"{item.source} 于 {item.time_text} 发布的快讯。"
+        meta_description = build_article_meta_description(item)
 
         og_image = ""
         if item.image_local and base_url:
@@ -1567,11 +1765,7 @@ def build(cfg: Dict[str, Any], out_dir: Path, dry_run: bool, latest_only: bool) 
             "banner": banner if degraded else "",
             "degraded": degraded,
             "page_title": page_title,
-            "meta_description": clean_text(
-                f"{today} 加密货币市场核心动态汇总，共 {len(shown)} 条，"
-                "涵盖政策风向、项目进展与行情观察。",
-                limit=150,
-            ),
+            "meta_description": build_daily_meta_description(today, shown),
             "sources": sorted({i.source for i in shown if i.source}),
         }
     )
@@ -1608,7 +1802,7 @@ def build(cfg: Dict[str, Any], out_dir: Path, dry_run: bool, latest_only: bool) 
             "entries": entries,
             "entry_count": len(entries),
             "page_title": "币圈快讯 · 往期归档",
-            "meta_description": f"共 {len(entries)} 期币圈快讯历史归档，支持按日期检索回看。",
+            "meta_description": build_archive_meta_description(entries),
             "canonical": f"{ctx['base_url']}/news-archive.html" if ctx["base_url"] else "",
         }
     )
