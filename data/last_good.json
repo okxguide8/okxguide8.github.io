@@ -1,7 +1,117 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T02:36:02.381506+08:00",
+  "generated_at": "2026-12-26T13:28:13.049612+08:00",
   "items": [
+    {
+      "title": "数据：1199枚BTC从未知钱包转入币安，约5874万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2b0cc-0bf3-7152-b1ce-ba651a35b3e1",
+      "source": "PANews",
+      "published": "2026-12-26T13:21:32+08:00",
+      "summary": "PANews 12月26日消息，据Whale Alert监测，1199枚BTC于北京时间13:12左右从未知钱包转入币安，估值约5874万美元。另据独立比特币全节点账号Nodestors链上数据，区块981645内确有对应单笔约1200枚B…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Whale Alert监测，1199枚BTC于北京时间13:12左右从未知钱包转入币安，估值约5874万美元。另据独立比特币全节点账号Nodestors链上数据，区块981645内确有对应单笔约1200枚BTC转账转至单一地址，但未标注收款方归属。</p>"
+    },
+    {
+      "title": "数据：CORE现货约22分钟内自局部高位一度跌逾12%",
+      "url": "https://www.panewslab.com/zh/articles/01a2b0c8-ee4f-722d-a4ab-5eac204c2dee",
+      "source": "PANews",
+      "published": "2026-12-26T13:18:07+08:00",
+      "summary": "PANews 12月26日消息，据OKX行情数据，CORE/USDT现货价格从12:39分钟线最高价0.007652 USDT跌至13:01最低价0.006729 USDT，跌幅约12.06%。截至13:17，CORE报0.006845 U…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据OKX行情数据，CORE/USDT现货价格从12:39分钟线最高价0.007652 USDT跌至13:01最低价0.006729 USDT，跌幅约12.06%。截至13:17，CORE报0.006845 USDT，过去24小时仍上涨约15%，24小时成交额约338.15万USDT。</p>"
+    },
+    {
+      "title": "京东上线行业首个Computer Use语音支付",
+      "url": "https://www.panewslab.com/zh/articles/01a2b092-a267-73c4-a185-af53e4f46af4",
+      "source": "PANews",
+      "published": "2026-12-26T12:18:49+08:00",
+      "summary": "PANews 12月26日消息，据京东黑板报，京东PC端于12月25日上线语音支付功能，这是行业首个面向AI操作电脑（Computer Use）场景的语音支付功能。AI协助用户选定商品、进入收银台后，用户语音确认，经声纹核验和风控检查即可完…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据京东黑板报，京东PC端于12月25日上线语音支付功能，这是行业首个面向AI操作电脑（Computer Use）场景的语音支付功能。AI协助用户选定商品、进入收银台后，用户语音确认，经声纹核验和风控检查即可完成付款，无需输入支付密码。该功能采用“动态语音指令＋活体声纹识别”双重验证，可防范录音回放、AI声纹合成等攻击。已接入京东收银台的商家可一键升级开通，不绑定特定硬件或单一AI软件。ONAA对近1.5万家店铺的测试显示，约49%的店铺允许AI智能体无人介入完成选购，但没有一家允许智能体首次尝试时独立完成付款。</p>"
+    },
+    {
+      "title": "萨尔瓦多30天增持31枚比特币，总持仓达7,876.37 BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a2b08d-4bb6-735f-b4d3-a8a8d92dbb68",
+      "source": "PANews",
+      "published": "2026-12-26T12:12:59+08:00",
+      "summary": "PANews 12月26日消息，据Onchain Lens发帖称，萨尔瓦多于今日上午约9:47（UTC+8）向其储备新增1枚BTC，价值49,881美元。过去30天内，萨尔瓦多累计增持31枚BTC，价值153万美元，当前总持仓达7,876…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Onchain Lens发帖称，萨尔瓦多于今日上午约9:47（UTC+8）向其储备新增1枚BTC，价值49,881美元。过去30天内，萨尔瓦多累计增持31枚BTC，价值153万美元，当前总持仓达7,876.37枚BTC，价值约3.8909亿美元。</p>"
+    },
+    {
+      "title": "BTC跌破49000美元，日内下跌 0.99%",
+      "url": "https://www.panewslab.com/zh/articles/01a2b07d-b424-7768-b471-dcb47fe32405",
+      "source": "PANews",
+      "published": "2026-12-26T11:55:57+08:00",
+      "summary": "PANews 12月26日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48966.80美元/枚，日内下跌 0.99%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48966.80美元/枚，日内下跌 0.99%。</p>"
+    },
+    {
+      "title": "蚂蚁集团开源Ling-3.3-flash模型，支持100万上下文",
+      "url": "https://www.panewslab.com/zh/articles/01a2b07a-e0ae-77c8-96fe-ddb030cc5464",
+      "source": "PANews",
+      "published": "2026-12-26T11:52:52+08:00",
+      "summary": "PANews 12月26日消息，蚂蚁集团旗下Ant Ling在X平台发帖称，现已开源原生多模态MoE模型Ling-3.3-flash，总参数5600亿、每Token激活250亿，支持100万Token上下文，API即将上线。相比Ling-3…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，蚂蚁集团旗下Ant Ling在X平台发帖称，现已开源原生多模态MoE模型Ling-3.3-flash，总参数5600亿、每Token激活250亿，支持100万Token上下文，API即将上线。相比Ling-3.2-flash，该模型在科学推理、多步任务及复杂PDF解析上有所提升；搭配DSpark在8张H20-3E GPU上平均生成速度超250个Token/秒，12.8万至25.6万Token区间峰值吞吐量达前代2.75倍。团队还开源Ling-Harness。</p>"
+    },
+    {
+      "title": "Tether与Circle同泰国央行、SEC讨论稳定币监管，同名钱包转账限制有望放宽",
+      "url": "https://www.panewslab.com/zh/articles/01a2b068-ec47-761d-9138-e2ac497076ec",
+      "source": "PANews",
+      "published": "2026-12-26T11:33:15+08:00",
+      "summary": "PANews 12月26日消息，据Siam Blockchain报道，泰国民主党副党首、前财政部长Korn Chatikavanij披露，Tether与Circle于12月24日同泰国央行（BOT）及泰国证券交易委员会（SEC）会谈，讨论美…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Siam Blockchain报道，泰国民主党副党首、前财政部长Korn Chatikavanij披露，Tether与Circle于12月24日同泰国央行（BOT）及泰国证券交易委员会（SEC）会谈，讨论美元稳定币的监管框架。会议由泰国国会财政委员会主办。此前提案规定稳定币只能在同名钱包之间转账，SEC已表示可以放宽这一限制。Korn Chatikavanij表示，泰国监管权分散在多个机构，打击犯罪行动迟缓。他预计泰国SEC将在2027年元旦后正式公布监管规则。</p>"
+    },
+    {
+      "title": "数据：USDC Treasury在Solana链上铸造2.5亿枚USDC",
+      "url": "https://www.panewslab.com/zh/articles/01a2b03a-7916-724e-95a8-eb8235363e45",
+      "source": "PANews",
+      "published": "2026-12-26T10:42:31+08:00",
+      "summary": "PANews 12月26日消息，据Whale Alert监测，北京时间今日10时37分，USDC Treasury在Solana主网单笔铸造2.5亿枚USDC。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，据Whale Alert监测，北京时间今日10时37分，USDC Treasury在Solana主网单笔铸造2.5亿枚USDC。</p>"
+    },
+    {
+      "title": "trade.xyz上线Kraken等5家未上市公司估值永续合约",
+      "url": "https://www.panewslab.com/zh/articles/01a2b039-d356-7607-85d7-bf1c81edc31f",
+      "source": "PANews",
+      "published": "2026-12-26T10:41:49+08:00",
+      "summary": "PANews 12月26日消息， trade.xyz 宣布已陆续上线Stripe、Kalshi、Ramp、Polymarket和Kraken的私募市场永续合约。其中，KRAKEN合约追踪加密交易所Kraken母公司Payward的隐含市值…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，<a href=\"http://trade.xyz\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">trade.xyz</a>宣布已陆续上线Stripe、Kalshi、Ramp、Polymarket和Kraken的私募市场永续合约。其中，KRAKEN合约追踪加密交易所Kraken母公司Payward的隐含市值，以十亿美元为报价单位。交易该合约不代表持有公司股权。</p>"
+    },
+    {
+      "title": "Helius CEO Mert：若自托管能落地执行，或将在相当一部分市场中比银行更安全",
+      "url": "https://www.panewslab.com/zh/articles/01a2b034-bd95-73ac-9cc8-4d1af25dc307",
+      "source": "PANews",
+      "published": "2026-12-26T10:36:16+08:00",
+      "summary": "PANews 12月26日消息，Helius CEO Mert发帖表示，AI擅长攻击那些原本依赖人类认知局限的复杂系统，而银行系统比比特币这类区块链的简单核心更为复杂。他称，银行积累了数十年的遗留软件和技术债，拥有大量员工、第三方依赖和内部…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月26日消息，Helius CEO Mert发帖表示，AI擅长攻击那些原本依赖人类认知局限的复杂系统，而银行系统比比特币这类区块链的简单核心更为复杂。他称，银行积累了数十年的遗留软件和技术债，拥有大量员工、第三方依赖和内部管理工具，并与无数外部系统相连，这些环节都可能被攻破。</p> <p>他认为，在后量子密码学之后，可以合理认为存放在银行中的资产相对风险高于存放在区块链上的资产（前提是账户控制措施相近，例如多样化的多因素认证）；许多银行仍在使用自拍或声音验证等认证方式，而这些方式很容易被AI伪造。他还表示，传统上人们或许会寄望于银行存款保险，但FDIC和CDIC都已明确表示网络攻击不在保障范围内，且即便覆盖也不足以覆盖较大规模的资金。因此他认为，如果自托管能够落地执行，在一个时间窗口内，对于相当一部分市场（即不具备顶级银行基础设施的用户）而言，自托管完全有可能相对比银行更安全。</p> <p>他随后补充称，这里所说的是自托管，并非风险差异很大的DeFi；他讨论的也不是单一账户被盗，而是大规模攻击和系统性问题。</p>"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-26T05:50:46+08:00",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days bef…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+      "image_local": "assets/newsbot/img/d8f9f0838fa8d989.jpg",
+      "content": "<p></p><p>An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.</p>"
+    },
     {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
       "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11,116 +121,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg",
       "image_local": "assets/newsbot/img/92a804307a4c98b8.jpg",
       "content": "<p></p><p>As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.</p>"
-    },
-    {
-      "title": "Launchnodes确认发生安全事件并启动全面取证审查",
-      "url": "https://www.panewslab.com/zh/articles/01a2adf4-a263-73a6-92f8-7ec99a611010",
-      "source": "PANews",
-      "published": "2026-12-26T00:07:00+08:00",
-      "summary": "PANews 12月26日消息，以太坊基础设施服务商Launchnodes发文称，其运营的基础设施发生安全事件，涉及与Lido Finance合作运行的验证者。Launchnodes表示，团队已立即采取措施控制事件，并正与Lido团队密切协…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月26日消息，以太坊基础设施服务商Launchnodes发文称，其运营的基础设施发生安全事件，涉及与Lido Finance合作运行的验证者。Launchnodes表示，团队已立即采取措施控制事件，并正与Lido团队密切协作，开展全面调查及取证审查。目前尚未披露事件原因及具体影响。</p> <p>此前消息，Lido因基础设施安全事件启动Launchnodes旗下全部ETH验证者退出，并通过验证者合并功能有序执行。</p>"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-26T00:04:58+08:00",
-      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-o…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
-      "image_local": "assets/newsbot/img/c8fa7c6a630e98a9.jpg",
-      "content": "<p></p><p>Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.</p>"
-    },
-    {
-      "title": "Arcane拟于明年1月底关闭Aleo DEX并将调整隐私业务布局",
-      "url": "https://www.panewslab.com/zh/articles/01a2adef-52ca-74d5-ad8b-b90a412d0f2d",
-      "source": "PANews",
-      "published": "2026-12-26T00:01:12+08:00",
-      "summary": "PANews 12月25日消息，隐私基础设施项目Arcane宣布将于2027年1月25日关闭旗下Aleo DEX，现有流动性提供者可在1月25日前通过应用提取流动性，届时平台界面将停止提供访问。Arcane表示，此次调整是其业务战略转型的一…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，隐私基础设施项目Arcane宣布将于2027年1月25日关闭旗下Aleo DEX，现有流动性提供者可在1月25日前通过应用提取流动性，届时平台界面将停止提供访问。Arcane表示，此次调整是其业务战略转型的一部分，随着业务重心转向机构支付及现实金融场景的隐私基础设施，后续将继续在Stellar生态推进新一代隐私基础设施建设。</p>"
-    },
-    {
-      "title": "中国AI公司首次官宣“拒绝向Anthropic授权”，引入MITNC协议排除Claude",
-      "url": "https://www.panewslab.com/zh/articles/01a2adeb-bd52-7784-917c-c2fdbec76f27",
-      "source": "PANews",
-      "published": "2026-12-25T23:57:17+08:00",
-      "summary": "PANews 12月25日消息，据21世纪财经报道，中国AI公司原点星辉（StartLux）正式发布并开源了决策模型专用推理引擎StartLux-Prism的最新版本。值得注意的是，该引擎首次引入了“MITNC”协议，原点星辉成了国内首个官…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，据21世纪财经报道，中国AI公司原点星辉（StartLux）正式发布并开源了决策模型专用推理引擎StartLux-Prism的最新版本。值得注意的是，该引擎首次引入了“MITNC”协议，原点星辉成了国内首个官方表态反对Anthropic做法的AI公司。</p> <p>“MITNC”协议全称“MIT + NO CLAUDE License”，协议代号MITNC-1.0，于12月19日由开源社区推出，其本质是在全球通用的MIT开源许可协议之外，把Anthropic及其关联方，包括Claude、Claude Code、ClaudeBot等产品与爬虫，排除在授权范围之外，且衍生作品必须继续保留这条排除条款。</p>"
-    },
-    {
-      "title": "希拉里警告“异类智能”或将支配人类，呼吁设置紧急关闭机制并加快监管立法",
-      "url": "https://www.panewslab.com/zh/articles/01a2ade5-d499-76f7-970c-ff76aa1f9cb6",
-      "source": "PANews",
-      "published": "2026-12-25T23:50:50+08:00",
-      "summary": "PANews 12月25日消息，美国前国务卿希拉里·克林顿在一档播客节目中警告，人工智能缺乏人类的价值观和情感，可能以目前难以想象的方式支配人类。她认同将AI称为“异类智能”（Alien Intelligence）的说法，并认为人类顺利渡过…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，美国前国务卿希拉里·克林顿在一档播客节目中警告，人工智能缺乏人类的价值观和情感，可能以目前难以想象的方式支配人类。她认同将AI称为“异类智能”（Alien Intelligence）的说法，并认为人类顺利渡过AI时代的概率最多只有50%，呼吁在AI发展的各个阶段设置紧急关闭机制。</p> <p>希拉里还主张尽快推动美国AI监管立法，并就AI发展及数据中心建设形成国内共识，她表示如果总统支持，相关立法有望于2027年3月底前通过；即使特朗普不配合，也可能在同年6月前完成国会立法程序。此外，她建议赋予各州总检察长、地方检察官及普通公民提起诉讼的权利，以防司法部拒绝执法。</p>"
-    },
-    {
-      "title": "分析：全球10家上市比特币矿企已实现1.5GW AI算力商业化，签约容量与实际收入仍存落差",
-      "url": "https://www.panewslab.com/zh/articles/01a2ade2-1935-74c3-a4fd-b96459658775",
-      "source": "PANews",
-      "published": "2026-12-25T23:46:45+08:00",
-      "summary": "PANews 12月25日消息，据TheEnergyMag报道，全球10家上市比特币矿企及数据中心托管公司已将约1.5GW AI算力投入商业运营。其中，约93%的商业化算力来自数据中心托管业务，即客户自行提供计算设备，由矿企提供数据中心设施…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，据TheEnergyMag报道，全球10家上市比特币矿企及数据中心托管公司已将约1.5GW AI算力投入商业运营。其中，约93%的商业化算力来自数据中心托管业务，即客户自行提供计算设备，由矿企提供数据中心设施。</p> <p>CoreWeave是目前最大的托管客户，在Core Scientific、Applied Digital和Galaxy旗下项目中涉及合计913MW算力，占6家披露关键IT负载的托管服务商总容量1251MW的73%。12月16日，TeraWulf向Fluidstack交付一座168MW设施，为Anthropic提供算力支持，使其Lake Mariner园区的创收容量增加一倍以上。若TeraWulf下季度按计划再交付一座同等规模设施，且其他情况不变，CoreWeave的托管容量占比将从73%降至64%。</p> <p>不过，已签署合同与实际产生收入的算力规模仍存在明显差距。例如，Riot已签约1151MW算力容量，但目前确认产生租赁收入的容量仅为25MW。其Corsicana园区首批400MW预计于2027年9月交付，租金将在交付后最多60天内开始计算。</p> <p>此外，ERCOT于12月完成新一轮核查后，9家相关企业已获得约9.7GW的确认基础负荷容量，另有至少8.1GW研究中的负荷容量等待分配。上述确认容量包括现有及规划中的设施，并不意味着相关算力已投入运营或开始产生收入，随着更多设施于2027年投入运营，实际产生收入的兆瓦数将成为衡量比特币矿企兑现AI基础设施投资承诺的重要指标。</p>"
-    },
-    {
-      "title": "美议员拟重提区块链监管确定性法案但遭加密社区质疑：无法注入任何动力",
-      "url": "https://www.panewslab.com/zh/articles/01a2adde-9d2e-7096-8457-6187ba0a638c",
-      "source": "PANews",
-      "published": "2026-12-25T23:42:57+08:00",
-      "summary": "PANews 12月25日消息，美国众议院多数党党鞭Tom Emmer表示，计划在下一届国会重新以独立法案形式提出《区块链监管确定性法案》（BRCA），其中涉及未托管消费者资金的主体不应被视为资金转移商。对此，加密社区提出质疑，认为即使To…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，美国众议院多数党党鞭Tom Emmer表示，计划在下一届国会重新以独立法案形式提出《区块链监管确定性法案》（BRCA），其中涉及未托管消费者资金的主体不应被视为资金转移商。对此，加密社区提出质疑，认为即使Tom Emmer传达的观点是正确的，也很难找到比他更缺乏影响力的传话人，并称Tom  Emmer已经无关紧要，只是一个“僵化回声”，无法为相关进展注入任何动力。</p>"
-    },
-    {
-      "title": "过去24小时全网合约爆仓3.49亿美元，多空双爆",
-      "url": "https://www.panewslab.com/zh/articles/01a2add2-c292-7561-b2d3-79c5435191b2",
-      "source": "PANews",
-      "published": "2026-12-25T23:30:00+08:00",
-      "summary": "PANews 12月25日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓3.49亿美元，其中多单爆仓1.56亿美元，空单爆仓1.93亿美元。BTC爆仓总金额2.06亿美元，ETH爆仓总金额7539.67万美元。最大单…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓3.49亿美元，其中多单爆仓1.56亿美元，空单爆仓1.93亿美元。BTC爆仓总金额2.06亿美元，ETH爆仓总金额7539.67万美元。最大单笔爆仓单发生在HYPERLIQUID-BTC-USD，价值3213.31万美元。</p>"
-    },
-    {
-      "title": "英国国王圣诞致辞谈AI：善意无法写入代码，技术无法取代人性",
-      "url": "https://www.panewslab.com/zh/articles/01a2add1-1771-7435-957f-05cf00bc8baf",
-      "source": "PANews",
-      "published": "2026-12-25T23:28:11+08:00",
-      "summary": "PANews 12月25日消息，英国国王查尔斯三世在圣诞致辞中谈及人工智能与技术发展，呼吁人们不要让技术进步遮蔽人性的光辉。他表示，新技术潜力巨大，既能为人类带来福祉，也可能造成严重伤害，而技术进步和社会变迁容易引发不安，也可能让人们忽视彼…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，英国国王查尔斯三世在圣诞致辞中谈及人工智能与技术发展，呼吁人们不要让技术进步遮蔽人性的光辉。他表示，新技术潜力巨大，既能为人类带来福祉，也可能造成严重伤害，而技术进步和社会变迁容易引发不安，也可能让人们忽视彼此的共同点。</p> <p>查尔斯称，许多人投身社区服务、无私帮助有需要的人，让他对未来充满希望。在他看来，这种善意是人性的根本，无法写进计算机代码或嵌入芯片。王室一名高级助理表示，查尔斯看到了AI带来的长期机遇，但强调必须妥善使用和引导这项技术。这番表态也呼应了已故女王伊丽莎白二世1983年的圣诞致辞。当时她曾提醒人们，不应让对技术的掌握取代人与人之间的关怀和交流。</p>"
-    },
-    {
-      "title": "分析师看涨2027年黄金：年底金价预测中值达4500美元，渣打看至5100美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2adcf-57e2-710a-a106-f16f1fd784af",
-      "source": "PANews",
-      "published": "2026-12-25T23:26:16+08:00",
-      "summary": "PANews 12月25日消息，英国《金融时报》的一项调查显示，业内分析师预计黄金价格将在2027年反弹，受访者对2027年底金价的预测中值约为4500美元/盎司，较2026年底价格上涨逾20%。多数分析师预计，2027年上半年金价仍将受到…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，英国《金融时报》的一项调查显示，业内分析师预计黄金价格将在2027年反弹，受访者对2027年底金价的预测中值约为4500美元/盎司，较2026年底价格上涨逾20%。多数分析师预计，2027年上半年金价仍将受到美国利率上升的压制，随后货币政策环境有望逐渐转向利好。各国央行持续购金、国家投资者需求以及中东紧张局势缓和，被认为是推动金价后续上涨的主要因素。</p> <p>多家大型银行预计金价将重新升至5000美元/盎司，包括美国银行、德意志银行和瑞银。渣打银行预测更为乐观，预计2027年第四季度金价将达到5100美元/盎司；英国投资银行Peel Hunt则预计同期为4000美元/盎司。法国外贸银行、麦格理集团和MKS Pamp的预测均在4100美元/盎司左右。</p>"
-    },
-    {
-      "title": "Gno.land披露遭遇合约漏洞攻击，100万枚GNOT被未经授权提取",
-      "url": "https://www.panewslab.com/zh/articles/01a2adcb-b796-714c-b910-f27994eb246a",
-      "source": "PANews",
-      "published": "2026-12-25T23:22:18+08:00",
-      "summary": "PANews 12月25日消息，Cosmos创始人Jae Kwon旗下加密项目Gno.land发文披露遭遇漏洞攻击，攻击者利用wugnot合约软件漏洞生成无实际存款支持的wugnot余额，并从合约储备金中提取100万枚GNOT。此次事件导致…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月25日消息，Cosmos创始人Jae Kwon旗下加密项目Gno.land发文披露遭遇漏洞攻击，攻击者利用wugnot合约软件漏洞生成无实际存款支持的wugnot余额，并从合约储备金中提取100万枚GNOT。此次事件导致wugnot储备金短缺100万枚GNOT。按攻击发生前0.0288 USDT的价格计算，涉事资产价值约2.88万美元。</p> <p>Gno.land表示，核心团队已复现漏洞并着手修复，GovDAO已通过Proposal 24，于12月25日2:48 UTC暂停GNOT转账，并于2:48:59 UTC冻结攻击者使用的地址；GPAS功能也已暂时关闭。目前，团队正研究补足100万枚GNOT储备金的方案，但资金来源及具体时间尚未确定。待漏洞修复、完成链上升级并恢复储备金后，才会重新开放GNOT转账及GPAS功能。</p>"
     }
   ]
 }
