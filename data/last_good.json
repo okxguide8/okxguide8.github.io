@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:16:02.318917+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T01:56:19.116213+08:00",
   "items": [
     {
-      "title": "数据：某巨鲸累计将5951枚BTC换为约19万枚ETH，已质押其中83.5%",
-      "url": "https://www.panewslab.com/zh/articles/01a2b5dd-d17d-77fc-af5d-a89936101379",
+      "title": "Injective社区投票通过Frontier后量子测试网提案",
+      "url": "https://www.panewslab.com/zh/articles/01a2b869-6f9a-769a-a72e-86b3f14e375b",
       "source": "PANews",
-      "published": "2026-12-27T12:59:02+08:00",
-      "summary": "PANews 12月27日消息，据Lookonchain监测，自11月24日以来，某巨鲸已累计将5,951枚BTC兑换为190,482枚ETH，其中158,995枚ETH已质押。与12月26日披露的数据相比，该巨鲸累计兑换所得增加26,33…",
+      "published": "2026-12-28T00:50:41+08:00",
+      "summary": "PANews 12月28日消息，Injective在X平台发文称，推出Injective Frontier的治理提案已正式通过社区投票。下一步将正式发布Injective首个公开后量子测试网，为抗量子RWA、永续合约、链上隐私及代理金融奠定…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据Lookonchain监测，自11月24日以来，某巨鲸已累计将5,951枚BTC兑换为190,482枚ETH，其中158,995枚ETH已质押。与12月26日披露的数据相比，该巨鲸累计兑换所得增加26,337枚ETH，质押量增加37,103枚ETH，质押比例由74.3%升至83.5%。按发帖时价格计算，已质押的ETH价值约2.51亿美元。</p>"
+      "content": "<p>PANews 12月28日消息，Injective在X平台发文称，推出Injective Frontier的治理提案已正式通过社区投票。下一步将正式发布Injective首个公开后量子测试网，为抗量子RWA、永续合约、链上隐私及代理金融奠定基础。</p> <p>此前Injective提交治理提案IIP-729，计划上线首个公开后量子测试网Frontier，所有INJ质押者均可参与投票。据Injective介绍，Frontier将测试基于NIST标准化签名方案ML-DSA-65的RWA工作流、后量子账户与转账、限价订单及验证者共识签名。</p>"
     },
     {
-      "title": "马斯克：Grok 4.8多项超Neon，匹敌Neon 2或需3.6T",
-      "url": "https://www.panewslab.com/zh/articles/01a2b5d5-7a6b-754b-a9d1-7a7b1c1486e5",
+      "title": "过去24小时全网合约爆仓1.13亿美元，多空双爆",
+      "url": "https://www.panewslab.com/zh/articles/01a2b81f-7a2d-76c4-ae71-622e9153b3da",
       "source": "PANews",
-      "published": "2026-12-27T12:49:56+08:00",
-      "summary": "PANews 12月27日消息，马斯克在X平台发帖称，Grok 4.8在多项基准测试中表现超过Gemini Neon，但如果Neon 2的相关数据属实，可能需要3.6T参数模型才能与其匹敌。上述言论是对Epic Games首席执行官Tim…",
+      "published": "2026-12-27T23:30:00+08:00",
+      "summary": "PANews 12月27日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.13亿美元，其中多单爆仓5599.19万美元，空单爆仓5681.23万美元。BTC爆仓总金额4681.64万美元，ETH爆仓总金额2903…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，马斯克在X平台发帖称，Grok 4.8在多项基准测试中表现超过Gemini Neon，但如果Neon 2的相关数据属实，可能需要3.6T参数模型才能与其匹敌。上述言论是对Epic Games首席执行官Tim Sweeney帖文的回复，后者转发了涉及Gemini 4 Neon 2泄露基准测试的帖子，并表示期待下一代Grok模型的榜单表现。马斯克此前曾披露，团队已启动3.6T（3.6万亿）参数循环模型训练。</p>"
+      "content": "<p>PANews 12月27日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.13亿美元，其中多单爆仓5599.19万美元，空单爆仓5681.23万美元。BTC爆仓总金额4681.64万美元，ETH爆仓总金额2903.16万美元。最大单笔爆仓单发生在Binance-ETHUSDC，价值274.90万美元。</p>"
     },
     {
-      "title": "12月26日晚多链批量盗币事件涉案超143万美元，800枚ETH已转入Tornado Cash",
-      "url": "https://www.panewslab.com/zh/articles/01a2b5d1-a876-7196-965a-27839da93126",
+      "title": "香港某AI公司创办人酒店坠楼身亡，据称投资ETF亏损约1亿港元",
+      "url": "https://www.panewslab.com/zh/articles/01a2b81c-8e6e-73e0-a3e5-f1c821afa116",
       "source": "PANews",
-      "published": "2026-12-27T12:45:45+08:00",
-      "summary": "PANews 12月27日消息，受害者兼链上追踪者 Blank 在 X 平台发文称，北京时间 12月26日 21:40 左右发生一起批量盗币事件，涉及 Solana、以太坊、Base、BSC、Optimism、Polygon、Arbitru…",
+      "published": "2026-12-27T23:26:48+08:00",
+      "summary": "PANews 12月27日消息，据星岛日报报道，香港尖沙咀梳士巴利道一间酒店发生坠楼事件，44岁死者黄斌为当地一家AI公司创办人，曾任职美团、滴滴，并于2024年获得第八届全球华人杰出青年菁英人物奖。据称，黄斌曾将公司约4亿港元资金用于投资…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，受害者兼链上追踪者 Blank 在 X 平台发文称，北京时间 12月26日 21:40 左右发生一起批量盗币事件，涉及 Solana、以太坊、Base、BSC、Optimism、Polygon、Arbitrum、TRON 和比特币。截至 12月27日 05:45，已追踪到的涉案资金超过 143 万美元，其中 800 枚 ETH（约 126.1 万美元）已转入 Tornado Cash。</p> <p>Blank 称，Solana 上共有 8 个钱包被同一归集地址清空，其中 7 个在约 16 秒内被扫空，部分钱包此前已休眠数月。以太坊主网的核心受害地址有 38 个。受害钱包分布在 OKX 插件、Phantom、TronLink 等不同应用，被盗原因尚未查明。Solana 归集地址上仍有约 748.70 枚 SOL 现货，另有约 992.85 枚 SOL 在解质押中，尚未进入混币器。慢雾创始人余弦补充称，相关资金链路的起始地址曾出现在今年 8 月一起约 2500 万美元、因助记词或私钥泄露导致的被盗事件中，并建议排查受害者的共性，例如是否都在 iPhone 上使用相关钱包。</p>"
+      "content": "<p>PANews 12月27日消息，据星岛日报报道，香港尖沙咀梳士巴利道一间酒店发生坠楼事件，44岁死者黄斌为当地一家AI公司创办人，曾任职美团、滴滴，并于2024年获得第八届全球华人杰出青年菁英人物奖。据称，黄斌曾将公司约4亿港元资金用于投资交易所买卖基金（ETF），最终亏损约1亿港元，导致公司资金周转困难。近期有10至20名人士曾向其追债，他原定于圣诞节与生意伙伴会面，商讨解决公司财务问题，但未出席。报道还称，黄斌随后独自离开酒店房间，之后发生坠楼事件。</p> <p>目前，投资亏损与坠楼事件之间的具体关联尚不能据此认定，不宜将财务压力直接表述为其轻生原因。</p>"
     },
     {
-      "title": "韩国央行2027年政策报告首提AI网络攻击风险，转向存款代币",
-      "url": "https://www.panewslab.com/zh/articles/01a2b59e-769a-71de-a9e0-ce0cdbb0ac3b",
+      "title": "Algorand：2026年累计完成600万笔后量子交易，计划2027年底实现全协议抗量子安全",
+      "url": "https://www.panewslab.com/zh/articles/01a2b818-e43d-72ec-bd59-1afe00d779b8",
       "source": "PANews",
-      "published": "2026-12-27T11:49:50+08:00",
-      "summary": "PANews 12月27日消息，据多家韩国媒体报道，韩国央行发布《2027年货币信用政策运行方向》报告，首次从金融稳定角度将AI网络攻击风险列为重点关注事项，提出将对核心支付结算网络IT基础设施采取多重防护措施以增强系统韧性。报告未再直接提…",
+      "published": "2026-12-27T23:22:48+08:00",
+      "summary": "PANews 12月27日消息，Algorand发文总结2026年后量子安全进展，并表示将把后量子密码技术从自身区块链网络拓展至其他网络及企业应用。该网络于2025年11月在主网上完成首笔采用Falcon签名的后量子交易；2026年8月推出…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据多家韩国媒体报道，韩国央行发布《2027年货币信用政策运行方向》报告，首次从金融稳定角度将AI网络攻击风险列为重点关注事项，提出将对核心支付结算网络IT基础设施采取多重防护措施以增强系统韧性。报告未再直接提及稳定币，转而提出为商业化存款代币和机构数字货币奠定基础，并计划通过涉及9家商业银行、最多50万名参与者的“汉江项目”推进实测。此外，该报告自5月以来首次不再出现“加息”表述。</p>"
+      "content": "<p>PANews 12月27日消息，Algorand发文总结2026年后量子安全进展，并表示将把后量子密码技术从自身区块链网络拓展至其他网络及企业应用。该网络于2025年11月在主网上完成首笔采用Falcon签名的后量子交易；2026年8月推出的Algorand v5.0升级将原生后量子账户纳入网络标准功能，并支持开发工具和Pera钱包。截至12月，Algorand主网后量子交易量已超过600万笔。</p> <p>企业应用方面，Algorand已开放多链后量子企业钱包和资产发行产品的测试环境，供银行、托管机构及发行方测试。生态项目Pact、Tinyman、Haystack和Folks Finance等也已推出后量子账户或相关工具支持。</p> <p>对于2027年规划，Algorand预计将在第一季度初增加ML-DSA和Falcon-512签名方案，并推出后量子多重签名及混合账户功能；全年将推进共识机制的后量子升级，目标是在2027年底前实现协议各层的广泛量子安全防护。</p>"
     },
     {
-      "title": "Google Antigravity上线云端一键部署功能，支持免信用卡免费托管10个应用",
-      "url": "https://www.panewslab.com/zh/articles/01a2b590-91e8-7710-8db4-580b4e3ec848",
+      "title": "Jupiter DAO通过ASR奖励减半提案：季度分配降至2500万枚JUP",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7f6-020f-76a2-9dbd-4588bb6aa694",
       "source": "PANews",
-      "published": "2026-12-27T11:34:40+08:00",
-      "summary": "PANews 12月27日消息，Google DeepMind工程高级总监、Antigravity负责人Varun Mohan在X平台宣布，Antigravity用户现可直接通过Google Cloud上的远程智能体（Remote Agen…",
+      "published": "2026-12-27T22:44:42+08:00",
+      "summary": "PANews 12月27日消息，据SolanaFloor报道，Jupiter DAO已投票通过将主动质押奖励（ASR）计划延长至2027年，获得83%的支持票。根据提案，ASR季度奖励将削减50%，降至2500万枚JUP，年度分配总额为1亿…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，Google DeepMind工程高级总监、Antigravity负责人Varun Mohan在X平台宣布，Antigravity用户现可直接通过Google Cloud上的远程智能体（Remote Agents）一键部署并发布应用。据官方文档，该功能在对话中自动完成Cloud Run托管、自定义.cloud.run域名、Firestore数据库及Google登录配置，符合条件的个人账号无需绑定信用卡即可免费托管最多10个在线Web应用或API。</p>"
+      "content": "<p>PANews 12月27日消息，据SolanaFloor报道，Jupiter DAO已投票通过将主动质押奖励（ASR）计划延长至2027年，获得83%的支持票。根据提案，ASR季度奖励将削减50%，降至2500万枚JUP，年度分配总额为1亿枚JUP，资金将来自DAO现有财库，不涉及新增代币发行或解锁。此次削减旨在遏制奖励套利行为，减少由此给JUP带来的抛售压力。</p>"
     },
     {
-      "title": "数据：Metaplanet关联钱包收到约2272枚BTC，价值约1.12亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2b582-7a20-72d9-9ede-a2d4dcb69bea",
-      "source": "PANews",
-      "published": "2026-12-27T11:19:16+08:00",
-      "summary": "PANews 12月27日消息，据Onchain Lens监测，标记为Metaplanet的钱包收到约2272枚BTC，价值约1.12亿美元。其中约1972枚BTC由标记为QCP Capital的地址转入Metaplanet冷钱包，价值约9…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据Onchain Lens监测，标记为Metaplanet的钱包收到约2272枚BTC，价值约1.12亿美元。其中约1972枚BTC由标记为QCP Capital的地址转入Metaplanet冷钱包，价值约9734万美元。该机构追踪的Metaplanet钱包合计持有约25,837枚BTC，这一余额不代表公司全部持仓。</p>"
-    },
-    {
-      "title": "Paribu发布1358万美元被盗初报：第三方SQL注入致密钥失窃，封堵耗时37分钟",
-      "url": "https://www.panewslab.com/zh/articles/01a2b573-3764-74f0-ba8e-6b151540d65e",
-      "source": "PANews",
-      "published": "2026-12-27T11:02:36+08:00",
-      "summary": "PANews 12月27日消息，据慢雾首席信息安全官23pds及土耳其加密交易所Paribu官方12月26日晚公布的初步报告显示，北京时间12月23日凌晨，攻击者利用第三方安全产品的SQL注入漏洞窃取员工GitHub会话，绕过代码签名机制盗…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据慢雾首席信息安全官23pds及土耳其加密交易所Paribu官方12月26日晚公布的初步报告显示，北京时间12月23日凌晨，攻击者利用第三方安全产品的SQL注入漏洞窃取员工GitHub会话，绕过代码签名机制盗走部署密钥，在12分钟内通过39笔提现从热钱包转走约1,358万美元，平台从发现异常到完成封堵耗时约37分钟，且疑似涉及高级AI工具辅助攻击。Paribu称用户账户与私钥未受损，目前被盗资金集中在17个地址且未再移动，官方已用自有资金回补超50%缺口。</p>"
-    },
-    {
-      "title": "数据：USDC占Solana链上稳定币总市值的48.64%，近30天市值减少3.62亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2b55e-4859-7756-8015-9bd9829a65c6",
-      "source": "PANews",
-      "published": "2026-12-27T10:39:44+08:00",
-      "summary": "PANews 12月27日消息，据DefiLlama数据，Solana链上稳定币总市值为124.87亿美元，近30天增长0.47%。其中，USDC市值为60.73亿美元，占比48.64%，近30天减少3.62亿美元，降幅为5.62%。同期…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据DefiLlama数据，Solana链上稳定币总市值为124.87亿美元，近30天增长0.47%。其中，USDC市值为60.73亿美元，占比48.64%，近30天减少3.62亿美元，降幅为5.62%。同期，USDT市值下降2.88%至18.38亿美元，USDGO市值增长34.84%至12.45亿美元，增加约3.22亿美元。</p>"
-    },
-    {
-      "title": "马斯克：SpaceX将向首轮发放后才认领账户的美国儿童补发2股SpaceX股票",
-      "url": "https://www.panewslab.com/zh/articles/01a2b553-cdbf-7643-aeae-8e18653eb683",
-      "source": "PANews",
-      "published": "2026-12-27T10:28:17+08:00",
-      "summary": "PANews 12月27日消息，马斯克（Elon Musk）发帖称，对于上周首轮股票发放完成后才完成账户认领的美国儿童，SpaceX将尽快向每人转入2股SpaceX股票。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，马斯克（Elon Musk）发帖称，对于上周首轮股票发放完成后才完成账户认领的美国儿童，SpaceX将尽快向每人转入2股SpaceX股票。</p>"
-    },
-    {
-      "title": "Arthur Hayes再买50万美元VVV，12月8日以来累计买入山寨币975万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2b545-f021-7392-996d-11d15cae8d0d",
-      "source": "PANews",
-      "published": "2026-12-27T10:13:09+08:00",
-      "summary": "PANews 12月27日消息，据余烬称，Arthur Hayes约1小时前又买入15,600枚VVV，价值50万美元。他自12月8日以来已累计买入价值975万美元的山寨币，包括： 75,062枚HYPE，价值450万美元，均价60美元…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据余烬称，Arthur Hayes约1小时前又买入15,600枚VVV，价值50万美元。他自12月8日以来已累计买入价值975万美元的山寨币，包括：</p> <ul> <li>75,062枚HYPE，价值450万美元，均价60美元；</li> <li>51.45万枚UNI，价值200万美元，均价3.89美元；</li> <li>1550万枚ENA，价值150万美元，均价0.097美元；</li> <li>56,030枚VVV，价值175万美元，均价31.23美元。</li> </ul>"
-    },
-    {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-27T02:00:00+08:00",
-      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power lea…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
-      "image_local": "assets/newsbot/img/2f75d3737407aad0.jpg",
-      "content": "<p></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.</p>"
+      "published": "2026-12-27T22:00:00+08:00",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg",
+      "image_local": "assets/newsbot/img/3f0aa4d7c45255a2.jpg",
+      "content": "<p></p><p>I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.</p>"
     },
     {
-      "title": "Aptos：ML-DSA-44已在devnet上线",
-      "url": "https://www.panewslab.com/zh/articles/01a2b34d-cebd-7755-9d11-7b94835c7d58",
+      "title": "调查人员揭示Coinbase盗币细节：攻击者利用自动化脚本反复提取账户99%余额",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7c6-8946-7098-81f3-29d68ddb2913",
       "source": "PANews",
-      "published": "2026-12-27T01:02:26+08:00",
-      "summary": "PANews12月27日消息，Aptos发文称，ML-DSA-44现已在Aptos devnet上线，作为NIST基于格的抗量子签名标准（FIPS 204），为用户账户提供抗量子签名选项。该方案与已通过AIP-137在主网运行的SLH-DS…",
+      "published": "2026-12-27T21:52:51+08:00",
+      "summary": "PANews 12月27日消息，据The Block报道，Coinbase圣诞节存款处理漏洞遭利用事件出现更多链上调查细节。匿名调查人员r00k发现，攻击者可能在正式实施盗窃前进行了测试：两个后来用于攻击的钱包分别于12月20日和23日从C…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews12月27日消息，Aptos发文称，ML-DSA-44现已在Aptos devnet上线，作为NIST基于格的抗量子签名标准（FIPS 204），为用户账户提供抗量子签名选项。该方案与已通过AIP-137在主网运行的SLH-DSA哈希方案互为补充，相关代码来自AptosLabs。</p>"
+      "content": "<p>PANews 12月27日消息，据The Block报道，Coinbase圣诞节存款处理漏洞遭利用事件出现更多链上调查细节。匿名调查人员r00k发现，攻击者可能在正式实施盗窃前进行了测试：两个后来用于攻击的钱包分别于12月20日和23日从Coinbase提取约15万美元和40万美元，但Coinbase尚未确认这两笔提款是否利用了同一漏洞。</p> <p>r00k指出，这些早期提款与圣诞节当天的盗窃呈现出相同模式：攻击者疑似通过自动化脚本，在Coinbase账户每次收到约38万至40万美元的新入账资金后，立即提取账户余额的99%；随后再对剩余余额重复执行相同操作，直到资金被全部转走。以12月23日的一笔交易为例，一个被Etherscan标记为“Coinbase Exploiter 23”的钱包先收到396,005.71 USDC，约为40万美元入账金额的99%，5分钟后又收到3,959.96 USDC，即剩余余额的99%。The Block分析发现，圣诞节当天涉及的43个钱包均符合这一提取规律，其中一个位于Optimism的钱包未收到后续的小额补提。</p> <p>此外，链上分析团队Delta Team表示，其追踪的35个相关钱包中，有32个早在数月前就曾从Coinbase收到小额转账，最早可追溯至8月13日，金额仅为2.176 USDC。目前尚不清楚这些早期转账是否用于测试漏洞。Coinbase此前表示，此次事件未影响客户资金，相关漏洞已修复。</p>"
+    },
+    {
+      "title": "彭博策略师：黄金相对美债及美股走弱，2027年或延续数十年来的回落周期",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7bb-4305-749d-865b-aab6e61bfefd",
+      "source": "PANews",
+      "published": "2026-12-27T21:40:32+08:00",
+      "summary": "PANews 12月27日消息，彭博高级大宗商品策略师Mike McGlone发文表示，黄金相对美国长期国债的表现已于2026年从近40年来高位回落，黄金与标普500指数的比值也可能接近2013年以来最极端水平。12月24日，美国10年期国…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月27日消息，彭博高级大宗商品策略师Mike McGlone发文表示，黄金相对美国长期国债的表现已于2026年从近40年来高位回落，黄金与标普500指数的比值也可能接近2013年以来最极端水平。12月24日，美国10年期国债收益率约为5%，有望创下2001年以来最高年末水平，成为各类资产面临的主要压力。</p> <p>Mike McGlone指出，黄金2026年的260日波动率约为标普500指数的2.2倍，为2007年以来最高水平；截至12月22日，黄金与标普500指数的260日相关性约为0.40，也接近2010年和2012年的阶段性高点，随着2027年股市风险可能加大，黄金或因波动率较高、与股市相关性较强而面临更大压力。其基准判断是，风险回报更倾向于黄金相对美债和美股继续走弱，尤其是美国国债收益率可能出现均值回归。</p>"
+    },
+    {
+      "title": "分析：比特币1月1日月线开盘值得关注，警惕出现反向波动",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7b4-82bc-7389-b1dd-a08d4a5d1c47",
+      "source": "PANews",
+      "published": "2026-12-27T21:33:10+08:00",
+      "summary": "PANews 12月27日消息，交易员Killa发文提醒关注2027年1月1日比特币月线开盘价，他表示过去6个月中，有5个月在价格走势与市场叙事相反的方向上出现了至少5%的波动。若BTC在月线开盘前持续下跌，开盘后可能出现反弹并重新走高；反…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月27日消息，交易员Killa发文提醒关注2027年1月1日比特币月线开盘价，他表示过去6个月中，有5个月在价格走势与市场叙事相反的方向上出现了至少5%的波动。若BTC在月线开盘前持续下跌，开盘后可能出现反弹并重新走高；反之，若开盘前持续上涨，则可能遭遇回落，跌幅或至少达到5%。他强调，关键在于观察价格接近月线开盘枢轴位时的表现，并在控制风险的前提下采取反向交易策略。</p>"
+    },
+    {
+      "title": "Arthur Hayes：只有SHA-256被攻破才会失去对比特币的信心",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7ab-c814-73ee-b7de-d9c5a0ddbc8a",
+      "source": "PANews",
+      "published": "2026-12-27T21:23:38+08:00",
+      "summary": "PANews 12月27日消息，Arthur Hayes在接受Kevin Follonier采访时，被问及量子计算发展到何种程度会让他失去对比特币的信心并抛售全部BTC。对此，Arthur Hayes表示，只有SHA-256被攻破才会让他考…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月27日消息，Arthur Hayes在接受Kevin Follonier采访时，被问及量子计算发展到何种程度会让他失去对比特币的信心并抛售全部BTC。对此，Arthur Hayes表示，只有SHA-256被攻破才会让他考虑出售比特币，同时解释称如果SHA-256真的被攻破，受到冲击的将不只是比特币，银行等整个数字化社会基础设施也将面临威胁。</p>"
+    },
+    {
+      "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
+      "url": "https://www.panewslab.com/zh/articles/01a2b7a0-2696-717f-902a-292c2f3f2ca1",
+      "source": "PANews",
+      "published": "2026-12-27T21:10:55+08:00",
+      "summary": "PANews 12月27日消息，Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图并写道“2026年最后一个点”，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Micha…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月27日消息，Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图并写道“2026年最后一个点”，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Michael Saylor。</p>"
+    },
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-27T20:00:00+08:00",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of governm…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png",
+      "image_local": "",
+      "content": "<p></p><p>Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.</p>"
     }
   ]
 }
