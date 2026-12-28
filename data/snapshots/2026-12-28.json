@@ -1,8 +1,128 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T01:56:20.693552+08:00",
+  "generated_at": "2026-12-28T13:46:48.580435+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "Mt. Gox 沉寂 6 个月后转出 34,358 枚 BTC，价值约 16.6 亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb22-5b5d-7302-a926-a6984884c8db",
+      "source": "PANews",
+      "published": "2026-12-28T13:32:00+08:00",
+      "summary": "PANews 12月28日消息，据 Onchain Lens 监测称，Mt. Gox 在过去一小时内分两笔将 34,358 枚 BTC（约 16.6 亿美元）转至未标记钱包。这是该钱包 6 个月来首次出现资金变动。Mt. Gox 的钱包变动…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据 Onchain Lens 监测称，Mt. Gox 在过去一小时内分两笔将 34,358 枚 BTC（约 16.6 亿美元）转至未标记钱包。这是该钱包 6 个月来首次出现资金变动。Mt. Gox 的钱包变动通常与法院监督下的债权人还款有关，目前其还款截止日期已延长至 2027 年 10 月 31 日。</p>"
+    },
+    {
+      "title": "OpenAI营收增速放缓且Q4业绩不及预期，上市目标已推迟至2027年上半年",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb1c-2f9f-74b6-a809-981c9e62b50a",
+      "source": "PANews",
+      "published": "2026-12-28T13:25:16+08:00",
+      "summary": "PANews 12月28日消息，据英国《金融时报》报道，知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增速有所放缓，第四季度业绩低于公司内部设定的目标。投资人表示，如果OpenAI希望在明年以超过1万亿美元的估值顺…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据英国《金融时报》报道，知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增速有所放缓，第四季度业绩低于公司内部设定的目标。投资人表示，如果OpenAI希望在明年以超过1万亿美元的估值顺利完成首次公开募股（IPO），就必须削减成本，并证明其能够将庞大的用户群转化为实际营收。</p> <p>知情人士还称，OpenAI已于今年6月秘密提交IPO相关文件，但目前已将上市目标时间调整至2027年上半年。在一份内部备忘录中，OpenAI总裁Greg Brockman建议公司未来的首要任务应从扩大用户规模转向提升营收。</p>"
+    },
+    {
+      "title": "House Party Protocol将于2027年2月28日关停HPP主网，产品及服务迁移至Base",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb19-1d9c-745f-9df4-3085939b0a12",
+      "source": "PANews",
+      "published": "2026-12-28T13:21:54+08:00",
+      "summary": "PANews 12月28日消息，House Party Protocol（HPP，前身为Aergo）宣布，将于2027年2月28日22:59关停其以太坊Layer 2主网HPP Mainnet，并将HPP Stack产品及服务迁移至Base…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，House Party Protocol（HPP，前身为Aergo）宣布，将于2027年2月28日22:59关停其以太坊Layer 2主网HPP Mainnet，并将HPP Stack产品及服务迁移至Base，以将资源集中于产品开发。HPP代币总供应量维持17亿枚，不增发、不进行代币兑换。2027年2月1日将停止从以太坊向HPP主网跨链存入资产，官方建议用户最迟于2月19日发起跨链提款。关停时仍留在主网上的HPP、CHIP、ETH和USDC.e余额将在一个月内转至Base上的同一钱包地址。第四季质押奖励将取消，但已质押HPP本金会全额返还。</p>"
+    },
+    {
+      "title": "报告：圣诞假期至少13个加密项目遭攻击，损失超800万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb17-dbe1-74c4-b7f7-6e0a4893d22a",
+      "source": "PANews",
+      "published": "2026-12-28T13:20:32+08:00",
+      "summary": "PANews 12月28日消息，据Cointelegraph报道，12月24日至26日圣诞假期期间，至少13个加密项目及平台遭攻击或漏洞利用，估算损失超800万美元，创历年圣诞最高纪录。DefiLlama数据显示，2011年至2025年平安…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据Cointelegraph报道，12月24日至26日圣诞假期期间，至少13个加密项目及平台遭攻击或漏洞利用，估算损失超800万美元，创历年圣诞最高纪录。DefiLlama数据显示，2011年至2025年平安夜至节礼日期间攻击年均不足1起；此次DefiLlama记录10起，Cointelegraph统计至少13起，涉及DEX o2（约49.7万美元）及Gunzilla Games等。同期Coinbase亦确认遭漏洞转移公司资金。</p>"
+    },
+    {
+      "title": "数据：富达年内增持比特币财库公司Strive股份71%至1224万股，现值1.44亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb0a-9013-7132-ba79-54950815a18f",
+      "source": "PANews",
+      "published": "2026-12-28T13:06:01+08:00",
+      "summary": "PANews 12月28日消息，据Bitcoin Treasuries在X平台披露的统计数据，管理规模达7.9万亿美元的资产管理机构富达（Fidelity）今年以来对比特币财库公司Strive（ASST）的持股量较年初增加71%，达到1,2…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据Bitcoin Treasuries在X平台披露的统计数据，管理规模达7.9万亿美元的资产管理机构富达（Fidelity）今年以来对比特币财库公司Strive（ASST）的持股量较年初增加71%，达到1,224万股，按当前市价计算价值约1.44亿美元（较11月中旬披露时的2.65亿美元市值有所回落）。</p>"
+    },
+    {
+      "title": "Boundless更新ZKC流通量计划，2027年底预计最大流通量下调约7.9%",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb06-d264-730a-8c7a-2fa0ede6a9d6",
+      "source": "PANews",
+      "published": "2026-12-28T13:01:56+08:00",
+      "summary": "PANews 12月28日消息，据Upbit公告，Boundless（ZKC）项目方更新了代币流通量计划，以反映固定代币供应量的调整。新计划显示，2026年12月底预计最大流通量由约6.19亿枚下调至6.13亿枚，2027年底由约9.87亿…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据Upbit公告，Boundless（ZKC）项目方更新了代币流通量计划，以反映固定代币供应量的调整。新计划显示，2026年12月底预计最大流通量由约6.19亿枚下调至6.13亿枚，2027年底由约9.87亿枚下调至9.09亿枚，降幅约7.9%。预计自2028年9月底起至2029年11月底，最大流通量维持在约10.83亿枚。上述数据为项目方提供的月末预计最大流通量，并非实际流通量。</p>"
+    },
+    {
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-28T12:50:19+08:00",
+      "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
+      "image_local": "assets/newsbot/img/46822ecdc78ce88a.jpg",
+      "content": "<p></p><p>At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.</p>"
+    },
+    {
+      "title": "Upbit新增9家未申报虚拟资产服务商至充提限制名单",
+      "url": "https://www.panewslab.com/zh/articles/01a2baf7-15f6-75ad-aee7-152ddb81f7c5",
+      "source": "PANews",
+      "published": "2026-12-28T12:44:44+08:00",
+      "summary": "PANews 12月28日消息，据Upbit公告，根据韩国监管机构指引，Upbit新增9家未申报的虚拟资产服务商至充提限制名单，包括Xenflow、TradePayback、BTCsoon、TetherLink、TetherForYou、T…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据Upbit公告，根据韩国监管机构指引，Upbit新增9家未申报的虚拟资产服务商至充提限制名单，包括Xenflow、TradePayback、BTCsoon、TetherLink、TetherForYou、TetherMate、TetherBase、Zzapgu及OneBridge。Upbit将限制与上述平台之间的虚拟资产充值及提现，不设金额门槛；此前通过提现地址登记流程识别出的相关平台地址也将被限制提现。</p>"
+    },
+    {
+      "title": "某神秘巨鲸近20小时再将407.6枚BTC换为12,640枚ETH，累计兑换突破20万枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae8-bee2-7396-b4b0-53221f2171b8",
+      "source": "PANews",
+      "published": "2026-12-28T12:29:05+08:00",
+      "summary": "PANews 12月28日消息，据 Lookonchain 监测，某神秘巨鲸在过去 20 小时内再次将 407.6 枚 BTC（约 1,980 万美元）兑换为 12,640 枚 ETH（约 1,980 万美元）。自 11 月 24 日以来…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据 Lookonchain 监测，某神秘巨鲸在过去 20 小时内再次将 407.6 枚 BTC（约 1,980 万美元）兑换为 12,640 枚 ETH（约 1,980 万美元）。自 11 月 24 日以来，该巨鲸已累计将 6,359 枚 BTC（现值约 3.083 亿美元）兑换为 203,122 枚 ETH（现值约 3.17 亿美元）。</p> <p>截至昨日，<a href=\"https://www.panewslab.com/zh/articles/01a2b5dd-d17d-77fc-af5d-a89936101379\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">该巨鲸累计将 5,951 枚 BTC 换为约 19 万枚 ETH</a>，并已质押其中 83.5%。</p>"
+    },
+    {
+      "title": "HYPE 现货 ETF 连续四周净流入，SOL 现货 ETF 上周净流出 228.27 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae5-1d06-75da-bf3a-3cf5046ce214",
+      "source": "PANews",
+      "published": "2026-12-28T12:25:07+08:00",
+      "summary": "PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），HYPE 现货 ETF 净流入 835.59 万美元，连续四周净流入。21Shares THYP 净流入 386.25 万美元，居首…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），HYPE 现货 ETF 净流入 835.59 万美元，连续四周净流入。21Shares THYP 净流入 386.25 万美元，居首。</p> <p>同期 XRP 现货 ETF 净流入 443.63 万美元，全部来自 Bitwise XRP。SOL 现货 ETF 净流出 228.27 万美元，其中 Bitwise BSOL 净流出 650.21 万美元，灰度 GSOL 净流入 410.76 万美元。</p> <p>三类 ETF 总资产净值分别为：SOL 8.32 亿美元，XRP 8.6 亿美元，HYPE 3.25 亿美元。</p>"
+    },
+    {
+      "title": "比特币与以太坊现货 ETF 上周分别净流入 743.66 万美元和 1679.99 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae3-ad76-71a1-8136-e58bee173d81",
+      "source": "PANews",
+      "published": "2026-12-28T12:23:32+08:00",
+      "summary": "PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），比特币现货 ETF 净流入 743.66 万美元。贝莱德 IBIT 净流入 1.01 亿美元，居首；富达 FBTC 净流入 4108…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），比特币现货 ETF 净流入 743.66 万美元。贝莱德 IBIT 净流入 1.01 亿美元，居首；富达 FBTC 净流入 4108 万美元；21Shares TBIT 净流出 6266.36 万美元，居首。比特币现货 ETF 总资产净值为 557 亿美元，占比特币总市值的 5.70%。</p> <p>同期以太坊现货 ETF 净流入 1679.99 万美元。灰度以太坊迷你信托 ETH 净流入 4258.09 万美元，居首；贝莱德 ETHA 净流出 3161.14 万美元，居首。以太坊现货 ETF 总资产净值为 77.3 亿美元，占以太坊总市值的 4.09%。</p>"
+    },
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-28T11:28:24+08:00",
+      "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
+      "image_local": "assets/newsbot/img/4796d040c0111d2a.jpg",
+      "content": "<p></p><p>Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.</p>"
+    },
     {
       "title": "Injective社区投票通过Frontier后量子测试网提案",
       "url": "https://www.panewslab.com/zh/articles/01a2b869-6f9a-769a-a72e-86b3f14e375b",

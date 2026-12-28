@@ -1,126 +1,126 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T01:56:19.116213+08:00",
+  "generated_at": "2026-12-28T13:46:47.297398+08:00",
   "items": [
     {
-      "title": "Injective社区投票通过Frontier后量子测试网提案",
-      "url": "https://www.panewslab.com/zh/articles/01a2b869-6f9a-769a-a72e-86b3f14e375b",
+      "title": "Mt. Gox 沉寂 6 个月后转出 34,358 枚 BTC，价值约 16.6 亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb22-5b5d-7302-a926-a6984884c8db",
       "source": "PANews",
-      "published": "2026-12-28T00:50:41+08:00",
-      "summary": "PANews 12月28日消息，Injective在X平台发文称，推出Injective Frontier的治理提案已正式通过社区投票。下一步将正式发布Injective首个公开后量子测试网，为抗量子RWA、永续合约、链上隐私及代理金融奠定…",
+      "published": "2026-12-28T13:32:00+08:00",
+      "summary": "PANews 12月28日消息，据 Onchain Lens 监测称，Mt. Gox 在过去一小时内分两笔将 34,358 枚 BTC（约 16.6 亿美元）转至未标记钱包。这是该钱包 6 个月来首次出现资金变动。Mt. Gox 的钱包变动…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月28日消息，Injective在X平台发文称，推出Injective Frontier的治理提案已正式通过社区投票。下一步将正式发布Injective首个公开后量子测试网，为抗量子RWA、永续合约、链上隐私及代理金融奠定基础。</p> <p>此前Injective提交治理提案IIP-729，计划上线首个公开后量子测试网Frontier，所有INJ质押者均可参与投票。据Injective介绍，Frontier将测试基于NIST标准化签名方案ML-DSA-65的RWA工作流、后量子账户与转账、限价订单及验证者共识签名。</p>"
+      "content": "<p>PANews 12月28日消息，据 Onchain Lens 监测称，Mt. Gox 在过去一小时内分两笔将 34,358 枚 BTC（约 16.6 亿美元）转至未标记钱包。这是该钱包 6 个月来首次出现资金变动。Mt. Gox 的钱包变动通常与法院监督下的债权人还款有关，目前其还款截止日期已延长至 2027 年 10 月 31 日。</p>"
     },
     {
-      "title": "过去24小时全网合约爆仓1.13亿美元，多空双爆",
-      "url": "https://www.panewslab.com/zh/articles/01a2b81f-7a2d-76c4-ae71-622e9153b3da",
+      "title": "OpenAI营收增速放缓且Q4业绩不及预期，上市目标已推迟至2027年上半年",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb1c-2f9f-74b6-a809-981c9e62b50a",
       "source": "PANews",
-      "published": "2026-12-27T23:30:00+08:00",
-      "summary": "PANews 12月27日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.13亿美元，其中多单爆仓5599.19万美元，空单爆仓5681.23万美元。BTC爆仓总金额4681.64万美元，ETH爆仓总金额2903…",
+      "published": "2026-12-28T13:25:16+08:00",
+      "summary": "PANews 12月28日消息，据英国《金融时报》报道，知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增速有所放缓，第四季度业绩低于公司内部设定的目标。投资人表示，如果OpenAI希望在明年以超过1万亿美元的估值顺…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，CoinGlass数据显示，过去24小时加密货币市场全网合约爆仓1.13亿美元，其中多单爆仓5599.19万美元，空单爆仓5681.23万美元。BTC爆仓总金额4681.64万美元，ETH爆仓总金额2903.16万美元。最大单笔爆仓单发生在Binance-ETHUSDC，价值274.90万美元。</p>"
+      "content": "<p>PANews 12月28日消息，据英国《金融时报》报道，知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增速有所放缓，第四季度业绩低于公司内部设定的目标。投资人表示，如果OpenAI希望在明年以超过1万亿美元的估值顺利完成首次公开募股（IPO），就必须削减成本，并证明其能够将庞大的用户群转化为实际营收。</p> <p>知情人士还称，OpenAI已于今年6月秘密提交IPO相关文件，但目前已将上市目标时间调整至2027年上半年。在一份内部备忘录中，OpenAI总裁Greg Brockman建议公司未来的首要任务应从扩大用户规模转向提升营收。</p>"
     },
     {
-      "title": "香港某AI公司创办人酒店坠楼身亡，据称投资ETF亏损约1亿港元",
-      "url": "https://www.panewslab.com/zh/articles/01a2b81c-8e6e-73e0-a3e5-f1c821afa116",
+      "title": "House Party Protocol将于2027年2月28日关停HPP主网，产品及服务迁移至Base",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb19-1d9c-745f-9df4-3085939b0a12",
       "source": "PANews",
-      "published": "2026-12-27T23:26:48+08:00",
-      "summary": "PANews 12月27日消息，据星岛日报报道，香港尖沙咀梳士巴利道一间酒店发生坠楼事件，44岁死者黄斌为当地一家AI公司创办人，曾任职美团、滴滴，并于2024年获得第八届全球华人杰出青年菁英人物奖。据称，黄斌曾将公司约4亿港元资金用于投资…",
+      "published": "2026-12-28T13:21:54+08:00",
+      "summary": "PANews 12月28日消息，House Party Protocol（HPP，前身为Aergo）宣布，将于2027年2月28日22:59关停其以太坊Layer 2主网HPP Mainnet，并将HPP Stack产品及服务迁移至Base…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据星岛日报报道，香港尖沙咀梳士巴利道一间酒店发生坠楼事件，44岁死者黄斌为当地一家AI公司创办人，曾任职美团、滴滴，并于2024年获得第八届全球华人杰出青年菁英人物奖。据称，黄斌曾将公司约4亿港元资金用于投资交易所买卖基金（ETF），最终亏损约1亿港元，导致公司资金周转困难。近期有10至20名人士曾向其追债，他原定于圣诞节与生意伙伴会面，商讨解决公司财务问题，但未出席。报道还称，黄斌随后独自离开酒店房间，之后发生坠楼事件。</p> <p>目前，投资亏损与坠楼事件之间的具体关联尚不能据此认定，不宜将财务压力直接表述为其轻生原因。</p>"
+      "content": "<p>PANews 12月28日消息，House Party Protocol（HPP，前身为Aergo）宣布，将于2027年2月28日22:59关停其以太坊Layer 2主网HPP Mainnet，并将HPP Stack产品及服务迁移至Base，以将资源集中于产品开发。HPP代币总供应量维持17亿枚，不增发、不进行代币兑换。2027年2月1日将停止从以太坊向HPP主网跨链存入资产，官方建议用户最迟于2月19日发起跨链提款。关停时仍留在主网上的HPP、CHIP、ETH和USDC.e余额将在一个月内转至Base上的同一钱包地址。第四季质押奖励将取消，但已质押HPP本金会全额返还。</p>"
     },
     {
-      "title": "Algorand：2026年累计完成600万笔后量子交易，计划2027年底实现全协议抗量子安全",
-      "url": "https://www.panewslab.com/zh/articles/01a2b818-e43d-72ec-bd59-1afe00d779b8",
+      "title": "报告：圣诞假期至少13个加密项目遭攻击，损失超800万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb17-dbe1-74c4-b7f7-6e0a4893d22a",
       "source": "PANews",
-      "published": "2026-12-27T23:22:48+08:00",
-      "summary": "PANews 12月27日消息，Algorand发文总结2026年后量子安全进展，并表示将把后量子密码技术从自身区块链网络拓展至其他网络及企业应用。该网络于2025年11月在主网上完成首笔采用Falcon签名的后量子交易；2026年8月推出…",
+      "published": "2026-12-28T13:20:32+08:00",
+      "summary": "PANews 12月28日消息，据Cointelegraph报道，12月24日至26日圣诞假期期间，至少13个加密项目及平台遭攻击或漏洞利用，估算损失超800万美元，创历年圣诞最高纪录。DefiLlama数据显示，2011年至2025年平安…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，Algorand发文总结2026年后量子安全进展，并表示将把后量子密码技术从自身区块链网络拓展至其他网络及企业应用。该网络于2025年11月在主网上完成首笔采用Falcon签名的后量子交易；2026年8月推出的Algorand v5.0升级将原生后量子账户纳入网络标准功能，并支持开发工具和Pera钱包。截至12月，Algorand主网后量子交易量已超过600万笔。</p> <p>企业应用方面，Algorand已开放多链后量子企业钱包和资产发行产品的测试环境，供银行、托管机构及发行方测试。生态项目Pact、Tinyman、Haystack和Folks Finance等也已推出后量子账户或相关工具支持。</p> <p>对于2027年规划，Algorand预计将在第一季度初增加ML-DSA和Falcon-512签名方案，并推出后量子多重签名及混合账户功能；全年将推进共识机制的后量子升级，目标是在2027年底前实现协议各层的广泛量子安全防护。</p>"
+      "content": "<p>PANews 12月28日消息，据Cointelegraph报道，12月24日至26日圣诞假期期间，至少13个加密项目及平台遭攻击或漏洞利用，估算损失超800万美元，创历年圣诞最高纪录。DefiLlama数据显示，2011年至2025年平安夜至节礼日期间攻击年均不足1起；此次DefiLlama记录10起，Cointelegraph统计至少13起，涉及DEX o2（约49.7万美元）及Gunzilla Games等。同期Coinbase亦确认遭漏洞转移公司资金。</p>"
     },
     {
-      "title": "Jupiter DAO通过ASR奖励减半提案：季度分配降至2500万枚JUP",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7f6-020f-76a2-9dbd-4588bb6aa694",
+      "title": "数据：富达年内增持比特币财库公司Strive股份71%至1224万股，现值1.44亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb0a-9013-7132-ba79-54950815a18f",
       "source": "PANews",
-      "published": "2026-12-27T22:44:42+08:00",
-      "summary": "PANews 12月27日消息，据SolanaFloor报道，Jupiter DAO已投票通过将主动质押奖励（ASR）计划延长至2027年，获得83%的支持票。根据提案，ASR季度奖励将削减50%，降至2500万枚JUP，年度分配总额为1亿…",
+      "published": "2026-12-28T13:06:01+08:00",
+      "summary": "PANews 12月28日消息，据Bitcoin Treasuries在X平台披露的统计数据，管理规模达7.9万亿美元的资产管理机构富达（Fidelity）今年以来对比特币财库公司Strive（ASST）的持股量较年初增加71%，达到1,2…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据SolanaFloor报道，Jupiter DAO已投票通过将主动质押奖励（ASR）计划延长至2027年，获得83%的支持票。根据提案，ASR季度奖励将削减50%，降至2500万枚JUP，年度分配总额为1亿枚JUP，资金将来自DAO现有财库，不涉及新增代币发行或解锁。此次削减旨在遏制奖励套利行为，减少由此给JUP带来的抛售压力。</p>"
+      "content": "<p>PANews 12月28日消息，据Bitcoin Treasuries在X平台披露的统计数据，管理规模达7.9万亿美元的资产管理机构富达（Fidelity）今年以来对比特币财库公司Strive（ASST）的持股量较年初增加71%，达到1,224万股，按当前市价计算价值约1.44亿美元（较11月中旬披露时的2.65亿美元市值有所回落）。</p>"
     },
     {
-      "title": "The West is building walls. Build your plan B first",
-      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Boundless更新ZKC流通量计划，2027年底预计最大流通量下调约7.9%",
+      "url": "https://www.panewslab.com/zh/articles/01a2bb06-d264-730a-8c7a-2fa0ede6a9d6",
+      "source": "PANews",
+      "published": "2026-12-28T13:01:56+08:00",
+      "summary": "PANews 12月28日消息，据Upbit公告，Boundless（ZKC）项目方更新了代币流通量计划，以反映固定代币供应量的调整。新计划显示，2026年12月底预计最大流通量由约6.19亿枚下调至6.13亿枚，2027年底由约9.87亿…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月28日消息，据Upbit公告，Boundless（ZKC）项目方更新了代币流通量计划，以反映固定代币供应量的调整。新计划显示，2026年12月底预计最大流通量由约6.19亿枚下调至6.13亿枚，2027年底由约9.87亿枚下调至9.09亿枚，降幅约7.9%。预计自2028年9月底起至2029年11月底，最大流通量维持在约10.83亿枚。上述数据为项目方提供的月末预计最大流通量，并非实际流通量。</p>"
+    },
+    {
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-27T22:00:00+08:00",
-      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg",
-      "image_local": "assets/newsbot/img/3f0aa4d7c45255a2.jpg",
-      "content": "<p></p><p>I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.</p>"
+      "published": "2026-12-28T12:50:19+08:00",
+      "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
+      "image_local": "assets/newsbot/img/46822ecdc78ce88a.jpg",
+      "content": "<p></p><p>At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.</p>"
     },
     {
-      "title": "调查人员揭示Coinbase盗币细节：攻击者利用自动化脚本反复提取账户99%余额",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7c6-8946-7098-81f3-29d68ddb2913",
+      "title": "Upbit新增9家未申报虚拟资产服务商至充提限制名单",
+      "url": "https://www.panewslab.com/zh/articles/01a2baf7-15f6-75ad-aee7-152ddb81f7c5",
       "source": "PANews",
-      "published": "2026-12-27T21:52:51+08:00",
-      "summary": "PANews 12月27日消息，据The Block报道，Coinbase圣诞节存款处理漏洞遭利用事件出现更多链上调查细节。匿名调查人员r00k发现，攻击者可能在正式实施盗窃前进行了测试：两个后来用于攻击的钱包分别于12月20日和23日从C…",
+      "published": "2026-12-28T12:44:44+08:00",
+      "summary": "PANews 12月28日消息，据Upbit公告，根据韩国监管机构指引，Upbit新增9家未申报的虚拟资产服务商至充提限制名单，包括Xenflow、TradePayback、BTCsoon、TetherLink、TetherForYou、T…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，据The Block报道，Coinbase圣诞节存款处理漏洞遭利用事件出现更多链上调查细节。匿名调查人员r00k发现，攻击者可能在正式实施盗窃前进行了测试：两个后来用于攻击的钱包分别于12月20日和23日从Coinbase提取约15万美元和40万美元，但Coinbase尚未确认这两笔提款是否利用了同一漏洞。</p> <p>r00k指出，这些早期提款与圣诞节当天的盗窃呈现出相同模式：攻击者疑似通过自动化脚本，在Coinbase账户每次收到约38万至40万美元的新入账资金后，立即提取账户余额的99%；随后再对剩余余额重复执行相同操作，直到资金被全部转走。以12月23日的一笔交易为例，一个被Etherscan标记为“Coinbase Exploiter 23”的钱包先收到396,005.71 USDC，约为40万美元入账金额的99%，5分钟后又收到3,959.96 USDC，即剩余余额的99%。The Block分析发现，圣诞节当天涉及的43个钱包均符合这一提取规律，其中一个位于Optimism的钱包未收到后续的小额补提。</p> <p>此外，链上分析团队Delta Team表示，其追踪的35个相关钱包中，有32个早在数月前就曾从Coinbase收到小额转账，最早可追溯至8月13日，金额仅为2.176 USDC。目前尚不清楚这些早期转账是否用于测试漏洞。Coinbase此前表示，此次事件未影响客户资金，相关漏洞已修复。</p>"
+      "content": "<p>PANews 12月28日消息，据Upbit公告，根据韩国监管机构指引，Upbit新增9家未申报的虚拟资产服务商至充提限制名单，包括Xenflow、TradePayback、BTCsoon、TetherLink、TetherForYou、TetherMate、TetherBase、Zzapgu及OneBridge。Upbit将限制与上述平台之间的虚拟资产充值及提现，不设金额门槛；此前通过提现地址登记流程识别出的相关平台地址也将被限制提现。</p>"
     },
     {
-      "title": "彭博策略师：黄金相对美债及美股走弱，2027年或延续数十年来的回落周期",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7bb-4305-749d-865b-aab6e61bfefd",
+      "title": "某神秘巨鲸近20小时再将407.6枚BTC换为12,640枚ETH，累计兑换突破20万枚ETH",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae8-bee2-7396-b4b0-53221f2171b8",
       "source": "PANews",
-      "published": "2026-12-27T21:40:32+08:00",
-      "summary": "PANews 12月27日消息，彭博高级大宗商品策略师Mike McGlone发文表示，黄金相对美国长期国债的表现已于2026年从近40年来高位回落，黄金与标普500指数的比值也可能接近2013年以来最极端水平。12月24日，美国10年期国…",
+      "published": "2026-12-28T12:29:05+08:00",
+      "summary": "PANews 12月28日消息，据 Lookonchain 监测，某神秘巨鲸在过去 20 小时内再次将 407.6 枚 BTC（约 1,980 万美元）兑换为 12,640 枚 ETH（约 1,980 万美元）。自 11 月 24 日以来…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，彭博高级大宗商品策略师Mike McGlone发文表示，黄金相对美国长期国债的表现已于2026年从近40年来高位回落，黄金与标普500指数的比值也可能接近2013年以来最极端水平。12月24日，美国10年期国债收益率约为5%，有望创下2001年以来最高年末水平，成为各类资产面临的主要压力。</p> <p>Mike McGlone指出，黄金2026年的260日波动率约为标普500指数的2.2倍，为2007年以来最高水平；截至12月22日，黄金与标普500指数的260日相关性约为0.40，也接近2010年和2012年的阶段性高点，随着2027年股市风险可能加大，黄金或因波动率较高、与股市相关性较强而面临更大压力。其基准判断是，风险回报更倾向于黄金相对美债和美股继续走弱，尤其是美国国债收益率可能出现均值回归。</p>"
+      "content": "<p>PANews 12月28日消息，据 Lookonchain 监测，某神秘巨鲸在过去 20 小时内再次将 407.6 枚 BTC（约 1,980 万美元）兑换为 12,640 枚 ETH（约 1,980 万美元）。自 11 月 24 日以来，该巨鲸已累计将 6,359 枚 BTC（现值约 3.083 亿美元）兑换为 203,122 枚 ETH（现值约 3.17 亿美元）。</p> <p>截至昨日，<a href=\"https://www.panewslab.com/zh/articles/01a2b5dd-d17d-77fc-af5d-a89936101379\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">该巨鲸累计将 5,951 枚 BTC 换为约 19 万枚 ETH</a>，并已质押其中 83.5%。</p>"
     },
     {
-      "title": "分析：比特币1月1日月线开盘值得关注，警惕出现反向波动",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7b4-82bc-7389-b1dd-a08d4a5d1c47",
+      "title": "HYPE 现货 ETF 连续四周净流入，SOL 现货 ETF 上周净流出 228.27 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae5-1d06-75da-bf3a-3cf5046ce214",
       "source": "PANews",
-      "published": "2026-12-27T21:33:10+08:00",
-      "summary": "PANews 12月27日消息，交易员Killa发文提醒关注2027年1月1日比特币月线开盘价，他表示过去6个月中，有5个月在价格走势与市场叙事相反的方向上出现了至少5%的波动。若BTC在月线开盘前持续下跌，开盘后可能出现反弹并重新走高；反…",
+      "published": "2026-12-28T12:25:07+08:00",
+      "summary": "PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），HYPE 现货 ETF 净流入 835.59 万美元，连续四周净流入。21Shares THYP 净流入 386.25 万美元，居首…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，交易员Killa发文提醒关注2027年1月1日比特币月线开盘价，他表示过去6个月中，有5个月在价格走势与市场叙事相反的方向上出现了至少5%的波动。若BTC在月线开盘前持续下跌，开盘后可能出现反弹并重新走高；反之，若开盘前持续上涨，则可能遭遇回落，跌幅或至少达到5%。他强调，关键在于观察价格接近月线开盘枢轴位时的表现，并在控制风险的前提下采取反向交易策略。</p>"
+      "content": "<p>PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），HYPE 现货 ETF 净流入 835.59 万美元，连续四周净流入。21Shares THYP 净流入 386.25 万美元，居首。</p> <p>同期 XRP 现货 ETF 净流入 443.63 万美元，全部来自 Bitwise XRP。SOL 现货 ETF 净流出 228.27 万美元，其中 Bitwise BSOL 净流出 650.21 万美元，灰度 GSOL 净流入 410.76 万美元。</p> <p>三类 ETF 总资产净值分别为：SOL 8.32 亿美元，XRP 8.6 亿美元，HYPE 3.25 亿美元。</p>"
     },
     {
-      "title": "Arthur Hayes：只有SHA-256被攻破才会失去对比特币的信心",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7ab-c814-73ee-b7de-d9c5a0ddbc8a",
+      "title": "比特币与以太坊现货 ETF 上周分别净流入 743.66 万美元和 1679.99 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2bae3-ad76-71a1-8136-e58bee173d81",
       "source": "PANews",
-      "published": "2026-12-27T21:23:38+08:00",
-      "summary": "PANews 12月27日消息，Arthur Hayes在接受Kevin Follonier采访时，被问及量子计算发展到何种程度会让他失去对比特币的信心并抛售全部BTC。对此，Arthur Hayes表示，只有SHA-256被攻破才会让他考…",
+      "published": "2026-12-28T12:23:32+08:00",
+      "summary": "PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），比特币现货 ETF 净流入 743.66 万美元。贝莱德 IBIT 净流入 1.01 亿美元，居首；富达 FBTC 净流入 4108…",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，Arthur Hayes在接受Kevin Follonier采访时，被问及量子计算发展到何种程度会让他失去对比特币的信心并抛售全部BTC。对此，Arthur Hayes表示，只有SHA-256被攻破才会让他考虑出售比特币，同时解释称如果SHA-256真的被攻破，受到冲击的将不只是比特币，银行等整个数字化社会基础设施也将面临威胁。</p>"
+      "content": "<p>PANews 12月28日消息，据 SoSoValue 数据，12 月 21 日至 24 日（美东时间），比特币现货 ETF 净流入 743.66 万美元。贝莱德 IBIT 净流入 1.01 亿美元，居首；富达 FBTC 净流入 4108 万美元；21Shares TBIT 净流出 6266.36 万美元，居首。比特币现货 ETF 总资产净值为 557 亿美元，占比特币总市值的 5.70%。</p> <p>同期以太坊现货 ETF 净流入 1679.99 万美元。灰度以太坊迷你信托 ETH 净流入 4258.09 万美元，居首；贝莱德 ETHA 净流出 3161.14 万美元，居首。以太坊现货 ETF 总资产净值为 77.3 亿美元，占以太坊总市值的 4.09%。</p>"
     },
     {
-      "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
-      "url": "https://www.panewslab.com/zh/articles/01a2b7a0-2696-717f-902a-292c2f3f2ca1",
-      "source": "PANews",
-      "published": "2026-12-27T21:10:55+08:00",
-      "summary": "PANews 12月27日消息，Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图并写道“2026年最后一个点”，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Micha…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 12月27日消息，Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图并写道“2026年最后一个点”，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Michael Saylor。</p>"
-    },
-    {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-27T20:00:00+08:00",
-      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of governm…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png",
-      "image_local": "",
-      "content": "<p></p><p>Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.</p>"
+      "published": "2026-12-28T11:28:24+08:00",
+      "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
+      "image_local": "assets/newsbot/img/4796d040c0111d2a.jpg",
+      "content": "<p></p><p>Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.</p>"
     }
   ]
 }
