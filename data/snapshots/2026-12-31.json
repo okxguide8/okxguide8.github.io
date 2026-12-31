@@ -1,8 +1,128 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:18:31.277251+08:00",
+  "generated_at": "2026-12-31T13:52:26.564239+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "香港金管局：近期接报的十多宗网络安全事件，约八成针对银行系统",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca9a-b879-7488-a211-cf18bc44399c",
+      "source": "PANews",
+      "published": "2026-12-31T13:37:47+08:00",
+      "summary": "PANews 12月31日消息，据澎湃新闻报道，12月30日，香港金管局披露，近期收到的十多宗网络安全事故通报中，约八成为针对银行系统的攻击。这与2024年至2026年11月底期间的趋势不同，当时银行报告的网络安全事件主要源于第三方服务供应…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据澎湃新闻报道，12月30日，香港金管局披露，近期收到的十多宗网络安全事故通报中，约八成为针对银行系统的攻击。这与2024年至2026年11月底期间的趋势不同，当时银行报告的网络安全事件主要源于第三方服务供应商被入侵。金管局副总裁阮国恒表示，目前有两宗涉及未经授权交易的个案被银行监控系统及时侦测，并成功撤回交易或启动资金追讨程序；但另有一名公司客户因公司自身系统被黑客入侵而蒙受较大财务损失。此外，银行还发现一宗涉及数份过往电子银行账单外泄的个案，已通知受影响客户。</p> <p>阮国恒援引网络安全公司CrowdStrike的数据称，2026年7月至11月，AI辅助入侵活动增加91倍。他表示，前沿AI带来的网络风险已不再是假设，全球各行业均已出现AI辅助的网络入侵案例。</p>"
+    },
+    {
+      "title": "Gate 发布 2026 年事件市场年终报告，累计交易量突破 10 亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca97-cdbf-7259-8bcd-e9bec3403216",
+      "source": "PANews",
+      "published": "2026-12-31T13:34:35+08:00",
+      "summary": "PANews 12月31日消息，据官方消息，Gate 发布 2026 年事件市场年终总结，全面回顾全年业务发展与产品进展。数据显示，Gate 事件市场累计交易量突破 10 亿美元，累计交易市场数超过 68 万个，成为全球首家接入 Polym…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据官方消息，Gate 发布 2026 年事件市场年终总结，全面回顾全年业务发展与产品进展。数据显示，Gate 事件市场累计交易量突破 10 亿美元，累计交易市场数超过 68 万个，成为全球首家接入 Polymarket 的中心化交易所。其中，世界杯期间，Gate 在 Polymarket 全球 300 多个合作接入渠道中交易量排名第一，单日最高交易量超过 2,200 万美元，单日最高交易笔数达 93,100 笔，单日最高交易人数达 10,530 人。</p> <p>在市场覆盖与产品体验方面，Gate 事件市场已覆盖全球足球赛事、NBA、电竞及宏观经济等多个领域，单日最高交易市场数达 4,692 个，并持续升级 AI 分析、聪明钱追踪、LIVE 实时赛况、Combo 多事件组合交易等 8 大核心功能。此外，2026 年围绕世界杯、全球电竞、欧洲五大联赛及 NBA 等热门赛事推出的代表性活动奖池累计超过 150 万美元。</p>"
+    },
+    {
+      "title": "多家支付机构密集收到风险提示，要求关注AI网络攻击风险",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca94-9aa5-71ac-987e-29f939f77a5d",
+      "source": "PANews",
+      "published": "2026-12-31T13:31:06+08:00",
+      "summary": "PANews 12月31日消息，据财联社报道，记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全风险提醒。其中，部分地区已通知辖内机构召开相关会议，有机构人士透露，在收到的通知中明确提示关注AI风险。 从机构…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据财联社报道，记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全风险提醒。其中，部分地区已通知辖内机构召开相关会议，有机构人士透露，在收到的通知中明确提示关注AI风险。<br>\n从机构应对情况来看，已有支付机构向全体员工下发安全通知，同步向企业客户发布风险提示，明确提出严禁无人值守自动签名、不得无条件使用U盾等要求。另有机构要求员工限期修改财务系统密码。有跨境支付机构人士确认，近期确实遭遇了一些网络攻击，但目前尚未造成损失。</p>"
+    },
+    {
+      "title": "腾讯发布新年全员信：所有核心业务站上AI前线，开启新一轮创业",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca85-2f32-7544-9e1a-3ee4c64d6723",
+      "source": "PANews",
+      "published": "2026-12-31T13:14:15+08:00",
+      "summary": "PANews 12月31日消息，据中新经纬报道，腾讯总办发布全员邮件，回顾了2026年业务并展望2027年AI战略。面向未来，腾讯提出三大方向：一是坚定发展AI新业务，从连接的普惠走向智能的普惠；二是让所有核心业务站在AI革命最前线，开启新…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据中新经纬报道，腾讯总办发布全员邮件，回顾了2026年业务并展望2027年AI战略。面向未来，腾讯提出三大方向：一是坚定发展AI新业务，从连接的普惠走向智能的普惠；二是让所有核心业务站在AI革命最前线，开启新一轮创业；三是以联合作战凝聚整体优势，让核心业务与AI新业务彼此赋能，推动整个腾讯在AI时代获得新生。</p> <p>信中还提出，管理团队要率先改变，打破组织壁垒，减少不必要的层级和流程，让技术、知识、人才和资源充分流动，让一线的好想法更快获得支持，让优秀的人跨越组织边界，共同解决最有价值的问题。</p>"
+    },
+    {
+      "title": "以太坊现货 ETF 昨日总净流入 2198.71 万美元，贝莱德 ETHA 净流入 5644.94 万美元居首",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca81-57a3-70cc-88d1-937691e40402",
+      "source": "PANews",
+      "published": "2026-12-31T13:10:03+08:00",
+      "summary": "PANews 12月31日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 30 日）以太坊现货 ETF 总净流入 2198.71 万美元。 昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ET…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 30 日）以太坊现货 ETF 总净流入 2198.71 万美元。<br>\n昨日单日净流入最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流入为 5644.94 万美元，目前 ETHA 历史总净流入达 108.00 亿美元。<br>\n其次为灰度（Grayscale）以太坊迷你信托 ETF ETH，单日净流入为 445.86 万美元，目前 ETH 历史总净流入达 18.63 亿美元。<br>\n昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock）Staked ETH ETF ETHB，单日净流出为 4176.82 万美元，目前 ETHB 历史总净流入达 5.77 亿美元。<br>\n截至发稿前，以太坊现货 ETF 总资产净值为 78.18 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 4.1%，历史累计净流入已达 106.02 亿美元。</p>"
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-31T13:09:07+08:00",
+      "summary": "Bitcoin coins among stacked rocks against a blue sky",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB57QW1ECTR8D4DR70DA48GQ/stone-volatility-instability-balance-crypto-market-unstable-bitcoin-coin.jpg",
+      "image_local": "assets/newsbot/img/33abaa146648619d.jpg",
+      "content": "Bitcoin coins among stacked rocks against a blue sky"
+    },
+    {
+      "title": "腾讯WorkBuddy推出DeepSeek-V4.1-Flash与GLM-5.3-Flash限免活动",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca75-9bf1-74b8-9c8e-5f1ceb126466",
+      "source": "PANews",
+      "published": "2026-12-31T12:57:14+08:00",
+      "summary": "PANews 12月31日消息，据IT之家报道，腾讯WorkBuddy宣布，除Hy4.1 flash限时免费至2027年1月31日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash也同步开启两周限时免费，至2027年1月…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据IT之家报道，腾讯WorkBuddy宣布，除Hy4.1 flash限时免费至2027年1月31日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash也同步开启两周限时免费，至2027年1月14日。WorkBuddy个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。12月31日至1月14日，每日赠送免费额度，订阅用户享更高配额。WorkBuddy客户端模型列表中，上述三款均标注“限时免费”。</p> <p>DeepSeek此前于12月14日公布V4.1-Flash-1214更新，网页端、App与API同步变更，API调用方式与价格保持不变。GLM-5.3-Flash于8月26日上线并开源，总参数320B、激活参数18B，上下文窗口1M。</p>"
+    },
+    {
+      "title": "某巨鲸1小时前抛售2000枚ETH，价值约328万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca72-a243-746a-b6d2-0e9d64a6be7d",
+      "source": "PANews",
+      "published": "2026-12-31T12:53:59+08:00",
+      "summary": "PANews 12月31日消息，据链上分析师Ai姨监测，某巨鲸地址于8月21日币价反弹时以2358美元卖出9890枚ETH，11月9日至12月3日以2045.4美元买回1.2万枚ETH，1小时前在链上卖出2000枚ETH（328万美元），实…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据链上分析师Ai姨监测，某巨鲸地址于8月21日币价反弹时以2358美元卖出9890枚ETH，11月9日至12月3日以2045.4美元买回1.2万枚ETH，1小时前在链上卖出2000枚ETH（328万美元），实质性亏损80.4万美元，剩余1万枚仍浮亏401.7万美元。</p>"
+    },
+    {
+      "title": "比太钱包（Bither）宣布自2027年1月1日起停止运营及安全维护",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca71-3bc1-72a0-9643-e1ae6520de69",
+      "source": "PANews",
+      "published": "2026-12-31T12:52:28+08:00",
+      "summary": "PANews 12月31日消息，比太钱包（Bither）团队发布公告称，将自2027年1月1日起正式停止运营、产品更新及技术维护。团队表示，随着比特币全节点不再默认提供基于Bloom Filter的数据过滤同步服务，SPV轻钱包越来越难以同…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，比太钱包（Bither）团队发布公告称，将自2027年1月1日起正式停止运营、产品更新及技术维护。团队表示，随着比特币全节点不再默认提供基于Bloom Filter的数据过滤同步服务，SPV轻钱包越来越难以同步至最新区块；同时，AI技术发展使钱包安全风险日益复杂，而作为开源、免费、非营利项目，比太缺乏支持未来安全投入所需的资源，因此决定停止运营。</p> <p>公告指出，停止运营后，用户已安装的钱包仍可继续使用，但团队不再发布新版本，已发布版本也将从官方下载渠道下架，源代码则继续开源。团队建议用户备份并确认私钥、助记词，选择安全可靠的钱包迁移资产，并在确认迁移成功前不要删除原有钱包及相关数据，同时警惕以停止运营或资产迁移为名的诈骗。</p>"
+    },
+    {
+      "title": "Upbit将在韩元、BTC、USDT市场上线USDGO、POPCAT、TURBO代币",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca5a-d8a0-7317-b7f7-fe4ecd08c262",
+      "source": "PANews",
+      "published": "2026-12-31T12:27:48+08:00",
+      "summary": "PANews 12月31日消息，据官方公告，韩国加密交易所Upbit将在韩元、BTC、USDT市场上线USDGO、POPCAT、TURBO代币，交易将于当地时间12月31日15:00开始。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据官方公告，韩国加密交易所Upbit将在韩元、BTC、USDT市场上线USDGO、POPCAT、TURBO代币，交易将于当地时间12月31日15:00开始。</p>"
+    },
+    {
+      "title": "WhaleBit遭闪电贷攻击，损失约10.3万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2ca42-dfa1-76f4-a399-a0ee49b75322",
+      "source": "PANews",
+      "published": "2026-12-31T12:01:49+08:00",
+      "summary": "PANews 12月31日消息，据SlowMist监测，WhaleBit遭遇攻击，损失约10.3万美元。攻击者利用受害合约的redeem函数缺陷，通过闪电贷操纵流动性池储备量，影响现货预言机报价，并在缺乏最低输出金额及滑点保护的情况下，仅销…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 12月31日消息，据SlowMist监测，WhaleBit遭遇攻击，损失约10.3万美元。攻击者利用受害合约的redeem函数缺陷，通过闪电贷操纵流动性池储备量，影响现货预言机报价，并在缺乏最低输出金额及滑点保护的情况下，仅销毁少量ERC1155代币便在单笔交易中转走合约全部余额。</p> <p>SlowMist指出，漏洞根源在于合约未验证用户提交的赎回数量是否与实际销毁的ERC1155份额相符，价格验证函数也仅检查流动性池是否存在，未检查价格偏差；预言机直接读取实时getReserves()数据，未采用TWAP或时间窗口验证。</p>"
+    },
+    {
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-31T10:14:05+08:00",
+      "summary": "Illustration of a Bitcoin character in front of green price charts.",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+      "image_local": "assets/newsbot/img/624bc8869a44dc42.jpg",
+      "content": "Illustration of a Bitcoin character in front of green price charts."
+    },
     {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
       "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
