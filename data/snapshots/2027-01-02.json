@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:41:07.002023+08:00",
+  "degraded": false,
+  "items": [
+    {
+      "title": "TON拟2月28日测试网升级，引入后量子签名",
+      "url": "https://www.panewslab.com/zh/articles/01a2d2a7-6805-743f-94ba-8c3980e709a9",
+      "source": "PANews",
+      "published": "2027-01-02T03:08:30+08:00",
+      "summary": "PANews 1月2日消息，据Crypto Briefing报道，TON计划在2月28日进行测试网升级、3月31日进行主网升级，为区块链共识与治理引入后量子签名。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，据Crypto Briefing报道，TON计划在2月28日进行测试网升级、3月31日进行主网升级，为区块链共识与治理引入后量子签名。</p>"
+    },
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T01:13:39+08:00",
+      "summary": "bitcoin character with a bandaid holding a crystal ball",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png",
+      "image_local": "assets/newsbot/img/5488152ca7a49794.jpg",
+      "content": "bitcoin character with a bandaid holding a crystal ball"
+    },
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T00:14:13+08:00",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in h…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg",
+      "image_local": "assets/newsbot/img/f38166c8305a538e.jpg",
+      "content": "<p></p><p>Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.</p>"
+    },
+    {
+      "title": "以太坊抗量子测试网 orb-devnet-2 已上线",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1f9-9178-723f-abde-f2b64e000465",
+      "source": "PANews",
+      "published": "2027-01-01T23:58:43+08:00",
+      "summary": "PANews 1月1日消息，以太坊开发者 terence 发文表示，以太坊抗量子升级测试网 orb-devnet-2 已正式上线，并实现区块最终确定。目前该测试网运行着 200 个节点、45,216 名验证者，Gas Limit 为 2 亿…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，以太坊开发者 terence 发文表示，以太坊抗量子升级测试网 orb-devnet-2 已正式上线，并实现区块最终确定。目前该测试网运行着 200 个节点、45,216 名验证者，Gas Limit 为 2 亿。团队正在对 PQ Orbit 进行压力测试，计划将每个 Slot 的投票数量从 160 逐步提升至 640，同时模拟占总质押量 5%的验证者延迟 2 秒提出区块的情况。</p>"
+    },
+    {
+      "title": "Galaxy研究主管：2026年为比特币开源开发活动最活跃一年，1140人共提交44510次代码",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1d4-ed11-7267-948c-5255f219880e",
+      "source": "PANews",
+      "published": "2027-01-01T23:18:42+08:00",
+      "summary": "PANews 1月1日消息，Galaxy 研究主管 Alex Thorn 发文表示，2026 年是比特币开源开发活动最活跃的一年。在其追踪的 96 个开源代码仓库中，全年共有 1,140 名开发者贡献 44,510 次代码提交，参与人数和提…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，Galaxy 研究主管 Alex Thorn 发文表示，2026 年是比特币开源开发活动最活跃的一年。在其追踪的 96 个开源代码仓库中，全年共有 1,140 名开发者贡献 44,510 次代码提交，参与人数和提交次数均创下其统计 17 年来的最高纪录。</p> <p>自 2009 年 8 月 30 日首次公开提交代码以来，Bitcoin Core 的代码累计由 1,230 人通过 34,662 次提交共同完成。2026 年，共有 158 人贡献了 2,926 次代码提交，这是自 2021 年以来的最高水平。贡献者群体经历了“缩减后回升”的过程：参与 Bitcoin Core 开发的人数在 2018 年达到峰值（190 人），随后在 2023 年降至 94 人（减半），到 2026 年则回升至 158 人。</p>"
+    },
+    {
+      "title": "glassnode：比特币ETF在2026年首次以净卖出收官，约流出80亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1b1-b2cc-7197-94b8-73a0826cf76d",
+      "source": "PANews",
+      "published": "2027-01-01T22:40:13+08:00",
+      "summary": "PANews 1月1日消息，glassnode 发文表示，比特币 ETF 在 2026 年首次以净卖出收官。10 月份时，比特币 ETF 已收复了夏季流出的资金；但随后比特币价格下跌，到年底时，约有 80 亿美元从基金中流出。在 2024…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，glassnode 发文表示，比特币 ETF 在 2026 年首次以净卖出收官。10 月份时，比特币 ETF 已收复了夏季流出的资金；但随后比特币价格下跌，到年底时，约有 80 亿美元从基金中流出。在 2024 年和 2025 年，比特币 ETF 呈现净买入状态，累计流入资金达 540 亿美元。</p> <p><img src=\"../assets/newsbot/img/de341ef0ab70613d.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></p>"
+    },
+    {
+      "title": "因第三方服务商故障，Polymarket部分充值渠道暂不可用",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1ad-8511-7161-9eba-542943e9a06f",
+      "source": "PANews",
+      "published": "2027-01-01T22:35:39+08:00",
+      "summary": "PANews 1月1日消息，Polymarket Developers 发文表示，受第三方服务商故障影响，平台部分充值和提现出现延迟或失败。目前问题原因已查明，并正在进行修复。目前，Solana 链上的 SOL 和 CASH 充值，以及来自…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，Polymarket Developers 发文表示，受第三方服务商故障影响，平台部分充值和提现出现延迟或失败。目前问题原因已查明，并正在进行修复。目前，Solana 链上的 SOL 和 CASH 充值，以及来自 Tron 和 HyperEVM 的充值暂时无法使用。其他大多数充值渠道均可正常运作。</p>"
+    },
+    {
+      "title": "BTC跌破49000美元，日内下跌 1.38%",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1ab-ae5f-7218-9e04-c7aebadc26e3",
+      "source": "PANews",
+      "published": "2027-01-01T22:33:38+08:00",
+      "summary": "PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48964.50美元/枚，日内下跌 1.38%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48964.50美元/枚，日内下跌 1.38%。</p>"
+    },
+    {
+      "title": "美国司法部公布多起加密资产没收公告，涉及BTC、XRP和USDT等",
+      "url": "https://www.panewslab.com/zh/articles/01a2d19d-48bd-7206-a8be-24f97736028a",
+      "source": "PANews",
+      "published": "2027-01-01T22:17:55+08:00",
+      "summary": "PANews 1月1日消息，美国司法部公布多起加密资产没收公告，涉及 BTC、XRP、USDT 等加密资产。包括拟没收约 259.79 万枚 XRP、66.65 枚 BTC 和 51.39 万枚 USDT；另有案件涉及约 229.81 万枚…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，美国司法部公布多起加密资产没收公告，涉及 BTC、XRP、USDT 等加密资产。包括拟没收约 259.79 万枚 XRP、66.65 枚 BTC 和 51.39 万枚 USDT；另有案件涉及约 229.81 万枚 USDT、142.99 万枚 USDT、100.038 万枚 USDT。其他公告还涉及 65,028 枚 USDC、112,102 枚 USDC、7,377 枚 LRC 等。提起民事没收诉讼并不意味着资产已经被最终没收，相关权利人仍可依据公告规定提出权利主张。</p>"
+    },
+    {
+      "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "url": "https://www.panewslab.com/zh/articles/01a2d192-fbd0-759f-b933-40f863e5f1a5",
+      "source": "PANews",
+      "published": "2027-01-01T22:06:40+08:00",
+      "summary": "PANews 1月1日消息，据智通财经报道，弗吉尼亚州是2026年12月11日以来美国第5个因遭受网络攻击而宣布进入紧急状态的州，先前已有马里兰州、密苏里州、堪萨斯州、怀俄明州陆续颁布相关命令。美国《华尔街日报》援引一名联邦官员的说法报道…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，据智通财经报道，弗吉尼亚州是2026年12月11日以来美国第5个因遭受网络攻击而宣布进入紧急状态的州，先前已有马里兰州、密苏里州、堪萨斯州、怀俄明州陆续颁布相关命令。美国《华尔街日报》援引一名联邦官员的说法报道，全美近40个由州政府运营的失业救济系统成为网络攻击目标。尽管并非每次攻击都成功，但受此影响，多个州已暂停发放失业救济金。在马里兰州，相关网站自2026年12月8日以来一直处于下线状态。美国多个州政府认为，人工智能工具已成为网络攻击主要“帮凶”。</p>"
+    },
+    {
+      "title": "美国 XRP 现货 ETF 单日净流出 164.92 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d17a-8079-7002-bc5b-9d28ccf1effa",
+      "source": "PANews",
+      "published": "2027-01-01T21:39:56+08:00",
+      "summary": "PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）XRP 现货 ETF 单日总净流出 164.92 万美元。 昨日仅 Bitwise XRP ETF(XRP) 净流出，单日净流出 164.92…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）XRP 现货 ETF 单日总净流出 164.92 万美元。</p> <p>昨日仅 Bitwise XRP ETF(XRP) 净流出，单日净流出 164.92 万美元，目前历史总净流入达 6.72 亿美元。</p> <p>截至发稿前，XRP 现货 ETF 总资产净值为 8.01 亿美元，XRP 净资产比率 1.70%，历史累计净流入已达 17.63 亿美元。</p>"
+    },
+    {
+      "title": "美国 SOL 现货 ETF 单日净流出 380.44 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d17a-1d9b-737d-a5dd-669df89efd7c",
+      "source": "PANews",
+      "published": "2027-01-01T21:39:30+08:00",
+      "summary": "PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）SOL 现货 ETF 单日总净流出 380.44 万美元。 昨日仅 Bitwise Solana Staking ETF(BSOL) 净流出，单…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）SOL 现货 ETF 单日总净流出 380.44 万美元。</p> <p>昨日仅 Bitwise Solana Staking ETF(BSOL) 净流出，单日净流出 380.44 万美元，目前历史总净流入达 10.79 亿美元。</p> <p>截至发稿前，SOL 现货 ETF 总资产净值为 8.26 亿美元，SOL 净资产比率 2.32%，历史累计净流入已达 13.90 亿美元。</p>"
+    }
+  ]
+}

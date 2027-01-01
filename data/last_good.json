@@ -1,126 +1,126 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T14:16:24.742514+08:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:41:05.544305+08:00",
   "items": [
     {
-      "title": "ChatGPT桌面版被曝存在隐私开关绕过问题，可能上传本地代码",
-      "url": "https://www.panewslab.com/zh/articles/01a2cfcd-aa72-7405-b1a5-609a3a2f88cc",
+      "title": "TON拟2月28日测试网升级，引入后量子签名",
+      "url": "https://www.panewslab.com/zh/articles/01a2d2a7-6805-743f-94ba-8c3980e709a9",
       "source": "PANews",
-      "published": "2027-01-01T13:51:31+08:00",
-      "summary": "PANews 1月1日消息，据网络安全公司Mooth发布的报告，研究人员通过逆向分析ChatGPT桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能，ChatGPT桌面版仍可能在用户发送普通聊天消息时，将本地Git工…",
+      "published": "2027-01-02T03:08:30+08:00",
+      "summary": "PANews 1月2日消息，据Crypto Briefing报道，TON计划在2月28日进行测试网升级、3月31日进行主网升级，为区块链共识与治理引入后量子签名。",
       "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
       "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据网络安全公司Mooth发布的报告，研究人员通过逆向分析ChatGPT桌面版代码并拦截HTTPS流量发现，即使关闭账户模型训练权限及本地分析功能，ChatGPT桌面版仍可能在用户发送普通聊天消息时，将本地Git工作区中的未提交代码变更及未被.gitignore排除的文件以明文形式上传至OpenAI分析接口。相关上传通过codex_turn_diff_event事件完成，单次最多传输1 MiB。</p> <p>该问题涉及未启用Enterprise Zero Data Retention的Free、Plus、Pro及非零数据保留的Team账户；Enterprise零数据保留账户、独立Codex CLI及API密钥或自定义端点模式不受影响。研究人员强调，拦截流量只能证明数据离开本地设备并被服务器接口接受，无法确认服务端保留期限及是否用于训练。报告建议处理敏感代码时改用独立Codex CLI或API密钥模式，并检查.gitignore配置。</p>"
+      "content": "<p>PANews 1月2日消息，据Crypto Briefing报道，TON计划在2月28日进行测试网升级、3月31日进行主网升级，为区块链共识与治理引入后量子签名。</p>"
     },
     {
-      "title": "黄立成回应“Hyperliquid账户净值曾仅剩0.42美元”：未来将继续深耕加密行业",
-      "url": "https://www.panewslab.com/zh/articles/01a2cfaf-c4f1-724b-9176-adfa90c01ae1",
-      "source": "PANews",
-      "published": "2027-01-01T13:18:52+08:00",
-      "summary": "PANews 1月1日消息，“麻吉大哥”黄立成近日在接受采访时透露，其加密货币投资亏损已超过11亿新台币，具体金额已不敢计算，甚至以豪宅为单位衡量损失。对于其Hyperliquid账户净值一度仅剩0.42美元一事，黄立成回应称情况应该属实…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，“麻吉大哥”黄立成近日在接受采访时透露，其加密货币投资亏损已超过11亿新台币，具体金额已不敢计算，甚至以豪宅为单位衡量损失。对于其Hyperliquid账户净值一度仅剩0.42美元一事，黄立成回应称情况应该属实。黄立成表示，自己仍看好区块链技术，目前正在筹备一个杠杆交易平台，未来将继续在加密货币行业发展。</p>"
-    },
-    {
-      "title": "某交易员平仓1511枚BTC多单获利897万美元，随后开设3767万美元ETH多单",
-      "url": "https://www.panewslab.com/zh/articles/01a2cfae-240d-76d6-bbec-d174fde0f048",
-      "source": "PANews",
-      "published": "2027-01-01T13:17:05+08:00",
-      "summary": "PANews 1月1日消息，据Lookonchain监测，被标记为“4.2万美元BTC抄底者”的交易员于2小时前平掉了全部1,511枚BTC（约7,400万美元）多单，获利897万美元，随后转向做多ETH。他以1,598.61美元的入场价开…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据Lookonchain监测，被标记为“4.2万美元BTC抄底者”的交易员于2小时前平掉了全部1,511枚BTC（约7,400万美元）多单，获利897万美元，随后转向做多ETH。他以1,598.61美元的入场价开立了23,668枚ETH（约3,767万美元）的20倍多单。该交易员在不到一个月内获利949万美元。</p>"
-    },
-    {
-      "title": "Garrett从Binance提取100枚PAXG，约合35.5万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2cfa0-9ab8-7672-acb9-7faf217ffbde",
-      "source": "PANews",
-      "published": "2027-01-01T13:02:18+08:00",
-      "summary": "PANews 1月1日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin正在买入黄金，其一小时前从Binance提取100枚PAXG（35.5万美元）。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据Lookonchain监测，“1011内幕巨鲸”代理人Garrett Jin正在买入黄金，其一小时前从Binance提取100枚PAXG（35.5万美元）。</p>"
-    },
-    {
-      "title": "2026年全球记录177起针对加密持有者的线下暴力抢劫，涉及44个国家和地区",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf5c-64ff-7764-9bba-b4a768217e41",
-      "source": "PANews",
-      "published": "2027-01-01T11:47:48+08:00",
-      "summary": "PANews 1月1日消息，据DEGEN NEWS报道，根据Casa联合创始人Jameson Lopp的追踪数据，2026年全球共记录177起针对加密资产持有者的扳手攻击（Wrench Attack），即通过暴力或威胁手段实施的线下抢劫，涉…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据DEGEN NEWS报道，根据Casa联合创始人Jameson Lopp的追踪数据，2026年全球共记录177起针对加密资产持有者的扳手攻击（Wrench Attack），即通过暴力或威胁手段实施的线下抢劫，涉及44个国家和地区。其中，法国以59起位居首位，约占总数的三分之一；1月是全年发生此类事件最多的月份，共记录29起。</p>"
-    },
-    {
-      "title": "Polymarket US的短时加密市场上线6周内累计交易量突破10亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf42-0fc9-7652-b261-dda57a6f0c16",
-      "source": "PANews",
-      "published": "2027-01-01T11:19:02+08:00",
-      "summary": "PANews 1月1日消息，The Block发文称，短时加密市场成为Polymarket US在2026年增长较快的产品之一。该类市场上线六周内累计交易量突破10亿美元，吸引超过30万名交易者参与。截至2026年11月，加密市场交易量已占…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，The Block发文称，短时加密市场成为Polymarket US在2026年增长较快的产品之一。该类市场上线六周内累计交易量突破10亿美元，吸引超过30万名交易者参与。截至2026年11月，加密市场交易量已占Polymarket平台当月总交易量的10.3%，仅次于组合投注（combos）和体育市场，位列第三。</p>"
-    },
-    {
-      "title": "某新钱包两周内买入并持有123.6万枚UNI，约合600万美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf40-82ce-7328-9cf1-6ce0db2c74a4",
-      "source": "PANews",
-      "published": "2027-01-01T11:17:21+08:00",
-      "summary": "PANews 1月1日消息，据Lookonchain监测，新建钱包0x4dE4在过去两周内买入并持有123.6万枚UNI（600万美元）。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据Lookonchain监测，新建钱包0x4dE4在过去两周内买入并持有123.6万枚UNI（600万美元）。</p>"
-    },
-    {
-      "title": "5个新钱包过去14小时内合计提取价值3867万美元的HYPE",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf3f-fe1c-7470-9790-9ab6d34a2dd0",
-      "source": "PANews",
-      "published": "2027-01-01T11:16:47+08:00",
-      "summary": "PANews 1月1日消息，据Lookonchain监测，5个新建钱包过去14小时内从Flowdesk、BitGo和FalconX合计提取547,479枚HYPE（3867万美元）。",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据Lookonchain监测，5个新建钱包过去14小时内从Flowdesk、BitGo和FalconX合计提取547,479枚HYPE（3867万美元）。</p>"
-    },
-    {
-      "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf29-3794-7135-9a26-e31d88051a66",
-      "source": "PANews",
-      "published": "2027-01-01T10:51:54+08:00",
-      "summary": "PANews 1月1日消息，据金十报道，Anthropic(ANT.O)首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据金十报道，Anthropic(ANT.O)首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：发布一套关于用户隐私运营方式的原则供用户监督；立即审计所有供应商关系并报告发现；审计自身数据收集实践，删除不必要的数据，并就所需数据及收集方式保持透明；增加该领域的人员和基础设施投入，以避免此类问题再次发生。</p>"
-    },
-    {
-      "title": "派盾：2026年12月加密行业遭86起重大黑客攻击，损失约2.06亿美元",
-      "url": "https://www.panewslab.com/zh/articles/01a2cf28-6805-7690-9c6d-0f031f0889ad",
-      "source": "PANews",
-      "published": "2027-01-01T10:51:01+08:00",
-      "summary": "PANews 1月1日消息，据派盾监测，2026年12月加密行业共发生86起重大黑客攻击事件，造成约2.061亿美元损失，较11月的2.749亿美元环比下降约25%。其中，机构及CEX相关事件造成约1.37亿美元损失，占当月总损失的约66…",
-      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
-      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
-      "content": "<p>PANews 1月1日消息，据派盾监测，2026年12月加密行业共发生86起重大黑客攻击事件，造成约2.061亿美元损失，较11月的2.749亿美元环比下降约25%。其中，机构及CEX相关事件造成约1.37亿美元损失，占当月总损失的约66.5%；跨链桥攻击损失约3500万美元，占比约17%。</p> <p>从单起事件来看，Coinbase企业安全事件造成约8000万美元损失，位列当月攻击事件榜首；Bitpanda以3700万美元位列第二，Paribu以1358万美元位列第三。其他主要事件包括Bittensor（1234万美元）、ApeChain跨链桥（987万美元）、Bebop（530万美元）、Hylo Protocol（519万美元）、TAC（497万美元）、第三方Dogecoin跨链桥doge.gay（490万美元）及Initia（350万美元）。Coinbase企业安全事件目前在2026年全年加密攻击损失榜中排名第9，TectonicFi攻击事件（7400万美元）则降至第10位。</p>"
-    },
-    {
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2027-01-01T02:00:00+08:00",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share th…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
-      "image_local": "assets/newsbot/img/283edd1f1c68493b.jpg",
-      "content": "<p></p><p>From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.\n</p>"
+      "published": "2027-01-02T01:13:39+08:00",
+      "summary": "bitcoin character with a bandaid holding a crystal ball",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1SEGZH7TVJ5FQK6NTHDG0S/bitcoin-plain-background.png",
+      "image_local": "assets/newsbot/img/5488152ca7a49794.jpg",
+      "content": "bitcoin character with a bandaid holding a crystal ball"
     },
     {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2027-01-01T01:32:01+08:00",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall…",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
-      "image_local": "assets/newsbot/img/b46dee8a089fe32e.jpg",
-      "content": "<p></p><p>Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.</p>"
+      "published": "2027-01-02T00:14:13+08:00",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in h…",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg",
+      "image_local": "assets/newsbot/img/f38166c8305a538e.jpg",
+      "content": "<p></p><p>Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.</p>"
+    },
+    {
+      "title": "以太坊抗量子测试网 orb-devnet-2 已上线",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1f9-9178-723f-abde-f2b64e000465",
+      "source": "PANews",
+      "published": "2027-01-01T23:58:43+08:00",
+      "summary": "PANews 1月1日消息，以太坊开发者 terence 发文表示，以太坊抗量子升级测试网 orb-devnet-2 已正式上线，并实现区块最终确定。目前该测试网运行着 200 个节点、45,216 名验证者，Gas Limit 为 2 亿…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，以太坊开发者 terence 发文表示，以太坊抗量子升级测试网 orb-devnet-2 已正式上线，并实现区块最终确定。目前该测试网运行着 200 个节点、45,216 名验证者，Gas Limit 为 2 亿。团队正在对 PQ Orbit 进行压力测试，计划将每个 Slot 的投票数量从 160 逐步提升至 640，同时模拟占总质押量 5%的验证者延迟 2 秒提出区块的情况。</p>"
+    },
+    {
+      "title": "Galaxy研究主管：2026年为比特币开源开发活动最活跃一年，1140人共提交44510次代码",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1d4-ed11-7267-948c-5255f219880e",
+      "source": "PANews",
+      "published": "2027-01-01T23:18:42+08:00",
+      "summary": "PANews 1月1日消息，Galaxy 研究主管 Alex Thorn 发文表示，2026 年是比特币开源开发活动最活跃的一年。在其追踪的 96 个开源代码仓库中，全年共有 1,140 名开发者贡献 44,510 次代码提交，参与人数和提…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，Galaxy 研究主管 Alex Thorn 发文表示，2026 年是比特币开源开发活动最活跃的一年。在其追踪的 96 个开源代码仓库中，全年共有 1,140 名开发者贡献 44,510 次代码提交，参与人数和提交次数均创下其统计 17 年来的最高纪录。</p> <p>自 2009 年 8 月 30 日首次公开提交代码以来，Bitcoin Core 的代码累计由 1,230 人通过 34,662 次提交共同完成。2026 年，共有 158 人贡献了 2,926 次代码提交，这是自 2021 年以来的最高水平。贡献者群体经历了“缩减后回升”的过程：参与 Bitcoin Core 开发的人数在 2018 年达到峰值（190 人），随后在 2023 年降至 94 人（减半），到 2026 年则回升至 158 人。</p>"
+    },
+    {
+      "title": "glassnode：比特币ETF在2026年首次以净卖出收官，约流出80亿美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1b1-b2cc-7197-94b8-73a0826cf76d",
+      "source": "PANews",
+      "published": "2027-01-01T22:40:13+08:00",
+      "summary": "PANews 1月1日消息，glassnode 发文表示，比特币 ETF 在 2026 年首次以净卖出收官。10 月份时，比特币 ETF 已收复了夏季流出的资金；但随后比特币价格下跌，到年底时，约有 80 亿美元从基金中流出。在 2024…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，glassnode 发文表示，比特币 ETF 在 2026 年首次以净卖出收官。10 月份时，比特币 ETF 已收复了夏季流出的资金；但随后比特币价格下跌，到年底时，约有 80 亿美元从基金中流出。在 2024 年和 2025 年，比特币 ETF 呈现净买入状态，累计流入资金达 540 亿美元。</p> <p><img src=\"../assets/newsbot/img/de341ef0ab70613d.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\"></p>"
+    },
+    {
+      "title": "因第三方服务商故障，Polymarket部分充值渠道暂不可用",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1ad-8511-7161-9eba-542943e9a06f",
+      "source": "PANews",
+      "published": "2027-01-01T22:35:39+08:00",
+      "summary": "PANews 1月1日消息，Polymarket Developers 发文表示，受第三方服务商故障影响，平台部分充值和提现出现延迟或失败。目前问题原因已查明，并正在进行修复。目前，Solana 链上的 SOL 和 CASH 充值，以及来自…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，Polymarket Developers 发文表示，受第三方服务商故障影响，平台部分充值和提现出现延迟或失败。目前问题原因已查明，并正在进行修复。目前，Solana 链上的 SOL 和 CASH 充值，以及来自 Tron 和 HyperEVM 的充值暂时无法使用。其他大多数充值渠道均可正常运作。</p>"
+    },
+    {
+      "title": "BTC跌破49000美元，日内下跌 1.38%",
+      "url": "https://www.panewslab.com/zh/articles/01a2d1ab-ae5f-7218-9e04-c7aebadc26e3",
+      "source": "PANews",
+      "published": "2027-01-01T22:33:38+08:00",
+      "summary": "PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48964.50美元/枚，日内下跌 1.38%。",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48964.50美元/枚，日内下跌 1.38%。</p>"
+    },
+    {
+      "title": "美国司法部公布多起加密资产没收公告，涉及BTC、XRP和USDT等",
+      "url": "https://www.panewslab.com/zh/articles/01a2d19d-48bd-7206-a8be-24f97736028a",
+      "source": "PANews",
+      "published": "2027-01-01T22:17:55+08:00",
+      "summary": "PANews 1月1日消息，美国司法部公布多起加密资产没收公告，涉及 BTC、XRP、USDT 等加密资产。包括拟没收约 259.79 万枚 XRP、66.65 枚 BTC 和 51.39 万枚 USDT；另有案件涉及约 229.81 万枚…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，美国司法部公布多起加密资产没收公告，涉及 BTC、XRP、USDT 等加密资产。包括拟没收约 259.79 万枚 XRP、66.65 枚 BTC 和 51.39 万枚 USDT；另有案件涉及约 229.81 万枚 USDT、142.99 万枚 USDT、100.038 万枚 USDT。其他公告还涉及 65,028 枚 USDC、112,102 枚 USDC、7,377 枚 LRC 等。提起民事没收诉讼并不意味着资产已经被最终没收，相关权利人仍可依据公告规定提出权利主张。</p>"
+    },
+    {
+      "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "url": "https://www.panewslab.com/zh/articles/01a2d192-fbd0-759f-b933-40f863e5f1a5",
+      "source": "PANews",
+      "published": "2027-01-01T22:06:40+08:00",
+      "summary": "PANews 1月1日消息，据智通财经报道，弗吉尼亚州是2026年12月11日以来美国第5个因遭受网络攻击而宣布进入紧急状态的州，先前已有马里兰州、密苏里州、堪萨斯州、怀俄明州陆续颁布相关命令。美国《华尔街日报》援引一名联邦官员的说法报道…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，据智通财经报道，弗吉尼亚州是2026年12月11日以来美国第5个因遭受网络攻击而宣布进入紧急状态的州，先前已有马里兰州、密苏里州、堪萨斯州、怀俄明州陆续颁布相关命令。美国《华尔街日报》援引一名联邦官员的说法报道，全美近40个由州政府运营的失业救济系统成为网络攻击目标。尽管并非每次攻击都成功，但受此影响，多个州已暂停发放失业救济金。在马里兰州，相关网站自2026年12月8日以来一直处于下线状态。美国多个州政府认为，人工智能工具已成为网络攻击主要“帮凶”。</p>"
+    },
+    {
+      "title": "美国 XRP 现货 ETF 单日净流出 164.92 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d17a-8079-7002-bc5b-9d28ccf1effa",
+      "source": "PANews",
+      "published": "2027-01-01T21:39:56+08:00",
+      "summary": "PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）XRP 现货 ETF 单日总净流出 164.92 万美元。 昨日仅 Bitwise XRP ETF(XRP) 净流出，单日净流出 164.92…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）XRP 现货 ETF 单日总净流出 164.92 万美元。</p> <p>昨日仅 Bitwise XRP ETF(XRP) 净流出，单日净流出 164.92 万美元，目前历史总净流入达 6.72 亿美元。</p> <p>截至发稿前，XRP 现货 ETF 总资产净值为 8.01 亿美元，XRP 净资产比率 1.70%，历史累计净流入已达 17.63 亿美元。</p>"
+    },
+    {
+      "title": "美国 SOL 现货 ETF 单日净流出 380.44 万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d17a-1d9b-737d-a5dd-669df89efd7c",
+      "source": "PANews",
+      "published": "2027-01-01T21:39:30+08:00",
+      "summary": "PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）SOL 现货 ETF 单日总净流出 380.44 万美元。 昨日仅 Bitwise Solana Staking ETF(BSOL) 净流出，单…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月1日消息，根据 SoSoValue 数据，昨日（美东时间 12 月 31 日）SOL 现货 ETF 单日总净流出 380.44 万美元。</p> <p>昨日仅 Bitwise Solana Staking ETF(BSOL) 净流出，单日净流出 380.44 万美元，目前历史总净流入达 10.79 亿美元。</p> <p>截至发稿前，SOL 现货 ETF 总资产净值为 8.26 亿美元，SOL 净资产比率 2.32%，历史累计净流入已达 13.90 亿美元。</p>"
     }
   ]
 }
