@@ -1,8 +1,108 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T03:41:07.002023+08:00",
+  "generated_at": "2027-01-02T13:42:04.615848+08:00",
   "degraded": false,
   "items": [
+    {
+      "title": "分析师：比特币年发行量从2010年340万枚降至2026年仅16.3万枚",
+      "url": "https://www.panewslab.com/zh/articles/01a2d4d8-96e9-7242-843f-8acb7d42ce92",
+      "source": "PANews",
+      "published": "2027-01-02T13:21:33+08:00",
+      "summary": "PANews 1月2日消息，CryptoQuant 分析师 Darkfost 发文表示，比特币的年度发行​​量已从 2010 年的 340 万枚 BTC 降至 2026 年的仅 16.3 万枚 BTC，这是积极信号。按减半周期看，首次减半前…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，CryptoQuant 分析师 Darkfost 发文表示，比特币的年度发行​​量已从 2010 年的 340 万枚 BTC 降至 2026 年的仅 16.3 万枚 BTC，这是积极信号。按减半周期看，首次减半前共发行约 1,050 万枚 BTC，随后三个完整周期的发行量依次降至 525 万枚、262.5 万枚和约 131.3 万枚。自 2024 年减半以来，本轮周期已新增发行约 44.5 万枚 BTC，预计到下一次减半时累计发行 656,250 枚。下一次减半预计于 2028 年 4 月发生，届时每个区块的补贴将由 3.125 BTC 降至 1.5625 BTC。</p> <p>Darkfost 表示，全球货币供应量持续扩张的同时，比特币发行量却在逐步趋近于零，这是新用户最应理解的核心特性之一。</p>"
+    },
+    {
+      "title": "Alby部分系统遭入侵，一地址通过449笔转账收到约3.23枚BTC",
+      "url": "https://www.panewslab.com/zh/articles/01a2d4b0-fc06-7449-b629-bc3d73c9b672",
+      "source": "PANews",
+      "published": "2027-01-02T12:38:18+08:00",
+      "summary": "PANews 1月2日消息，Alby 发文表示，正在调查基础设施中发生的一起安全事件，攻击者已侵入其部分系统，托管版 Alby Hub 受到影响。Alby 已关闭系统并展开调查。Galaxy 研究主管 Alex Thorn 称，其追踪一个地…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，Alby 发文表示，正在调查基础设施中发生的一起安全事件，攻击者已侵入其部分系统，托管版 Alby Hub 受到影响。Alby 已关闭系统并展开调查。Galaxy 研究主管 Alex Thorn 称，其追踪一个地址通过 449 笔转账，共卷走了 3.23 枚 BTC（约合 15.2 万美元）。</p>"
+    },
+    {
+      "title": "Aave社区投票通过“旧版Aave及分叉支持政策”提案，V1、V2及V3.8之前版本将停止维护",
+      "url": "https://www.panewslab.com/zh/articles/01a2d48f-d6aa-7656-b36c-8a1483ceaaaf",
+      "source": "PANews",
+      "published": "2027-01-02T12:02:06+08:00",
+      "summary": "PANews 1月2日消息，Aave 社区已投票通过“旧版 Aave 及分叉支持政策”ARFC 提案。根据提案，Aave V1、V2 以及除 Aave Horizon 外所有早于 V3.8 的 V3 版本，将被列为旧版本，不再获得 Aave…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，Aave 社区已投票通过“旧版 Aave 及分叉支持政策”ARFC 提案。根据提案，Aave V1、V2 以及除 Aave Horizon 外所有早于 V3.8 的 V3 版本，将被列为旧版本，不再获得 Aave DAO 及其服务提供商的技术维护、安全更新和持续开发支持。主动维护范围限于 V3.8 及之后的 V3 版本、Aave Horizon（运行 V3.3 版本）、Aave V4 及其后续版本、相关外围合约以及 GHO 基础设施。</p> <p>第三方运行自定义代码或不遵守适用 Aave 许可条款的分叉和部署将不会收到 Aave DAO 服务提供商的安全更新，除非该问题对整个生态系统的安全至关重要。如果分叉不符合适用的 Aave 许可条款或 DAO 批准的其他安排，服务提供商有权强制执行 DAO 的权利，并限制对 Aave 生态系统的任何损害。</p>"
+    },
+    {
+      "title": "湖北一男子将房屋一房多租骗取11.94万元以投资虚拟货币，获刑1年8个月",
+      "url": "https://www.panewslab.com/zh/articles/01a2d47d-a80c-76d2-bc72-b2334faaa000",
+      "source": "PANews",
+      "published": "2027-01-02T11:42:14+08:00",
+      "summary": "PANews 1月2日消息，湖北省黄石市黄石港区法院近日审结一起房屋租赁合同诈骗案，被告人胡某谎称受母亲所托，对外出租她名下房屋。骗取租客信任后，胡某以“一房多租”的方式先后骗取10名被害人租金共计11.94万元，所得款项被用于个人消费及虚…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，湖北省黄石市黄石港区法院近日审结一起房屋租赁合同诈骗案，被告人胡某谎称受母亲所托，对外出租她名下房屋。骗取租客信任后，胡某以“一房多租”的方式先后骗取10名被害人租金共计11.94万元，所得款项被用于个人消费及虚拟货币交易。胡某在取保候审期间再次实施诈骗并逃匿，后被警方抓获。最终，法院以合同诈骗罪判处胡某有期徒刑1年8个月，并处罚金。</p>"
+    },
+    {
+      "title": "萨尔瓦多过去30天增持31枚比特币，目前共持有7883.37枚比特币",
+      "url": "https://www.panewslab.com/zh/articles/01a2d456-350e-75d9-99cc-810b7a65fe24",
+      "source": "PANews",
+      "published": "2027-01-02T10:59:09+08:00",
+      "summary": "PANews 1月2日消息，据 Onchain Lens 监测，萨尔瓦多在其储备中又增持了 1 枚比特币，价值 4.75 万美元。过去 30 天，该国累计增持 31 枚比特币，价值 146 万美元。目前，萨尔瓦多共持有 7,883.37 枚…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，据 Onchain Lens 监测，萨尔瓦多在其储备中又增持了 1 枚比特币，价值 4.75 万美元。过去 30 天，该国累计增持 31 枚比特币，价值 146 万美元。目前，萨尔瓦多共持有 7,883.37 枚比特币，价值 3.72 亿美元。</p>"
+    },
+    {
+      "title": "ZODL创始人指控遭大户施压，要求其支持一项Zcash安全投票",
+      "url": "https://www.panewslab.com/zh/articles/01a2d443-1d21-7035-821a-117e5e70c59f",
+      "source": "PANews",
+      "published": "2027-01-02T10:38:17+08:00",
+      "summary": "PANews 1月2日消息，据 The Defiant 报道，Zcash 钱包开发商 ZODL 创始人 Josh Swihart 指控，一名大型 ZEC 持有者曾向其施压，要求他支持一项安全投票，否则将引导用户转向其他钱包。Swihart…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，据 The Defiant 报道，Zcash 钱包开发商 ZODL 创始人 Josh Swihart 指控，一名大型 ZEC 持有者曾向其施压，要求他支持一项安全投票，否则将引导用户转向其他钱包。Swihart 表示，自己坚持反对立场后，怀疑这影响了 ZODL 核心开发约 95 万美元的资助申请被拒。</p> <p>该安全投票涉及 Zcash 是否应尽快在公开交易中采用基于 SPHINCS 的抗量子签名；若有确凿证据表明“Ironwood”隐私池的加密机制可能被利用，是否应暂停涉及该隐私池的交易；以及作为网络升级的一部分，是否应停止向“Sapling”隐私池存入新资金。该投票于 12 月 8 日结束，超过 99% 的参与投票的 ZEC 支持上述各项措施。Zakura 指出，ZODL 支持这些技术措施本身，但反对通过持币人投票决定安全关键工程决策，认为应由密码学专家独立评估。</p>"
+    },
+    {
+      "title": "亿万富翁Tim Draper：受恶性通胀影响，比特币价格将于12月达到25万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d428-2683-72fb-b1ac-330eaa478393",
+      "source": "PANews",
+      "published": "2027-01-02T10:08:50+08:00",
+      "summary": "PANews 1月2日消息，美国风险投资家、亿万富翁 Tim Draper 发布 2027 年度预测。其表示，受恶性通货膨胀影响，比特币价格将于 12 月达到 25 万美元。 去年 7 月份消息 ，Tim Draper 否认大额转移比特币传…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，美国风险投资家、亿万富翁 Tim Draper 发布 2027 年度预测。其表示，受恶性通货膨胀影响，比特币价格将于 12 月达到 25 万美元。</p> <p><a href=\"https://www.panewslab.com/zh/articles/019f2cad-8c8f-7633-92d3-38ebc0736c03\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">去年 7 月份消息</a>，Tim Draper 否认大额转移比特币传闻，重申 BTC 一年内有望触及 25 万美元。</p>"
+    },
+    {
+      "title": "Gram Foundation与Telegram确立合作关系，并计划3月在主网上线抗量子共识机制",
+      "url": "https://www.panewslab.com/zh/articles/01a2d40c-379e-723a-b464-7448f35d3033",
+      "source": "PANews",
+      "published": "2027-01-02T09:38:20+08:00",
+      "summary": "PANews 1月2日消息，Gram Foundation 发文表示，已与 Telegram 正式确立合作关系，旨在进一步拓展 Gram 在 Telegram 内的应用场景。自 2026 年 12 月起，Gram Foundation、Te…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，Gram Foundation 发文表示，已与 Telegram 正式确立合作关系，旨在进一步拓展 Gram 在 Telegram 内的应用场景。自 2026 年 12 月起，Gram Foundation、Telegram 和 TON Core 便一直以深度整合的团队形式开展合作。12 月期间，Telegram 推出面向开发者的免费云基础设施 Serverless，并开始在广告平台接受 TON-USDT 支付；Gram Foundation 在两周内筹集 2.48 亿枚 Gram；TON Core 发布抗量子钱包密钥。Gram Foundation 表示，2027 年将重点推进抗量子技术发展，目前正在测试 TON 抗量子共识机制原型，计划于 3 月在主网上线。</p>"
+    },
+    {
+      "title": "某巨鲸一周内增持29,146枚ZEC，价值2630万美元",
+      "url": "https://www.panewslab.com/zh/articles/01a2d401-3637-7796-a5bd-53721655f7bc",
+      "source": "PANews",
+      "published": "2027-01-02T09:26:18+08:00",
+      "summary": "PANews 1月2日消息，据 Lookonchain 监测，巨鲸 t1MYTM 持续增持 ZEC，6 小时前从 Gate 平台又提取了 4,920 枚 ZEC，价值 511 万美元。过去一周内，该巨鲸累计增持了 29,146 枚 ZEC…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，据 Lookonchain 监测，巨鲸 t1MYTM 持续增持 ZEC，6 小时前从 Gate 平台又提取了 4,920 枚 ZEC，价值 511 万美元。过去一周内，该巨鲸累计增持了 29,146 枚 ZEC，价值 2,630 万美元。</p>"
+    },
+    {
+      "title": "币安发布安全提醒：iPhone及iPad用户需更新系统，攻击者可利用iOS漏洞制作攻击工具",
+      "url": "https://www.panewslab.com/zh/articles/01a2d3ff-7bbb-7672-ab2d-2421642acc32",
+      "source": "PANews",
+      "published": "2027-01-02T09:24:25+08:00",
+      "summary": "PANews 1月2日消息，币安发布安全提醒称，安全研究人员近日披露，攻击者正利用 iOS 系统漏洞制作名为 d0wnp0ur 的攻击工具，影响 iOS 及 iPadOS 27.0 至 27.2.1 版本。该漏洞属于操作系统层面的安全问题…",
+      "image": "https://uploads.panewslab.com/5bee5808-d018-409d-9257-89c453c91b2b",
+      "image_local": "assets/newsbot/img/566d93d9db60cd6d.jpg",
+      "content": "<p>PANews 1月2日消息，币安发布安全提醒称，安全研究人员近日披露，攻击者正利用 iOS 系统漏洞制作名为 d0wnp0ur 的攻击工具，影响 iOS 及 iPadOS 27.0 至 27.2.1 版本。该漏洞属于操作系统层面的安全问题，与交易所或钱包应用无关。攻击者可将恶意代码植入特定网站，用户通过 Safari 等浏览器访问相关网站时，即使没有下载或安装任何内容，也可能遭到攻击。攻击者一旦入侵成功，便可能窃取用户的网站登录信息，并在无需密码的情况下访问相关账户。这意味着，只要 iPhone 或 iPad 运行的是 iOS / iPadOS 27.0–27.2.1，就可能面临风险。</p> <p>币安建议，将 iPhone / iPad 系统更新至最新版本，更新前避免点击不明链接或访问陌生网站；更新完成后，退出邮箱等重要账户的浏览器登录状态并重新登录，同时为加密账户开启提币白名单功能。</p>"
+    },
     {
       "title": "TON拟2月28日测试网升级，引入后量子签名",
       "url": "https://www.panewslab.com/zh/articles/01a2d2a7-6805-743f-94ba-8c3980e709a9",
